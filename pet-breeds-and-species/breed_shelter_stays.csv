@@ -1,0 +1,143 @@
+﻿breed_id,shelter,from,to,stays,adopted_percent,returned_to_owner_percent,moved_percent,put_down_percent,median_days_to_adoption,adopted_adults_counted
+akita,"Louisville, Kentucky",2022-01-01,2026-12-13,62,35,35,10,19,,
+alaskan-husky,"Montgomery County, Maryland",2022-01-01,2026-12-16,142,39,54,4,4,13,56
+alaskan-husky,"San José, California",2022-01-01,2026-12-15,134,54,37,6,3,36,73
+alaskan-husky,"Louisville, Kentucky",2022-01-01,2026-12-13,332,40,45,8,6,16,133
+alaskan-husky,"Austin, Texas",2022-01-01,2025-05-05,100,50,30,15,5,10,50
+american-bulldog,"Montgomery County, Maryland",2022-01-01,2026-12-16,96,51,25,6,18,28,49
+american-bulldog,"Louisville, Kentucky",2022-01-01,2026-12-13,393,51,30,7,12,27,199
+american-bulldog,"Austin, Texas",2022-01-01,2025-05-05,163,61,17,18,3,54,99
+american-cocker-spaniel,"San José, California",2022-01-01,2026-12-15,52,23,42,31,2,,
+american-staffordshire-terrier,"Montgomery County, Maryland",2022-01-01,2026-12-16,74,64,27,0,9,32,47
+american-staffordshire-terrier,"Louisville, Kentucky",2022-01-01,2026-12-13,277,52,32,7,9,31,143
+american-staffordshire-terrier,"Austin, Texas",2022-01-01,2025-05-05,52,60,31,4,4,49,31
+anatolian-shepherd,"Austin, Texas",2022-01-01,2025-05-05,96,61,9,28,1,27,59
+australian-cattle-dog,"San José, California",2022-01-01,2026-12-15,166,49,33,13,5,28,82
+australian-cattle-dog,"Louisville, Kentucky",2022-01-01,2026-12-13,228,45,26,19,9,20,103
+australian-cattle-dog,"Austin, Texas",2022-01-01,2025-05-05,286,60,21,14,4,27,173
+australian-kelpie,"Austin, Texas",2022-01-01,2025-05-05,69,81,9,10,0,28,56
+australian-shepherd,"Montgomery County, Maryland",2022-01-01,2026-12-16,53,36,49,4,11,,
+australian-shepherd,"San José, California",2022-01-01,2026-12-15,89,47,45,6,2,31,42
+australian-shepherd,"Louisville, Kentucky",2022-01-01,2026-12-13,152,37,26,29,8,16,56
+australian-shepherd,"Austin, Texas",2022-01-01,2025-05-05,109,62,20,16,2,19,68
+beagle,"Montgomery County, Maryland",2022-01-01,2026-12-16,164,38,53,4,5,10,62
+beagle,"San José, California",2022-01-01,2026-12-15,53,49,21,30,0,,
+beagle,"Louisville, Kentucky",2022-01-01,2026-12-13,529,46,29,21,4,15,242
+beagle,"Austin, Texas",2022-01-01,2025-05-05,77,52,26,22,0,16,40
+belgian-malinois,"San José, California",2022-01-01,2026-12-15,101,53,32,8,7,42,54
+belgian-malinois,"Louisville, Kentucky",2022-01-01,2026-12-13,94,34,30,20,15,20,32
+belgian-malinois,"Austin, Texas",2022-01-01,2025-05-05,66,70,15,11,5,30,46
+black-mouth-cur,"Louisville, Kentucky",2022-01-01,2026-12-13,121,59,24,6,12,25,71
+black-mouth-cur,"Austin, Texas",2022-01-01,2025-05-05,94,71,9,18,2,75,67
+border-collie,"Montgomery County, Maryland",2022-01-01,2026-12-16,56,30,55,11,4,,
+border-collie,"San José, California",2022-01-01,2026-12-15,165,53,37,8,2,33,87
+border-collie,"Louisville, Kentucky",2022-01-01,2026-12-13,177,45,28,20,7,18,80
+border-collie,"Austin, Texas",2022-01-01,2025-05-05,125,66,14,16,2,25,83
+border-terrier,"San José, California",2022-01-01,2026-12-15,64,38,17,45,0,,
+boston-terrier,"Louisville, Kentucky",2022-01-01,2026-12-13,57,25,51,19,5,,
+boxer,"Montgomery County, Maryland",2022-01-01,2026-12-16,119,43,39,5,12,31,51
+boxer,"San José, California",2022-01-01,2026-12-15,65,29,45,22,5,,
+boxer,"Louisville, Kentucky",2022-01-01,2026-12-13,473,59,21,11,10,28,278
+boxer,"Austin, Texas",2022-01-01,2025-05-05,156,55,25,17,3,56,86
+bulldog,"Montgomery County, Maryland",2022-01-01,2026-12-16,81,36,44,12,7,,
+bulldog,"San José, California",2022-01-01,2026-12-15,131,44,27,20,8,18,57
+bulldog,"Louisville, Kentucky",2022-01-01,2026-12-13,135,40,33,21,6,24,54
+bulldog,"Austin, Texas",2022-01-01,2025-05-05,96,31,27,34,7,24,30
+cairn-terrier,"San José, California",2022-01-01,2026-12-15,115,24,28,45,2,,
+cairn-terrier,"Louisville, Kentucky",2022-01-01,2026-12-13,78,38,31,26,5,11,30
+cairn-terrier,"Austin, Texas",2022-01-01,2025-05-05,109,41,19,37,2,9,45
+cane-corso,"Montgomery County, Maryland",2022-01-01,2026-12-16,64,48,28,2,20,24,31
+cane-corso,"San José, California",2022-01-01,2026-12-15,60,42,33,15,10,,
+cane-corso,"Louisville, Kentucky",2022-01-01,2026-12-13,218,46,28,6,19,21,100
+catahoula-leopard-dog,"Austin, Texas",2022-01-01,2025-05-05,108,65,21,13,1,54,70
+chihuahua,"Montgomery County, Maryland",2022-01-01,2026-12-16,304,36,42,21,2,10,108
+chihuahua,"San José, California",2022-01-01,2026-12-15,1741,38,32,26,3,17,668
+chihuahua,"Louisville, Kentucky",2022-01-01,2026-12-13,540,38,29,28,5,19,206
+chihuahua,"Austin, Texas",2022-01-01,2025-05-05,1025,50,19,29,2,7,510
+chow-chow,"Austin, Texas",2022-01-01,2025-05-05,53,45,21,30,4,,
+dachshund,"Montgomery County, Maryland",2022-01-01,2026-12-16,56,27,48,23,2,,
+dachshund,"San José, California",2022-01-01,2026-12-15,121,37,29,32,2,14,45
+dachshund,"Louisville, Kentucky",2022-01-01,2026-12-13,123,37,33,24,5,14,45
+dachshund,"Austin, Texas",2022-01-01,2025-05-05,235,40,25,34,1,8,95
+doberman-pinscher,"San José, California",2022-01-01,2026-12-15,111,42,34,21,3,30,47
+doberman-pinscher,"Austin, Texas",2022-01-01,2025-05-05,101,56,28,9,7,14,57
+french-bulldog,"Montgomery County, Maryland",2022-01-01,2026-12-16,74,24,49,26,1,,
+french-bulldog,"San José, California",2022-01-01,2026-12-15,359,54,30,13,3,11,193
+french-bulldog,"Louisville, Kentucky",2022-01-01,2026-12-13,68,28,47,16,7,,
+german-shepherd,"Montgomery County, Maryland",2022-01-01,2026-12-16,321,38,49,3,9,16,123
+german-shepherd,"San José, California",2022-01-01,2026-12-15,836,47,35,11,6,57,395
+german-shepherd,"Louisville, Kentucky",2022-01-01,2026-12-13,1188,41,34,15,9,20,492
+german-shepherd,"Austin, Texas",2022-01-01,2025-05-05,842,65,17,14,3,24,551
+golden-retriever,"Montgomery County, Maryland",2022-01-01,2026-12-16,62,24,69,6,0,,
+golden-retriever,"Louisville, Kentucky",2022-01-01,2026-12-13,113,39,33,25,4,16,44
+great-dane,"Louisville, Kentucky",2022-01-01,2026-12-13,57,30,23,32,16,,
+great-pyrenees,"Louisville, Kentucky",2022-01-01,2026-12-13,116,22,43,28,7,,
+great-pyrenees,"Austin, Texas",2022-01-01,2025-05-05,203,62,13,20,4,20,126
+jack-russell-terrier,"Montgomery County, Maryland",2022-01-01,2026-12-16,87,36,43,21,1,7,31
+jack-russell-terrier,"Louisville, Kentucky",2022-01-01,2026-12-13,214,49,29,17,5,14,105
+jack-russell-terrier,"Austin, Texas",2022-01-01,2025-05-05,83,49,23,27,1,8,41
+labrador-retriever,"Montgomery County, Maryland",2022-01-01,2026-12-16,412,44,42,7,6,15,183
+labrador-retriever,"San José, California",2022-01-01,2026-12-15,348,49,35,11,5,45,170
+labrador-retriever,"Louisville, Kentucky",2022-01-01,2026-12-13,1276,53,25,13,9,25,670
+labrador-retriever,"Austin, Texas",2022-01-01,2025-05-05,1076,63,20,14,3,37,678
+maltese,"Montgomery County, Maryland",2022-01-01,2026-12-16,138,31,43,22,2,7,43
+maltese,"San José, California",2022-01-01,2026-12-15,370,37,31,29,2,11,136
+maltese,"Louisville, Kentucky",2022-01-01,2026-12-13,87,34,34,26,3,18,30
+maltese,"Austin, Texas",2022-01-01,2025-05-05,79,30,34,35,0,,
+mastiff,"Louisville, Kentucky",2022-01-01,2026-12-13,134,57,24,8,10,29,77
+mastiff,"Austin, Texas",2022-01-01,2025-05-05,50,52,18,30,0,,
+miniature-pinscher,"Louisville, Kentucky",2022-01-01,2026-12-13,53,51,28,19,2,,
+miniature-poodle,"Montgomery County, Maryland",2022-01-01,2026-12-16,180,31,51,17,2,7,55
+miniature-poodle,"San José, California",2022-01-01,2026-12-15,321,34,33,30,3,10,109
+miniature-poodle,"Louisville, Kentucky",2022-01-01,2026-12-13,88,33,41,24,2,,
+miniature-poodle,"Austin, Texas",2022-01-01,2025-05-05,136,37,28,34,1,8,50
+miniature-schnauzer,"Austin, Texas",2022-01-01,2025-05-05,96,45,26,26,1,8,43
+norfolk-terrier,"San José, California",2022-01-01,2026-12-15,86,41,23,33,3,14,35
+parson-russell-terrier,"San José, California",2022-01-01,2026-12-15,89,43,22,34,1,16,38
+pit-bull,"Montgomery County, Maryland",2022-01-01,2026-12-16,1315,50,30,2,17,34,659
+pit-bull,"San José, California",2022-01-01,2026-12-15,1576,42,38,10,9,54,664
+pit-bull,"Louisville, Kentucky",2022-01-01,2026-12-13,3992,45,30,7,18,32,1816
+pit-bull,"Austin, Texas",2022-01-01,2025-05-05,2347,61,21,14,4,61,1431
+plott-hound,"Louisville, Kentucky",2022-01-01,2026-12-13,76,64,16,8,12,36,49
+plott-hound,"Austin, Texas",2022-01-01,2025-05-05,72,74,15,10,1,39,53
+pointer,"Austin, Texas",2022-01-01,2025-05-05,96,77,6,16,1,71,74
+pomeranian,"Montgomery County, Maryland",2022-01-01,2026-12-16,91,37,48,11,3,7,34
+pomeranian,"San José, California",2022-01-01,2026-12-15,143,22,48,23,6,11,31
+pomeranian,"Louisville, Kentucky",2022-01-01,2026-12-13,79,15,48,29,6,,
+pug,"San José, California",2022-01-01,2026-12-15,122,24,37,36,3,,
+pug,"Louisville, Kentucky",2022-01-01,2026-12-13,59,22,25,49,3,,
+pug,"Austin, Texas",2022-01-01,2025-05-05,77,21,26,52,1,,
+rat-terrier,"San José, California",2022-01-01,2026-12-15,66,45,23,32,0,18,30
+rat-terrier,"Louisville, Kentucky",2022-01-01,2026-12-13,57,40,30,19,9,,
+rat-terrier,"Austin, Texas",2022-01-01,2025-05-05,88,47,32,18,2,9,41
+rottweiler,"Montgomery County, Maryland",2022-01-01,2026-12-16,86,43,35,6,15,25,37
+rottweiler,"San José, California",2022-01-01,2026-12-15,78,51,28,13,8,41,40
+rottweiler,"Louisville, Kentucky",2022-01-01,2026-12-13,279,46,29,9,16,19,127
+rottweiler,"Austin, Texas",2022-01-01,2025-05-05,121,56,21,17,6,21,68
+shih-tzu,"Montgomery County, Maryland",2022-01-01,2026-12-16,243,22,61,16,1,9,54
+shih-tzu,"San José, California",2022-01-01,2026-12-15,151,25,44,30,1,14,38
+shih-tzu,"Louisville, Kentucky",2022-01-01,2026-12-13,306,32,36,28,4,12,97
+shih-tzu,"Austin, Texas",2022-01-01,2025-05-05,115,11,27,61,1,,
+siberian-husky,"Montgomery County, Maryland",2022-01-01,2026-12-16,405,37,54,3,6,13,149
+siberian-husky,"San José, California",2022-01-01,2026-12-15,652,43,44,8,5,48,281
+siberian-husky,"Louisville, Kentucky",2022-01-01,2026-12-13,357,38,49,8,6,17,134
+siberian-husky,"Austin, Texas",2022-01-01,2025-05-05,410,70,17,10,2,18,287
+standard-poodle,"Montgomery County, Maryland",2022-01-01,2026-12-16,58,33,53,10,3,,
+standard-poodle,"Louisville, Kentucky",2022-01-01,2026-12-13,156,51,32,10,6,12,80
+yorkshire-terrier,"Montgomery County, Maryland",2022-01-01,2026-12-16,216,27,57,12,3,6,58
+yorkshire-terrier,"San José, California",2022-01-01,2026-12-15,206,24,45,26,5,9,49
+yorkshire-terrier,"Louisville, Kentucky",2022-01-01,2026-12-13,209,22,44,30,4,15,46
+yorkshire-terrier,"Austin, Texas",2022-01-01,2025-05-05,135,25,23,49,1,5,34
+domestic-longhair,"Montgomery County, Maryland",2022-01-01,2026-12-16,172,66,11,10,13,12,113
+domestic-longhair,"San José, California",2022-01-01,2026-12-15,212,35,12,19,29,13,75
+domestic-longhair,"Louisville, Kentucky",2022-01-01,2026-12-13,254,50,17,11,17,16,126
+domestic-longhair,"Austin, Texas",2022-01-01,2025-05-05,254,57,10,24,8,9,145
+domestic-mediumhair,"Montgomery County, Maryland",2022-01-01,2026-12-16,351,66,12,12,11,15,231
+domestic-mediumhair,"San José, California",2022-01-01,2026-12-15,441,39,9,22,27,18,171
+domestic-mediumhair,"Louisville, Kentucky",2022-01-01,2026-12-13,303,50,12,9,24,15,152
+domestic-mediumhair,"Austin, Texas",2022-01-01,2025-05-05,434,56,7,29,6,10,243
+domestic-shorthair,"Montgomery County, Maryland",2022-01-01,2026-12-16,4177,71,11,9,8,15,2978
+domestic-shorthair,"San José, California",2022-01-01,2026-12-15,3393,42,8,18,29,18,1417
+domestic-shorthair,"Louisville, Kentucky",2022-01-01,2026-12-13,3812,53,11,11,21,19,2011
+domestic-shorthair,"Austin, Texas",2022-01-01,2025-05-05,5130,55,7,33,5,16,2799
+siamese,"Austin, Texas",2022-01-01,2025-05-05,176,63,10,22,4,10,111

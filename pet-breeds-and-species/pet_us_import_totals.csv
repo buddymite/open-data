@@ -1,0 +1,81 @@
+﻿pet_id,live_animals,shipments,wild,ranched,bred,unknown,last_year,top_origins
+syrian-hamster,371663,779,425,0,371238,0,June 2022,Czech Republic 201157; Canada 103420; Netherlands 56134; Spain 6186; United States 1300; Colombia 1290
+dwarf-hamster,1828994,2327,449,2650,1825892,3,June 2022,Czech Republic 1255911; Netherlands 566276; Spain 3000; Canada 1221; Poland 1200; United States 800
+guinea-pig,395678,1541,341,0,395333,4,June 2022,Canada 273808; Spain 47169; Peru 36940; Mexico 32337; Ecuador 1390; Netherlands 1308
+gerbil,119030,468,55,0,118975,0,June 2022,Czech Republic 80536; Netherlands 36663; Spain 1200; Canada 530; United States 75; France 18
+degu,174,13,0,0,174,0,June 2022,Netherlands 88; Czech Republic 56; Canada 24; Germany 3; United Kingdom 2; Ireland 1
+chinchilla,133249,1409,718,8940,123085,506,June 2022,Czech Republic 47357; Canada 32943; Mexico 20998; Netherlands 18586; Poland 12735; United States 392
+hedgehog,1701,59,0,0,1700,1,June 2022,Thailand 652; Czech Republic 518; United States 371; Hungary 84; Canada 57; Japan 8
+sugar-glider,15721,160,2460,1796,11308,157,June 2022,Indonesia 13528; Thailand 1587; Malaysia 353; Canada 83; United States 76; Japan 51
+budgie,136096,473,6673,42601,86764,58,June 2022,Canada 113037; China 7305; Belgium 6000; Guinea-Bissau 3570; Taiwan 1497; United Kingdom 1185
+cockatiel,70976,614,2751,2,68197,26,June 2022,South Africa 50110; Taiwan 11721; Belgium 3684; China 2200; Guinea-Bissau 1700; Austria 561
+canary,697077,910,9847,1300,685712,218,June 2022,Taiwan 272604; Belgium 229474; Australia 120487; Brazil 18911; Canada 10637; China 9950
+zebra-finch,11292,98,40,1205,10044,3,June 2022,Canada 4789; Belgium 4574; Austria 915; Guinea-Bissau 900; Portugal 40; United Kingdom 32
+lovebird,24539,530,634,0,23880,25,June 2022,South Africa 20327; Belgium 1866; Spain 519; Canada 448; Netherlands 353; China 254
+african-grey-parrot,1676,1412,135,10,1467,64,June 2022,United States 604; Canada 425; South Africa 243; United Kingdom 60; Saudi Arabia 27; Germany 25
+amazon-parrot,3432,742,2764,26,587,55,June 2022,Guyana 2465; United States 314; Canada 147; Nicaragua 108; Mexico 88; Panama 50
+blue-and-yellow-macaw,757,360,391,3,346,17,June 2022,Guyana 336; United States 161; Canada 121; Senegal 58; Suriname 31; Philippines 6
+cockatoo,578,550,28,1,512,37,June 2022,United States 246; Canada 219; South Africa 12; Australia 12; United Kingdom 11; Saudi Arabia 6
+conure,529,414,10,1,502,16,June 2022,United States 282; Canada 167; Belgium 34; Mexico 5; Thailand 3; United Kingdom 3
+ring-necked-parakeet,75315,353,14370,0,60940,5,June 2022,Senegal 55384; South Africa 10483; Australia 2833; Belgium 2775; Guinea-Bissau 2520; Mozambique 800
+monk-parakeet,254,179,39,0,200,15,June 2022,United States 131; Canada 64; Mexico 42; Uruguay 3; Cayman Islands 2; Italy 2
+eclectus-parrot,208,190,6,0,199,3,June 2022,United States 93; Canada 84; Australia 5; Antigua & Barbuda 4; Hong Kong 3; Mexico 3
+goldfish,50560436,7205,3622403,165444,46702433,70156,2014,China 19379978; Hong Kong 19333714; Malaysia 5523491; Singapore 3997022; Thailand 1483309; Israel 349711
+betta,1305546,2183,283332,23573,997874,767,2014,Thailand 1229598; Vietnam 23420; Indonesia 20086; Malaysia 10454; Sri Lanka 8000; Singapore 7207
+guppy,14900479,1097,11363594,1749,3534960,176,2014,Trinidad and Tobago 14736880; Italy 66000; Thailand 44947; Sri Lanka 14490; Singapore 10154; Vietnam 9480
+seahorse,418839,3364,162016,0,246142,10681,2014,Vietnam 291850; Indonesia 35000; Sri Lanka 29164; Brazil 21083; Australia 17414; Philippines 13808
+hermanns-tortoise,29550,336,2914,0,26628,8,June 2022,North Macedonia 12000; Slovenia 7551; Czech Republic 3936; Uzbekistan 3700; Croatia 1959; Germany 123
+russian-tortoise,493274,502,431885,12879,35249,13261,June 2022,Uzbekistan 431980; Tajikistan 27058; Ukraine 25124; Russia 3584; Turkey 1600; South Korea 1600
+greek-tortoise,46946,236,33929,1500,11488,29,June 2022,Lebanon 17763; Jordan 17109; Syria 7706; Libya 1407; Ukraine 718; Mali 674
+sulcata-tortoise,438,48,35,2,378,23,June 2022,United States 364; Mali 26; Canada 10; Mexico 7; Saudi Arabia 3; El Salvador 2
+red-footed-tortoise,94683,1733,15747,1159,77729,48,June 2022,Venezuela 61479; Guyana 8786; Colombia 7025; Brazil 5719; El Salvador 5393; Suriname 4598
+leopard-tortoise,2430,35,2363,20,27,20,June 2022,Mozambique 1600; Zambia 490; South Africa 202; Tanzania 75; United States 27; Suriname 6
+red-eared-slider,433439,1035,249378,80300,100633,3128,June 2022,United States 279060; China 129030; Hong Kong 4898; Singapore 1301; Cote d’Ivoire 705; Nicaragua 585
+eastern-box-turtle,263,54,177,0,44,42,June 2022,United States 181; Canada 18; Mexico 10; Uruguay 3; France 2
+ball-python,2265434,3828,293407,1878837,86479,6711,June 2022,Togo 999035; Ghana 618057; Benin 614195; Niger 8617; Canada 4241; Germany 3563
+burmese-python,77034,476,17591,0,59322,121,June 2022,Vietnam 71977; Czech Republic 3884; Indonesia 457; China 256; Netherlands 153; United States 82
+reticulated-python,66133,967,37759,22203,6169,2,June 2022,Indonesia 19975; Togo 18708; Benin 15928; Ghana 6562; Vietnam 2717; Singapore 941
+carpet-python,5092,566,1672,0,3420,0,June 2022,Indonesia 2413; Germany 1639; Canada 425; United Kingdom 203; Sweden 115; Norway 98
+green-tree-python,44306,1322,3047,0,41228,31,June 2022,Indonesia 44155; United States 25; Denmark 25; Malaysia 22; Canada 21; Japan 18
+boa-constrictor,281488,3151,27738,720,252824,206,June 2022,Colombia 182361; Nicaragua 56510; Guyana 13295; El Salvador 7734; Suriname 7723; Czech Republic 2375
+green-anaconda,8522,891,8427,0,85,10,June 2022,Guyana 7310; Suriname 1102; Indonesia 40; Peru 30; Guatemala 20; Syria 19
+corn-snake,23261,392,2400,30,20799,32,June 2022,Germany 7873; Netherlands 5652; Canada 2421; United States 1421; France 1377; Hong Kong 1343
+king-snake,2856,149,561,0,2291,4,June 2022,Hong Kong 614; Canada 558; Russia 469; United States 362; Germany 276; Netherlands 189
+milk-snake,7219,531,3144,0,4023,52,June 2022,Nicaragua 3262; Honduras 1780; Germany 360; Canada 357; Guatemala 297; United States 291
+western-hognose-snake,10360,160,3342,0,7018,0,June 2022,Netherlands 4718; Germany 4528; United States 307; Togo 300; Canada 191; United Kingdom 91
+garter-snake,3769,88,3303,0,441,25,June 2022,Canada 3406; Netherlands 168; United States 146; Germany 37; Czech Republic 12
+leopard-gecko,36145,743,7092,1,29041,11,June 2022,United Kingdom 12476; El Salvador 6579; Canada 5595; Pakistan 2781; Ukraine 2353; United States 2347
+crested-gecko,8832,355,504,0,8319,9,June 2022,Canada 6708; Netherlands 956; South Korea 459; Germany 294; United States 286; Belgium 43
+tokay-gecko,393225,2487,382683,0,9016,1526,June 2022,Vietnam 184984; Indonesia 181887; Malaysia 12986; Thailand 11499; Benin 380; Togo 350
+bearded-dragon,1536019,1905,25906,3,1510087,23,June 2022,El Salvador 1186713; Thailand 304754; Peru 15339; Czech Republic 12611; Netherlands 4820; Germany 4314
+green-iguana,4040701,2842,297682,5917,3726812,10290,June 2022,El Salvador 2775062; Colombia 1123851; Suriname 87627; Guatemala 29083; Nicaragua 12682; Liechtenstein 4010
+veiled-chameleon,107234,454,8244,570,98412,8,June 2022,Czech Republic 51149; Slovakia 17828; Thailand 15626; Yemen 5931; Jordan 5742; Ukraine 5500
+panther-chameleon,29762,623,17358,810,11554,40,June 2022,Madagascar 17613; Czech Republic 5631; Canada 1593; Netherlands 1436; Indonesia 1192; Germany 950
+blue-tongued-skink,54212,1300,38526,0,15685,1,June 2022,Indonesia 51064; Hong Kong 2158; Ukraine 225; El Salvador 161; Germany 147; Canada 89
+green-anole,5466,40,5436,0,6,24,June 2022,United States 5274; Haiti 179; Canada 6; Belgium 3; Mexico 2; Cayman Islands 1
+chinese-water-dragon,1433330,1872,1366104,500,53384,13342,June 2022,Vietnam 1427317; Venezuela 2488; China 1240; Malaysia 793; United States 371; Thailand 300
+uromastyx,284743,1340,251579,3556,29008,600,June 2022,Mali 181835; Niger 49557; Jordan 10959; Togo 9418; Ghana 8510; Chad 4632
+argentine-tegu,13488,114,2048,2588,8850,2,June 2022,Argentina 7199; Uruguay 2153; Colombia 1499; Paraguay 1283; Thailand 589; Guyana 499
+savannah-monitor,487516,2459,246850,237597,2322,747,June 2022,Ghana 193495; Togo 192671; Benin 97625; Niger 2609; Thailand 400; Mali 315
+water-monitor,48244,1518,44934,0,3310,0,June 2022,Indonesia 47439; Malaysia 692; United Kingdom 45; Costa Rica 39; Netherlands 12; Iceland 10
+spectacled-caiman,9586,45,7408,0,1808,370,June 2022,Guyana 6360; Guatemala 2400; Colombia 753; Suriname 33; Canada 25; Vietnam 10
+dwarf-caiman,7604,652,7578,0,8,18,June 2022,Guyana 7583; Indonesia 18; United States 2
+nile-crocodile,718,15,112,2,604,0,June 2022,Madagascar 412; South Africa 300; Zimbabwe 4
+axolotl,1503,23,40,0,1463,0,June 2022,Czech Republic 1161; Germany 234; United States 70; Vietnam 14; Uruguay 8; Canada 7
+whites-tree-frog,728174,1670,626095,195,99677,2207,June 2022,Indonesia 679979; United Kingdom 17070; Germany 10225; Taiwan 4061; Canada 3414; China 2600
+pacman-frog,89170,408,14317,0,74751,102,June 2022,Thailand 40054; Taiwan 37831; Japan 4529; Suriname 1541; Paraguay 1538; United States 1425
+african-clawed-frog,1807173,1921,857996,1934,933583,13660,June 2022,Hong Kong 1359835; Chile 188527; China 175724; Nigeria 57535; Ukraine 7000; Singapore 4299
+poison-dart-frog,86507,894,16146,1887,68422,52,June 2022,Panama 54054; Nicaragua 13170; Suriname 10100; Guyana 3732; Canada 2171; Netherlands 1708
+fire-bellied-toad,4943021,2463,3012403,8700,1921918,0,June 2022,China 2887476; South Korea 1388161; Hong Kong 454273; Kenya 30000; Switzerland 14002; Cote d’Ivoire 13500
+red-eyed-tree-frog,436197,1514,45824,1640,385562,3171,June 2022,Nicaragua 405325; Panama 13294; Guatemala 8826; Honduras 5553; Mexico 1395; El Salvador 584
+tiger-salamander,415,6,248,0,127,40,June 2022,United States 313; Canada 2
+chilean-rose-tarantula,163529,156,141722,0,21799,8,June 2022,Chile 157877; Germany 4137; Poland 1396; Bolivia 40; Canada 20; United States 17
+mexican-red-knee-tarantula,57868,169,0,0,57866,2,June 2022,Mexico 22616; Germany 15293; Czech Republic 6742; Hungary 3535; Netherlands 3113; Austria 2210
+emperor-scorpion,1200977,1687,921335,273657,1420,4565,June 2022,Ghana 712129; Togo 381996; Benin 65301; Congo 12100; Mali 10150; Democratic Republic of the Congo 6500
+asian-forest-scorpion,189971,868,174047,100,15284,540,June 2022,Vietnam 168970; Malaysia 8955; Hong Kong 4746; China 2600; Thailand 1846; Venezuela 1038
+hermit-crab,34622381,1409,33899884,0,25042,697455,2014,Haiti 32365376; Indonesia 1312325; Ecuador 451333; Nicaragua 148325; Belize 78939; Honduras 70500
+giant-centipede,55723,833,51746,50,3709,218,2014,Vietnam 22429; China 12416; Tanzania 12133; Haiti 2739; Malaysia 2457; Hong Kong 1297
+fennec-fox,498,31,470,0,28,0,June 2022,Sudan 422; South Africa 20; Ghana 8; Germany 6; Australia 1; France 1
+capybara,100,45,91,0,7,2,June 2022,Guyana 57; Paraguay 26; Suriname 10; Canada 6; United States 1
+serval,280,181,6,2,270,2,June 2022,Canada 104; South Africa 91; United Kingdom 22; United States 15; Germany 14; Slovakia 5
+common-marmoset,2949,352,0,0,2949,0,June 2022,United Kingdom 1435; South Africa 1237; Saudi Arabia 170; Germany 57; Japan 35; France 12

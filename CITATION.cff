@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the dataset by its DOI."
+title: "BuddyMite open data"
+type: dataset
+authors:
+  - family-names: Saha
+    given-names: "Nakshatra Ranjan"
+    orcid: "https://orcid.org/0009-0005-1033-3823"
+version: "2026.12"
+date-released: 2026-12-17
+license: CC-BY-4.0
+url: "https://buddymite.in/data/"
+repository-code: "https://github.com/buddymite/open-data"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25353297"
+    description: "UK vet prices 2026: published prices at 1,484 practices (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25355271"
+    description: "Pet food and pet product recalls in the US, Canada and UK, 2002 to 2026 (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25356781"
+    description: "Dog and cat breeds and exotic pets: lifespan, weight, trade and study findings, 2026 (all versions)"
+keywords:
+  - pets
+  - pet food recalls
+  - vet prices
+  - dog breeds
+  - cat breeds
+  - exotic pets
+  - open data

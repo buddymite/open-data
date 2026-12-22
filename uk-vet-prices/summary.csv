@@ -1,0 +1,398 @@
+﻿service_id,service,region,practices,lowest,quarter_pay_less_than,median,quarter_pay_more_than,highest
+consult-first,First consultation,All of the UK,1484,39,59.0,61.0,66.0,83
+consult-first,First consultation,East Midlands,107,45,55.0,59.0,63.0,69
+consult-first,First consultation,East of England,168,50,60.0,63.0,67.0,77
+consult-first,First consultation,London,96,57,63.75,67.0,69.0,83
+consult-first,First consultation,North East,48,48,60.0,63.0,65.5,70
+consult-first,First consultation,North West,125,47,55.0,59.0,60.0,69
+consult-first,First consultation,Northern Ireland,33,40,45.0,45.0,50.0,59
+consult-first,First consultation,Scotland,125,39,59.0,60.0,63.0,71
+consult-first,First consultation,South East,290,50,62.25,66.0,69.0,78
+consult-first,First consultation,South West,197,48,59.0,63.0,67.0,75
+consult-first,First consultation,Wales,73,42.69,55.0,59.0,60.0,67
+consult-first,First consultation,West Midlands,137,42.69,59.0,60.0,63.0,68
+consult-first,First consultation,Yorkshire and The Humber,85,45,55.0,56.0,59.0,71
+consult-repeat,Repeat consultation,All of the UK,1481,33,54.0,59.0,61.0,80
+consult-repeat,Repeat consultation,East Midlands,107,40,50.0,55.0,60.0,69
+consult-repeat,Repeat consultation,East of England,168,41,54.0,59.0,63.0,69
+consult-repeat,Repeat consultation,London,94,47,57.0,60.0,62.0,80
+consult-repeat,Repeat consultation,North East,48,41,59.0,60.0,63.0,70
+consult-repeat,Repeat consultation,North West,125,41,50.0,55.0,59.0,65
+consult-repeat,Repeat consultation,Northern Ireland,33,33,44.4,45.0,45.0,59
+consult-repeat,Repeat consultation,Scotland,125,33,55.0,59.0,60.0,65
+consult-repeat,Repeat consultation,South East,289,40,57.0,61.0,64.0,73
+consult-repeat,Repeat consultation,South West,197,39,56.0,59.0,63.0,69
+consult-repeat,Repeat consultation,Wales,73,34.36,52.0,55.0,59.0,67
+consult-repeat,Repeat consultation,West Midlands,137,34.36,52.0,57.0,60.0,63
+consult-repeat,Repeat consultation,Yorkshire and The Humber,85,40,52.0,55.0,59.0,65
+consult-nurse,Nurse consultation,All of the UK,1423,17,29.0,33.0,37.0,55.81
+consult-nurse,Nurse consultation,East Midlands,104,20,26.0,30.0,35.0,47
+consult-nurse,Nurse consultation,East of England,163,23,28.0,33.0,35.0,55.81
+consult-nurse,Nurse consultation,London,90,26,29.0,31.0,34.75,45
+consult-nurse,Nurse consultation,North East,39,22,32.5,37.0,44.29,50
+consult-nurse,Nurse consultation,North West,119,24,28.0,30.0,35.0,42
+consult-nurse,Nurse consultation,Northern Ireland,30,18,25.0,26.0,28.5,34
+consult-nurse,Nurse consultation,Scotland,120,17,30.0,35.0,37.0,47
+consult-nurse,Nurse consultation,South East,284,23,31.0,35.0,37.0,47
+consult-nurse,Nurse consultation,South West,195,22,31.5,36.0,40.0,45
+consult-nurse,Nurse consultation,Wales,65,18,27.0,33.0,36.0,39
+consult-nurse,Nurse consultation,West Midlands,132,20.82,28.75,33.0,37.0,42
+consult-nurse,Nurse consultation,Yorkshire and The Humber,82,19,26.0,33.0,39.0,47
+microchip,Microchipping,All of the UK,1484,15,26.0,35.0,40.0,63.04
+microchip,Microchipping,East Midlands,107,18,30.0,33.0,37.0,47
+microchip,Microchipping,East of England,168,22,30.0,30.0,40.0,63.04
+microchip,Microchipping,London,96,22,33.75,36.0,43.0,50
+microchip,Microchipping,North East,48,22,22.0,26.0,37.0,40
+microchip,Microchipping,North West,125,18,26.0,30.0,37.0,45
+microchip,Microchipping,Northern Ireland,33,20,22.0,30.0,33.0,47
+microchip,Microchipping,Scotland,125,20,28.0,39.0,43.0,50
+microchip,Microchipping,South East,290,22,22.0,36.0,43.0,55
+microchip,Microchipping,South West,197,17,22.0,37.0,43.0,50
+microchip,Microchipping,Wales,73,15,30.0,37.0,40.0,50
+microchip,Microchipping,West Midlands,137,15,26.0,37.0,40.0,50
+microchip,Microchipping,Yorkshire and The Humber,85,22,30.0,35.0,40.0,50
+vacc-primary-dog,"First vaccinations, dog",All of the UK,1479,48,93.0,105.0,115.0,169
+vacc-primary-dog,"First vaccinations, dog",East Midlands,107,75,87.0,93.0,97.0,135
+vacc-primary-dog,"First vaccinations, dog",East of England,168,48,98.0,108.0,120.25,155
+vacc-primary-dog,"First vaccinations, dog",London,96,87,97.0,105.0,110.0,160
+vacc-primary-dog,"First vaccinations, dog",North East,48,78,96.0,115.0,118.0,130
+vacc-primary-dog,"First vaccinations, dog",North West,125,65,93.0,95.0,105.0,135
+vacc-primary-dog,"First vaccinations, dog",Northern Ireland,33,75,75.0,78.0,87.0,108
+vacc-primary-dog,"First vaccinations, dog",Scotland,125,75,97.0,109.0,125.0,161
+vacc-primary-dog,"First vaccinations, dog",South East,289,72,101.0,119.0,125.0,169
+vacc-primary-dog,"First vaccinations, dog",South West,195,80,97.0,105.0,113.0,140
+vacc-primary-dog,"First vaccinations, dog",Wales,72,65,87.0,97.0,105.0,119
+vacc-primary-dog,"First vaccinations, dog",West Midlands,137,50,87.0,90.0,97.0,127
+vacc-primary-dog,"First vaccinations, dog",Yorkshire and The Humber,84,50,91.5,93.0,105.5,129
+vacc-primary-cat,"First vaccinations, cat",All of the UK,1483,46,93.0,105.0,115.0,193
+vacc-primary-cat,"First vaccinations, cat",East Midlands,107,75,91.0,97.0,100.0,136
+vacc-primary-cat,"First vaccinations, cat",East of England,168,46,98.5,109.0,119.47,193
+vacc-primary-cat,"First vaccinations, cat",London,96,87,97.0,105.0,114.25,156
+vacc-primary-cat,"First vaccinations, cat",North East,48,70,97.0,114.2,115.5,135
+vacc-primary-cat,"First vaccinations, cat",North West,125,65,93.0,97.0,105.0,121
+vacc-primary-cat,"First vaccinations, cat",Northern Ireland,33,75,75.0,75.0,93.0,104
+vacc-primary-cat,"First vaccinations, cat",Scotland,125,75,97.0,109.0,122.0,179
+vacc-primary-cat,"First vaccinations, cat",South East,290,75,104.25,119.0,125.0,161
+vacc-primary-cat,"First vaccinations, cat",South West,197,80,97.0,105.0,109.0,135
+vacc-primary-cat,"First vaccinations, cat",Wales,73,65,87.0,97.0,105.0,119
+vacc-primary-cat,"First vaccinations, cat",West Midlands,137,50,87.0,93.0,95.0,119
+vacc-primary-cat,"First vaccinations, cat",Yorkshire and The Humber,84,50,93.0,96.0,105.0,125
+booster-dog,"Yearly booster, dog",All of the UK,1480,25,67.0,75.0,80.0,121
+booster-dog,"Yearly booster, dog",East Midlands,107,49,63.0,69.0,75.0,96
+booster-dog,"Yearly booster, dog",East of England,168,57,70.0,75.0,80.25,103
+booster-dog,"Yearly booster, dog",London,96,63,72.0,79.0,85.0,103
+booster-dog,"Yearly booster, dog",North East,48,59,67.0,84.0,85.0,91
+booster-dog,"Yearly booster, dog",North West,125,56,64.0,70.0,75.0,85
+booster-dog,"Yearly booster, dog",Northern Ireland,33,49,49.0,49.0,57.0,76
+booster-dog,"Yearly booster, dog",Scotland,125,49,70.0,75.0,80.0,121
+booster-dog,"Yearly booster, dog",South East,289,62,74.0,80.0,89.0,111
+booster-dog,"Yearly booster, dog",South West,195,57,70.0,75.0,80.0,91
+booster-dog,"Yearly booster, dog",Wales,72,44.85,67.0,70.0,75.0,85
+booster-dog,"Yearly booster, dog",West Midlands,137,25,63.0,67.0,70.0,87
+booster-dog,"Yearly booster, dog",Yorkshire and The Humber,85,25,63.0,63.0,73.0,92
+booster-cat,"Yearly booster, cat",All of the UK,1483,25,67.0,75.0,81.0,121
+booster-cat,"Yearly booster, cat",East Midlands,107,49,64.0,70.0,75.0,96
+booster-cat,"Yearly booster, cat",East of England,168,53.23,70.0,77.0,85.0,111
+booster-cat,"Yearly booster, cat",London,96,67,75.0,79.5,86.0,119
+booster-cat,"Yearly booster, cat",North East,48,59,67.0,84.0,85.0,91
+booster-cat,"Yearly booster, cat",North West,125,57,67.0,70.0,75.0,85
+booster-cat,"Yearly booster, cat",Northern Ireland,33,45,49.0,49.0,57.0,76
+booster-cat,"Yearly booster, cat",Scotland,125,49,70.0,75.0,80.0,121
+booster-cat,"Yearly booster, cat",South East,290,63,75.0,80.0,89.0,113
+booster-cat,"Yearly booster, cat",South West,197,57,70.0,75.0,80.0,91
+booster-cat,"Yearly booster, cat",Wales,73,44.61,67.0,70.0,75.0,85
+booster-cat,"Yearly booster, cat",West Midlands,137,25,63.0,67.0,70.0,86
+booster-cat,"Yearly booster, cat",Yorkshire and The Humber,84,25,63.0,63.5,71.5,92
+kennel-cough,Kennel cough vaccine,All of the UK,1479,25,55.0,60.0,65.0,123
+kennel-cough,Kennel cough vaccine,East Midlands,107,37,54.0,57.0,60.0,75
+kennel-cough,Kennel cough vaccine,East of England,168,40,59.0,63.0,66.25,87
+kennel-cough,Kennel cough vaccine,London,96,50,62.0,67.0,71.0,85
+kennel-cough,Kennel cough vaccine,North East,48,49,55.0,57.0,63.5,67
+kennel-cough,Kennel cough vaccine,North West,125,46,53.0,58.0,63.0,83
+kennel-cough,Kennel cough vaccine,Northern Ireland,33,42,49.0,51.0,57.0,69
+kennel-cough,Kennel cough vaccine,Scotland,125,35,53.0,60.0,65.0,90
+kennel-cough,Kennel cough vaccine,South East,289,51,59.0,63.0,69.0,123
+kennel-cough,Kennel cough vaccine,South West,195,50,54.0,59.0,65.0,75
+kennel-cough,Kennel cough vaccine,Wales,72,37.7,54.5,59.0,61.0,75
+kennel-cough,Kennel cough vaccine,West Midlands,137,25,51.0,54.0,57.0,70
+kennel-cough,Kennel cough vaccine,Yorkshire and The Humber,84,25,50.0,56.0,59.0,70
+health-certificate,Animal health certificate for travel,All of the UK,1356,90,250.0,289.0,289.0,333
+health-certificate,Animal health certificate for travel,East Midlands,103,175,260.0,285.0,289.0,317
+health-certificate,Animal health certificate for travel,East of England,166,99,259.0,289.0,289.0,317
+health-certificate,Animal health certificate for travel,London,94,124.2,249.0,249.0,279.0,317
+health-certificate,Animal health certificate for travel,North East,47,225,230.0,289.0,317.0,317
+health-certificate,Animal health certificate for travel,North West,107,179,230.0,279.0,289.0,317
+health-certificate,Animal health certificate for travel,Northern Ireland,17,155,214.0,285.0,317.0,317
+health-certificate,Animal health certificate for travel,Scotland,123,165,245.0,289.0,289.0,317
+health-certificate,Animal health certificate for travel,South East,252,124.9,259.0,289.0,317.0,317
+health-certificate,Animal health certificate for travel,South West,184,99,253.75,289.0,289.0,317
+health-certificate,Animal health certificate for travel,Wales,61,122.6,250.0,289.0,289.0,317
+health-certificate,Animal health certificate for travel,West Midlands,129,122.6,275.0,289.0,289.0,333
+health-certificate,Animal health certificate for travel,Yorkshire and The Humber,73,90,259.0,289.0,317.0,317
+prescription,Written prescription fee,All of the UK,1483,17.5,21.98,27.5,34.0,47
+prescription,Written prescription fee,East Midlands,107,21,21.0,27.0,33.0,39
+prescription,Written prescription fee,East of England,168,20,21.0,27.0,32.25,38
+prescription,Written prescription fee,London,95,21,21.0,21.0,27.0,41
+prescription,Written prescription fee,North East,48,21,27.0,27.0,30.0,35
+prescription,Written prescription fee,North West,125,21,21.0,28.0,32.0,38
+prescription,Written prescription fee,Northern Ireland,33,21,25.0,27.0,31.5,47
+prescription,Written prescription fee,Scotland,125,19.94,27.0,31.0,35.0,40
+prescription,Written prescription fee,South East,290,20,26.62,27.0,34.0,41
+prescription,Written prescription fee,South West,197,20,27.0,31.0,34.5,40
+prescription,Written prescription fee,Wales,73,17.5,27.0,31.0,34.0,47
+prescription,Written prescription fee,West Midlands,137,17.5,27.0,31.0,34.0,44
+prescription,Written prescription fee,Yorkshire and The Humber,85,20,27.0,30.0,35.0,40
+castration-cat,"Castration, cat",All of the UK,1483,67.98,99.0,109.0,119.0,221
+castration-cat,"Castration, cat",East Midlands,107,83,93.0,99.0,109.0,125
+castration-cat,"Castration, cat",East of England,168,74,99.0,111.0,120.0,140
+castration-cat,"Castration, cat",London,96,74,115.0,129.0,139.0,221
+castration-cat,"Castration, cat",North East,48,83,105.0,109.0,109.0,119
+castration-cat,"Castration, cat",North West,125,92,99.0,109.0,115.0,135
+castration-cat,"Castration, cat",Northern Ireland,33,75,75.0,82.0,91.0,118
+castration-cat,"Castration, cat",Scotland,125,75,100.0,115.0,125.0,149
+castration-cat,"Castration, cat",South East,290,80.4,109.0,117.0,125.0,149
+castration-cat,"Castration, cat",South West,197,83,101.0,111.0,115.0,146
+castration-cat,"Castration, cat",Wales,73,67.98,99.0,109.0,110.0,149
+castration-cat,"Castration, cat",West Midlands,137,67.98,99.0,104.0,109.0,138
+castration-cat,"Castration, cat",Yorkshire and The Humber,84,85,93.0,102.0,109.0,138
+castration-small,"Castration, small dog",All of the UK,1480,113,248.0,274.0,309.0,421
+castration-small,"Castration, small dog",East Midlands,107,199,240.5,245.0,268.0,355
+castration-small,"Castration, small dog",East of England,168,194,263.75,274.0,300.75,355
+castration-small,"Castration, small dog",London,96,233,281.0,308.0,335.0,383
+castration-small,"Castration, small dog",North East,48,196,252.0,268.0,289.0,319
+castration-small,"Castration, small dog",North West,125,186,252.0,272.0,289.0,375
+castration-small,"Castration, small dog",Northern Ireland,33,173,199.0,219.0,245.0,289
+castration-small,"Castration, small dog",Scotland,125,199,256.0,309.0,335.0,421
+castration-small,"Castration, small dog",South East,289,113,262.0,297.0,335.0,399
+castration-small,"Castration, small dog",South West,196,200,251.75,271.0,309.0,375
+castration-small,"Castration, small dog",Wales,72,177,245.0,265.0,294.0,399
+castration-small,"Castration, small dog",West Midlands,137,186.67,242.0,265.0,289.0,335
+castration-small,"Castration, small dog",Yorkshire and The Humber,84,196,245.0,286.0,301.5,335
+castration-medium,"Castration, medium dog",All of the UK,1480,125,265.0,296.0,335.0,453
+castration-medium,"Castration, medium dog",East Midlands,107,199,245.0,265.0,296.5,355
+castration-medium,"Castration, medium dog",East of England,168,199,265.0,309.0,335.0,357
+castration-medium,"Castration, medium dog",London,96,259,304.25,335.0,355.0,425
+castration-medium,"Castration, medium dog",North East,48,219,265.0,289.0,309.0,348
+castration-medium,"Castration, medium dog",North West,125,207,270.0,289.0,302.0,375
+castration-medium,"Castration, medium dog",Northern Ireland,33,192,199.0,238.44,265.0,289
+castration-medium,"Castration, medium dog",Scotland,125,199,289.0,309.0,335.0,453
+castration-medium,"Castration, medium dog",South East,289,125,289.0,322.0,355.0,433
+castration-medium,"Castration, medium dog",South West,196,219,281.0,300.0,312.0,375
+castration-medium,"Castration, medium dog",Wales,72,199,265.0,287.0,303.75,399
+castration-medium,"Castration, medium dog",West Midlands,137,199,265.0,284.0,299.0,356
+castration-medium,"Castration, medium dog",Yorkshire and The Humber,84,199,263.75,289.0,315.0,341
+castration-large,"Castration, large dog",All of the UK,1480,163,319.0,353.0,386.25,555
+castration-large,"Castration, large dog",East Midlands,107,235,295.0,325.0,348.0,400
+castration-large,"Castration, large dog",East of England,168,229,331.25,369.0,399.0,458
+castration-large,"Castration, large dog",London,96,329,372.75,409.5,451.0,553
+castration-large,"Castration, large dog",North East,48,255,289.0,334.5,354.0,459
+castration-large,"Castration, large dog",North West,125,259,325.0,345.0,367.0,435
+castration-large,"Castration, large dog",Northern Ireland,33,229,255.0,282.73,309.0,349
+castration-large,"Castration, large dog",Scotland,125,199,319.0,355.0,379.0,488
+castration-large,"Castration, large dog",South East,289,163,352.0,382.0,415.0,555
+castration-large,"Castration, large dog",South West,196,249,335.0,353.5,369.0,446
+castration-large,"Castration, large dog",Wales,72,232,295.0,334.5,369.0,479
+castration-large,"Castration, large dog",West Midlands,137,235,305.0,325.0,349.0,405
+castration-large,"Castration, large dog",Yorkshire and The Humber,84,235,309.0,336.5,361.5,465
+castration-giant,"Castration, dog over 40 kg",All of the UK,1475,175,363.0,405.0,444.0,675
+castration-giant,"Castration, dog over 40 kg",East Midlands,107,265,339.0,359.0,405.0,469
+castration-giant,"Castration, dog over 40 kg",East of England,168,259,369.0,410.0,461.25,508
+castration-giant,"Castration, dog over 40 kg",London,96,345,423.0,465.0,486.0,595
+castration-giant,"Castration, dog over 40 kg",North East,48,295,335.0,375.0,410.0,511
+castration-giant,"Castration, dog over 40 kg",North West,125,265,365.0,399.0,423.0,519
+castration-giant,"Castration, dog over 40 kg",Northern Ireland,33,269,299.0,325.0,359.0,375
+castration-giant,"Castration, dog over 40 kg",Scotland,125,199,369.0,405.0,444.0,515
+castration-giant,"Castration, dog over 40 kg",South East,289,175,395.0,436.0,469.0,675
+castration-giant,"Castration, dog over 40 kg",South West,195,275,379.0,405.0,425.5,495
+castration-giant,"Castration, dog over 40 kg",Wales,68,266,355.0,375.0,419.0,549
+castration-giant,"Castration, dog over 40 kg",West Midlands,137,245,335.0,372.0,397.0,475
+castration-giant,"Castration, dog over 40 kg",Yorkshire and The Humber,84,245,355.0,405.0,435.0,539
+spay-cat,"Spay, cat",All of the UK,1483,99,145.0,155.0,169.0,271
+spay-cat,"Spay, cat",East Midlands,107,109,135.0,145.0,155.0,178
+spay-cat,"Spay, cat",East of England,168,114,142.75,159.5,175.0,199
+spay-cat,"Spay, cat",London,96,136,162.75,175.0,189.0,271
+spay-cat,"Spay, cat",North East,48,119,155.0,165.0,171.0,188
+spay-cat,"Spay, cat",North West,125,119,145.0,155.0,165.0,222
+spay-cat,"Spay, cat",Northern Ireland,33,99,99.0,109.0,126.6,142
+spay-cat,"Spay, cat",Scotland,125,99,149.0,165.0,175.0,199
+spay-cat,"Spay, cat",South East,290,119,155.0,165.0,175.0,199
+spay-cat,"Spay, cat",South West,197,116,145.0,155.0,165.0,199
+spay-cat,"Spay, cat",Wales,73,99,135.0,155.0,157.0,199
+spay-cat,"Spay, cat",West Midlands,137,105,135.0,145.0,155.0,192
+spay-cat,"Spay, cat",Yorkshire and The Humber,84,113,135.0,145.0,155.0,170
+spay-small,"Spay, small dog",All of the UK,1475,218,341.0,383.0,429.0,549
+spay-small,"Spay, small dog",East Midlands,107,256,335.0,337.0,365.0,459
+spay-small,"Spay, small dog",East of England,168,250,352.75,387.0,413.75,489
+spay-small,"Spay, small dog",London,96,291,365.0,395.0,421.5,524
+spay-small,"Spay, small dog",North East,48,275,353.0,368.5,395.0,423
+spay-small,"Spay, small dog",North West,125,252,332.0,365.0,395.0,489
+spay-small,"Spay, small dog",Northern Ireland,33,218,275.0,285.5,335.0,335
+spay-small,"Spay, small dog",Scotland,122,275,365.0,429.0,459.0,519
+spay-small,"Spay, small dog",South East,289,270,367.0,395.0,459.0,549
+spay-small,"Spay, small dog",South West,195,229,365.0,395.0,429.0,549
+spay-small,"Spay, small dog",Wales,71,231,335.0,395.0,429.0,549
+spay-small,"Spay, small dog",West Midlands,137,247.35,335.0,359.0,365.0,429
+spay-small,"Spay, small dog",Yorkshire and The Humber,84,269,306.0,365.0,395.0,459
+spay-medium,"Spay, medium dog",All of the UK,1475,257,365.0,398.0,437.0,616
+spay-medium,"Spay, medium dog",East Midlands,107,296,335.0,365.0,395.0,459
+spay-medium,"Spay, medium dog",East of England,168,275,385.0,416.0,451.25,513
+spay-medium,"Spay, medium dog",London,96,342,402.5,431.0,466.75,616
+spay-medium,"Spay, medium dog",North East,48,305,365.0,395.0,399.12,477
+spay-medium,"Spay, medium dog",North West,125,297,365.0,387.0,397.0,489
+spay-medium,"Spay, medium dog",Northern Ireland,33,257,275.0,305.0,335.0,361
+spay-medium,"Spay, medium dog",Scotland,122,275,395.0,429.0,459.0,519
+spay-medium,"Spay, medium dog",South East,289,318,395.0,433.0,459.0,549
+spay-medium,"Spay, medium dog",South West,195,284,395.0,428.0,439.0,549
+spay-medium,"Spay, medium dog",Wales,71,258,365.0,395.0,429.0,549
+spay-medium,"Spay, medium dog",West Midlands,137,275,362.0,365.0,395.0,429
+spay-medium,"Spay, medium dog",Yorkshire and The Humber,84,305,359.0,395.0,398.25,459
+spay-large,"Spay, large dog",All of the UK,1475,283,419.0,459.0,500.0,678
+spay-large,"Spay, large dog",East Midlands,107,335,392.0,419.0,444.0,539
+spay-large,"Spay, large dog",East of England,168,323,425.0,465.0,504.25,669
+spay-large,"Spay, large dog",London,96,376,465.0,491.0,520.25,678
+spay-large,"Spay, large dog",North East,48,355,395.0,442.0,465.0,533
+spay-large,"Spay, large dog",North West,125,327,415.0,429.0,459.0,569
+spay-large,"Spay, large dog",Northern Ireland,33,283,325.0,359.0,379.0,402
+spay-large,"Spay, large dog",Scotland,122,325,426.0,469.0,525.0,599
+spay-large,"Spay, large dog",South East,289,350,449.0,495.0,539.0,645
+spay-large,"Spay, large dog",South West,195,335,445.0,479.0,505.0,619
+spay-large,"Spay, large dog",Wales,71,291,395.0,445.0,479.0,629
+spay-large,"Spay, large dog",West Midlands,137,319,393.0,424.0,449.0,515
+spay-large,"Spay, large dog",Yorkshire and The Humber,84,305,395.0,444.0,479.0,529
+spay-giant,"Spay, dog over 40 kg",All of the UK,1471,305,469.0,515.0,569.0,770
+spay-giant,"Spay, dog over 40 kg",East Midlands,107,385,444.5,475.0,495.0,615
+spay-giant,"Spay, dog over 40 kg",East of England,168,353,484.25,525.0,582.0,738
+spay-giant,"Spay, dog over 40 kg",London,96,410,517.25,555.0,577.0,739
+spay-giant,"Spay, dog over 40 kg",North East,48,389,455.0,515.0,519.0,589
+spay-giant,"Spay, dog over 40 kg",North West,125,356,464.0,485.0,539.0,669
+spay-giant,"Spay, dog over 40 kg",Northern Ireland,33,308,365.0,405.0,435.0,479
+spay-giant,"Spay, dog over 40 kg",Scotland,122,365,499.25,539.0,595.0,770
+spay-giant,"Spay, dog over 40 kg",South East,289,382,512.0,557.0,617.0,769
+spay-giant,"Spay, dog over 40 kg",South West,195,405,495.0,530.0,577.0,665
+spay-giant,"Spay, dog over 40 kg",Wales,67,340,447.0,485.0,552.0,745
+spay-giant,"Spay, dog over 40 kg",West Midlands,137,365,429.0,479.0,509.0,629
+spay-giant,"Spay, dog over 40 kg",Yorkshire and The Humber,84,305,432.0,495.0,560.5,635
+dental-cat,"Dental scale and polish, cat",All of the UK,1457,143,375.0,493.07,537.9,695
+dental-cat,"Dental scale and polish, cat",East Midlands,104,223,298.75,435.0,495.0,610
+dental-cat,"Dental scale and polish, cat",East of England,167,227,321.0,448.25,560.31,695
+dental-cat,"Dental scale and polish, cat",London,95,143,323.0,356.0,464.5,695
+dental-cat,"Dental scale and polish, cat",North East,48,257,448.04,495.0,537.9,695
+dental-cat,"Dental scale and polish, cat",North West,125,176,303.0,435.0,493.07,695
+dental-cat,"Dental scale and polish, cat",Northern Ireland,26,150,300.0,366.8,444.78,495
+dental-cat,"Dental scale and polish, cat",Scotland,122,219,435.0,493.07,546.98,695
+dental-cat,"Dental scale and polish, cat",South East,285,192,435.0,537.9,560.31,695
+dental-cat,"Dental scale and polish, cat",South West,197,245,435.0,493.07,515.49,610
+dental-cat,"Dental scale and polish, cat",Wales,68,320,424.8,435.0,495.0,610
+dental-cat,"Dental scale and polish, cat",West Midlands,136,216,435.0,470.66,495.0,610
+dental-cat,"Dental scale and polish, cat",Yorkshire and The Humber,84,193,375.0,493.07,505.73,695
+dental-small,"Dental scale and polish, small dog",All of the UK,1456,176,381.75,495.0,550.0,695
+dental-small,"Dental scale and polish, small dog",East Midlands,106,264,324.0,435.0,495.0,613.59
+dental-small,"Dental scale and polish, small dog",East of England,167,246,319.5,473.5,610.0,695
+dental-small,"Dental scale and polish, small dog",London,96,241,341.0,380.5,495.0,695
+dental-small,"Dental scale and polish, small dog",North East,48,273,490.75,502.78,564.5,695
+dental-small,"Dental scale and polish, small dog",North West,125,220,320.0,435.0,495.0,695
+dental-small,"Dental scale and polish, small dog",Northern Ireland,26,176,315.0,388.85,478.51,539.96
+dental-small,"Dental scale and polish, small dog",Scotland,121,242,435.0,495.0,550.0,695
+dental-small,"Dental scale and polish, small dog",South East,284,230,435.0,550.0,610.0,695
+dental-small,"Dental scale and polish, small dog",South West,195,260,435.0,495.0,550.0,613.59
+dental-small,"Dental scale and polish, small dog",Wales,68,308,434.25,435.0,495.0,610
+dental-small,"Dental scale and polish, small dog",West Midlands,136,240,435.0,495.0,539.96,610
+dental-small,"Dental scale and polish, small dog",Yorkshire and The Humber,84,240,375.0,495.0,542.47,695
+dental-medium,"Dental scale and polish, medium dog",All of the UK,1456,188,400.0,495.0,610.0,749.74
+dental-medium,"Dental scale and polish, medium dog",East Midlands,106,282,346.0,435.0,495.0,694.2
+dental-medium,"Dental scale and polish, medium dog",East of England,167,262,341.0,495.0,610.0,749.74
+dental-medium,"Dental scale and polish, medium dog",London,96,258,365.0,406.0,498.25,721.97
+dental-medium,"Dental scale and polish, medium dog",North East,48,291,495.0,555.46,638.66,695
+dental-medium,"Dental scale and polish, medium dog",North West,125,234,335.0,435.0,512.44,695
+dental-medium,"Dental scale and polish, medium dog",Northern Ireland,26,188,315.0,410.0,495.0,610.9
+dental-medium,"Dental scale and polish, medium dog",Scotland,121,259,435.0,495.0,555.36,695
+dental-medium,"Dental scale and polish, medium dog",South East,284,245,443.25,550.0,638.66,721.97
+dental-medium,"Dental scale and polish, medium dog",South West,195,277,435.0,495.0,610.0,694.2
+dental-medium,"Dental scale and polish, medium dog",Wales,68,329,435.0,435.0,495.0,610.9
+dental-medium,"Dental scale and polish, medium dog",West Midlands,136,257,435.0,495.0,589.85,638.66
+dental-medium,"Dental scale and polish, medium dog",Yorkshire and The Humber,84,257,375.0,495.0,610.9,695
+dental-large,"Dental scale and polish, large dog",All of the UK,1456,200,421.5,495.0,610.0,836.79
+dental-large,"Dental scale and polish, large dog",East Midlands,106,299,368.0,435.0,495.0,774.81
+dental-large,"Dental scale and polish, large dog",East of England,167,279,363.0,495.0,614.92,836.79
+dental-large,"Dental scale and polish, large dog",London,96,274,388.0,432.0,523.5,805.8
+dental-large,"Dental scale and polish, large dog",North East,48,310,495.0,620.14,695.0,743.82
+dental-large,"Dental scale and polish, large dog",North West,125,249,356.0,435.0,550.0,712.83
+dental-large,"Dental scale and polish, large dog",Northern Ireland,26,200,315.0,410.0,495.0,681.83
+dental-large,"Dental scale and polish, large dog",Scotland,121,275,435.0,495.0,610.0,743.82
+dental-large,"Dental scale and polish, large dog",South East,284,261,460.0,550.0,695.0,805.8
+dental-large,"Dental scale and polish, large dog",South West,195,295,435.0,495.0,650.84,774.81
+dental-large,"Dental scale and polish, large dog",Wales,68,350,435.0,439.0,495.0,681.83
+dental-large,"Dental scale and polish, large dog",West Midlands,136,273,435.0,495.0,610.0,712.83
+dental-large,"Dental scale and polish, large dog",Yorkshire and The Humber,84,273,390.0,495.0,681.83,743.82
+euthanasia-cat,"Putting a pet to sleep, cat",All of the UK,644,79.54,170.78,186.73,195.62,240.08
+euthanasia-cat,"Putting a pet to sleep, cat",East Midlands,43,159,159.0,164.89,195.62,222.3
+euthanasia-cat,"Putting a pet to sleep, cat",East of England,93,151.16,182.56,182.56,222.3,240.08
+euthanasia-cat,"Putting a pet to sleep, cat",London,70,176.67,182.56,188.45,194.34,231.19
+euthanasia-cat,"Putting a pet to sleep, cat",North East,26,140,159.0,181.24,202.3,213.41
+euthanasia-cat,"Putting a pet to sleep, cat",North West,52,142.27,164.89,164.89,195.62,204.52
+euthanasia-cat,"Putting a pet to sleep, cat",Scotland,25,147.22,177.84,195.62,213.41,213.41
+euthanasia-cat,"Putting a pet to sleep, cat",South East,136,147.9,182.56,195.62,213.41,231.19
+euthanasia-cat,"Putting a pet to sleep, cat",South West,78,141.33,167.83,195.62,204.52,222.3
+euthanasia-cat,"Putting a pet to sleep, cat",Wales,22,79.54,159.0,159.0,195.62,195.62
+euthanasia-cat,"Putting a pet to sleep, cat",West Midlands,52,79.54,170.78,186.73,195.62,204.52
+euthanasia-cat,"Putting a pet to sleep, cat",Yorkshire and The Humber,38,159,159.0,182.28,195.62,213.41
+euthanasia-medium,"Putting a pet to sleep, medium dog",All of the UK,644,87.36,195.53,209.95,223.5,263.96
+euthanasia-medium,"Putting a pet to sleep, medium dog",East Midlands,43,182.85,182.85,189.63,215.08,244.41
+euthanasia-medium,"Putting a pet to sleep, medium dog",East of England,93,166.2,209.95,209.95,244.41,263.96
+euthanasia-medium,"Putting a pet to sleep, medium dog",London,70,203.17,209.95,216.72,223.5,254.19
+euthanasia-medium,"Putting a pet to sleep, medium dog",North East,26,140,182.85,199.2,222.42,234.63
+euthanasia-medium,"Putting a pet to sleep, medium dog",North West,52,156.43,189.63,189.63,215.08,224.86
+euthanasia-medium,"Putting a pet to sleep, medium dog",Scotland,25,169.31,195.53,215.08,234.63,234.63
+euthanasia-medium,"Putting a pet to sleep, medium dog",South East,136,195.5,209.95,215.08,234.63,254.19
+euthanasia-medium,"Putting a pet to sleep, medium dog",South West,78,162.53,191.1,215.08,224.86,244.41
+euthanasia-medium,"Putting a pet to sleep, medium dog",Wales,22,87.36,182.85,182.85,215.08,215.08
+euthanasia-medium,"Putting a pet to sleep, medium dog",West Midlands,52,87.36,196.4,205.3,215.08,224.86
+euthanasia-medium,"Putting a pet to sleep, medium dog",Yorkshire and The Humber,38,182.85,182.85,200.42,215.08,234.63
+euthanasia-large,"Putting a pet to sleep, large dog",All of the UK,644,89.4,225.86,243.51,257.02,313.08
+euthanasia-large,"Putting a pet to sleep, large dog",East Midlands,43,210.28,210.28,218.07,255.1,289.89
+euthanasia-large,"Putting a pet to sleep, large dog",East of England,93,197.13,241.44,241.44,289.89,313.08
+euthanasia-large,"Putting a pet to sleep, large dog",London,70,233.65,241.44,249.23,257.02,301.49
+euthanasia-large,"Putting a pet to sleep, large dog",North East,26,140,210.28,236.31,263.8,278.29
+euthanasia-large,"Putting a pet to sleep, large dog",North West,52,185.53,218.07,218.07,255.1,266.7
+euthanasia-large,"Putting a pet to sleep, large dog",Scotland,25,194.7,231.91,255.1,278.29,278.29
+euthanasia-large,"Putting a pet to sleep, large dog",South East,136,225.86,241.44,255.1,278.29,301.49
+euthanasia-large,"Putting a pet to sleep, large dog",South West,78,186.91,221.53,255.1,266.7,289.89
+euthanasia-large,"Putting a pet to sleep, large dog",Wales,22,89.4,210.28,210.28,255.1,255.1
+euthanasia-large,"Putting a pet to sleep, large dog",West Midlands,52,89.4,225.86,243.51,255.1,266.7
+euthanasia-large,"Putting a pet to sleep, large dog",Yorkshire and The Humber,38,210.28,210.28,237.71,255.1,278.29
+cremation-cat,"Individual cremation, cat",All of the UK,644,79.48,199.0,199.0,222.5,222.5
+cremation-cat,"Individual cremation, cat",East Midlands,43,199,199.0,199.0,222.5,222.5
+cremation-cat,"Individual cremation, cat",East of England,93,199,199.0,199.0,222.5,222.5
+cremation-cat,"Individual cremation, cat",London,70,199,199.0,199.0,199.0,222.5
+cremation-cat,"Individual cremation, cat",North East,26,199,222.5,222.5,222.5,222.5
+cremation-cat,"Individual cremation, cat",North West,52,199,199.0,199.0,222.5,222.5
+cremation-cat,"Individual cremation, cat",Scotland,25,199,222.5,222.5,222.5,222.5
+cremation-cat,"Individual cremation, cat",South East,136,199,199.0,222.5,222.5,222.5
+cremation-cat,"Individual cremation, cat",South West,78,199,199.0,222.5,222.5,222.5
+cremation-cat,"Individual cremation, cat",Wales,22,79.48,199.0,199.0,222.5,222.5
+cremation-cat,"Individual cremation, cat",West Midlands,52,79.48,199.0,222.5,222.5,222.5
+cremation-cat,"Individual cremation, cat",Yorkshire and The Humber,38,199,199.0,222.5,222.5,222.5
+cremation-medium,"Individual cremation, medium dog",All of the UK,643,98.86,266.0,266.0,300.5,300.5
+cremation-medium,"Individual cremation, medium dog",East Midlands,43,266,266.0,266.0,300.5,300.5
+cremation-medium,"Individual cremation, medium dog",East of England,93,266,266.0,266.0,300.5,300.5
+cremation-medium,"Individual cremation, medium dog",London,70,266,266.0,266.0,266.0,300.5
+cremation-medium,"Individual cremation, medium dog",North East,26,266,300.5,300.5,300.5,300.5
+cremation-medium,"Individual cremation, medium dog",North West,52,266,266.0,266.0,300.5,300.5
+cremation-medium,"Individual cremation, medium dog",Scotland,25,266,300.5,300.5,300.5,300.5
+cremation-medium,"Individual cremation, medium dog",South East,136,266,266.0,300.5,300.5,300.5
+cremation-medium,"Individual cremation, medium dog",South West,78,266,266.0,300.5,300.5,300.5
+cremation-medium,"Individual cremation, medium dog",Wales,21,98.86,266.0,266.0,300.5,300.5
+cremation-medium,"Individual cremation, medium dog",West Midlands,52,98.86,266.0,300.5,300.5,300.5
+cremation-medium,"Individual cremation, medium dog",Yorkshire and The Humber,38,266,266.0,300.5,300.5,300.5
+cremation-large,"Individual cremation, large dog",All of the UK,643,98.86,306.0,306.0,366.0,366
+cremation-large,"Individual cremation, large dog",East Midlands,43,306,306.0,306.0,366.0,366
+cremation-large,"Individual cremation, large dog",East of England,93,306,306.0,306.0,366.0,366
+cremation-large,"Individual cremation, large dog",London,70,306,306.0,306.0,306.0,366
+cremation-large,"Individual cremation, large dog",North East,26,306,366.0,366.0,366.0,366
+cremation-large,"Individual cremation, large dog",North West,52,306,306.0,306.0,366.0,366
+cremation-large,"Individual cremation, large dog",Scotland,25,306,366.0,366.0,366.0,366
+cremation-large,"Individual cremation, large dog",South East,136,306,306.0,366.0,366.0,366
+cremation-large,"Individual cremation, large dog",South West,78,306,306.0,366.0,366.0,366
+cremation-large,"Individual cremation, large dog",Wales,21,98.86,306.0,306.0,366.0,366
+cremation-large,"Individual cremation, large dog",West Midlands,52,98.86,306.0,366.0,366.0,366
+cremation-large,"Individual cremation, large dog",Yorkshire and The Humber,38,306,306.0,366.0,366.0,366

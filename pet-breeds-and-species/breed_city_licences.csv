@@ -1,0 +1,936 @@
+﻿breed_id,city,as_of,licensed,rank,share_percent
+affenpinscher,New York City,2014 to 2025,108,127,0.03
+affenpinscher,Toronto,2026,5,158,0.01
+affenpinscher,Edmonton,2026,52,90,0.09
+afghan-hound,New York City,2014 to 2025,53,149,0.01
+airedale-terrier,New York City,2014 to 2025,138,117,0.04
+airedale-terrier,Toronto,2026,2616,3,5.46
+airedale-terrier,Edmonton,2026,50,91,0.09
+airedale-terrier,Calgary,2026-10,114,81,0.14
+airedale-terrier,Seattle,current,32,90,0.12
+akita,New York City,2014 to 2025,321,89,0.09
+akita,Toronto,2026,84,68,0.18
+akita,Edmonton,2026,144,55,0.26
+akita,Calgary,2026-10,201,58,0.25
+akita,Seattle,current,32,89,0.12
+alaskan-husky,Toronto,2026,67,77,0.14
+alaskan-husky,Calgary,2026-10,771,30,0.95
+alaskan-husky,Seattle,current,168,32,0.66
+alaskan-klee-kai,New York City,2014 to 2025,281,94,0.08
+alaskan-klee-kai,Toronto,2026,17,124,0.04
+alaskan-klee-kai,Seattle,current,29,97,0.11
+alaskan-malamute,New York City,2014 to 2025,220,105,0.06
+alaskan-malamute,Toronto,2026,73,73,0.15
+alaskan-malamute,Edmonton,2026,187,48,0.33
+alaskan-malamute,Calgary,2026-10,232,52,0.28
+alaskan-malamute,Seattle,current,52,69,0.2
+alaskan-malamute,"Cambridge, Massachusetts",active,5,72,0.12
+american-bulldog,New York City,2014 to 2025,261,99,0.07
+american-bulldog,Toronto,2026,967,15,2.02
+american-bulldog,Edmonton,2026,193,47,0.35
+american-bulldog,Calgary,2026-10,229,53,0.28
+american-bulldog,Seattle,current,56,65,0.22
+american-bully,New York City,2014 to 2025,1388,42,0.39
+american-bully,Toronto,2026,149,50,0.31
+american-bully,Seattle,current,47,78,0.18
+american-bully,"Cambridge, Massachusetts",active,6,66,0.14
+american-cocker-spaniel,New York City,2014 to 2025,2866,27,0.8
+american-cocker-spaniel,Toronto,2026,1655,7,3.45
+american-cocker-spaniel,Edmonton,2026,772,19,1.38
+american-cocker-spaniel,Calgary,2026-10,1969,11,2.41
+american-cocker-spaniel,Seattle,current,130,35,0.51
+american-cocker-spaniel,"Cambridge, Massachusetts",active,16,39,0.37
+american-eskimo-dog,New York City,2014 to 2025,682,57,0.19
+american-eskimo-dog,Toronto,2026,131,55,0.27
+american-eskimo-dog,Edmonton,2026,151,51,0.27
+american-eskimo-dog,Calgary,2026-10,168,67,0.21
+american-eskimo-dog,Seattle,current,38,87,0.15
+american-staffordshire-terrier,New York City,2014 to 2025,2136,33,0.6
+american-staffordshire-terrier,Toronto,2026,64,80,0.13
+american-staffordshire-terrier,Edmonton,2026,1005,14,1.8
+american-staffordshire-terrier,Calgary,2026-10,296,48,0.36
+american-staffordshire-terrier,Seattle,current,228,27,0.89
+american-staffordshire-terrier,"Cambridge, Massachusetts",active,10,50,0.23
+anatolian-shepherd,New York City,2014 to 2025,265,98,0.07
+anatolian-shepherd,Toronto,2026,29,104,0.06
+anatolian-shepherd,Edmonton,2026,74,74,0.13
+anatolian-shepherd,Calgary,2026-10,103,86,0.13
+anatolian-shepherd,Seattle,current,30,93,0.12
+australian-cattle-dog,New York City,2014 to 2025,2006,37,0.56
+australian-cattle-dog,Toronto,2026,225,40,0.47
+australian-cattle-dog,Edmonton,2026,592,24,1.06
+australian-cattle-dog,Calgary,2026-10,1088,23,1.33
+australian-cattle-dog,Seattle,current,643,8,2.51
+australian-cattle-dog,"Cambridge, Massachusetts",active,20,27,0.47
+australian-kelpie,New York City,2014 to 2025,115,125,0.03
+australian-kelpie,Toronto,2026,28,105,0.06
+australian-kelpie,Edmonton,2026,48,92,0.09
+australian-kelpie,Calgary,2026-10,170,66,0.21
+australian-kelpie,Seattle,current,43,80,0.17
+australian-shepherd,New York City,2014 to 2025,3613,20,1.01
+australian-shepherd,Toronto,2026,1228,11,2.56
+australian-shepherd,Edmonton,2026,1522,8,2.73
+australian-shepherd,Calgary,2026-10,2679,7,3.29
+australian-shepherd,Seattle,current,603,9,2.35
+australian-shepherd,"Cambridge, Massachusetts",active,95,5,2.22
+australian-terrier,New York City,2014 to 2025,72,136,0.02
+australian-terrier,Toronto,2026,7,147,0.01
+australian-terrier,Edmonton,2026,40,96,0.07
+australian-terrier,Seattle,current,7,141,0.03
+barbet,New York City,2014 to 2025,15,185,0
+barbet,Toronto,2026,15,131,0.03
+barbet,Edmonton,2026,5,142,0.01
+barbet,Seattle,current,6,144,0.02
+basenji,New York City,2014 to 2025,388,83,0.11
+basenji,Toronto,2026,43,93,0.09
+basenji,Edmonton,2026,27,107,0.05
+basenji,Seattle,current,61,61,0.24
+basenji,"Cambridge, Massachusetts",active,6,62,0.14
+basset-hound,New York City,2014 to 2025,604,62,0.17
+basset-hound,Toronto,2026,74,72,0.15
+basset-hound,Edmonton,2026,151,52,0.27
+basset-hound,Calgary,2026-10,201,59,0.25
+basset-hound,Seattle,current,59,64,0.23
+beagle,New York City,2014 to 2025,4723,13,1.32
+beagle,Toronto,2026,788,16,1.64
+beagle,Edmonton,2026,652,22,1.17
+beagle,Calgary,2026-10,910,25,1.12
+beagle,Seattle,current,254,24,0.99
+beagle,"Cambridge, Massachusetts",active,44,14,1.03
+bearded-collie,New York City,2014 to 2025,87,131,0.02
+bearded-collie,Toronto,2026,18,119,0.04
+bearded-collie,Edmonton,2026,35,100,0.06
+bearded-collie,Seattle,current,5,151,0.02
+beauceron,New York City,2014 to 2025,23,176,0.01
+beauceron,Edmonton,2026,7,140,0.01
+bedlington-terrier,New York City,2014 to 2025,57,145,0.02
+bedlington-terrier,Toronto,2026,17,123,0.04
+belgian-malinois,New York City,2014 to 2025,331,88,0.09
+belgian-malinois,Toronto,2026,95,63,0.2
+belgian-malinois,Edmonton,2026,146,54,0.26
+belgian-malinois,Calgary,2026-10,187,62,0.23
+belgian-malinois,Seattle,current,74,53,0.29
+belgian-tervuren,New York City,2014 to 2025,24,174,0.01
+belgian-tervuren,Toronto,2026,6,152,0.01
+belgian-tervuren,Seattle,current,13,121,0.05
+bernedoodle,New York City,2014 to 2025,143,114,0.04
+bernedoodle,Toronto,2026,6,157,0.01
+bernese-mountain-dog,New York City,2014 to 2025,914,49,0.26
+bernese-mountain-dog,Toronto,2026,702,18,1.46
+bernese-mountain-dog,Edmonton,2026,789,17,1.41
+bernese-mountain-dog,Calgary,2026-10,1722,12,2.11
+bernese-mountain-dog,Seattle,current,292,18,1.14
+bernese-mountain-dog,"Cambridge, Massachusetts",active,15,40,0.35
+bichon-frise,New York City,2014 to 2025,2478,30,0.69
+bichon-frise,Toronto,2026,606,21,1.26
+bichon-frise,Edmonton,2026,727,21,1.3
+bichon-frise,Calgary,2026-10,1481,19,1.82
+bichon-frise,Seattle,current,120,37,0.47
+bichon-frise,"Cambridge, Massachusetts",active,11,47,0.26
+black-mouth-cur,Toronto,2026,34,100,0.07
+black-mouth-cur,Seattle,current,48,75,0.19
+black-mouth-cur,"Cambridge, Massachusetts",active,6,63,0.14
+black-russian-terrier,New York City,2014 to 2025,19,183,0.01
+black-russian-terrier,Toronto,2026,17,127,0.04
+black-and-tan-coonhound,New York City,2014 to 2025,411,79,0.11
+black-and-tan-coonhound,Seattle,current,11,129,0.04
+bloodhound,New York City,2014 to 2025,64,141,0.02
+bloodhound,Toronto,2026,6,156,0.01
+bloodhound,Edmonton,2026,11,125,0.02
+bloodhound,Seattle,current,13,122,0.05
+bluetick-coonhound,New York City,2014 to 2025,201,107,0.06
+bluetick-coonhound,Toronto,2026,15,129,0.03
+bluetick-coonhound,Seattle,current,10,133,0.04
+bolognese,New York City,2014 to 2025,32,162,0.01
+bolognese,Seattle,current,5,150,0.02
+border-collie,New York City,2014 to 2025,1606,40,0.45
+border-collie,Toronto,2026,973,14,2.03
+border-collie,Edmonton,2026,1950,6,3.49
+border-collie,Calgary,2026-10,3082,4,3.78
+border-collie,Seattle,current,565,10,2.21
+border-collie,"Cambridge, Massachusetts",active,31,21,0.72
+border-terrier,New York City,2014 to 2025,426,76,0.12
+border-terrier,Toronto,2026,87,66,0.18
+border-terrier,Edmonton,2026,60,81,0.11
+border-terrier,Calgary,2026-10,155,72,0.19
+border-terrier,Seattle,current,52,70,0.2
+border-terrier,"Cambridge, Massachusetts",active,7,58,0.16
+borzoi,New York City,2014 to 2025,41,158,0.01
+borzoi,Toronto,2026,7,150,0.01
+borzoi,Edmonton,2026,7,137,0.01
+boston-terrier,New York City,2014 to 2025,2982,25,0.83
+boston-terrier,Toronto,2026,397,28,0.83
+boston-terrier,Edmonton,2026,572,26,1.02
+boston-terrier,Calgary,2026-10,802,27,0.98
+boston-terrier,Seattle,current,196,28,0.77
+boston-terrier,"Cambridge, Massachusetts",active,18,30,0.42
+bouvier-des-flandres,New York City,2014 to 2025,46,154,0.01
+bouvier-des-flandres,Toronto,2026,44,91,0.09
+bouvier-des-flandres,Edmonton,2026,54,85,0.1
+bouvier-des-flandres,Seattle,current,14,118,0.05
+boxer,New York City,2014 to 2025,2062,34,0.58
+boxer,Toronto,2026,489,25,1.02
+boxer,Edmonton,2026,436,31,0.78
+boxer,Calgary,2026-10,675,32,0.83
+boxer,Seattle,current,259,23,1.01
+boxer,"Cambridge, Massachusetts",active,18,29,0.42
+boykin-spaniel,New York City,2014 to 2025,41,159,0.01
+bracco-italiano,New York City,2014 to 2025,6,195,0
+briard,New York City,2014 to 2025,24,173,0.01
+briard,Toronto,2026,7,148,0.01
+brittany,New York City,2014 to 2025,256,101,0.07
+brittany,Toronto,2026,114,59,0.24
+brittany,Edmonton,2026,97,70,0.17
+brittany,Calgary,2026-10,191,61,0.23
+brittany,Seattle,current,61,60,0.24
+brittany,"Cambridge, Massachusetts",active,5,70,0.12
+brussels-griffon,New York City,2014 to 2025,582,66,0.16
+brussels-griffon,Toronto,2026,41,94,0.09
+brussels-griffon,Edmonton,2026,48,93,0.09
+brussels-griffon,Calgary,2026-10,88,89,0.11
+brussels-griffon,Seattle,current,15,115,0.06
+bull-terrier,New York City,2014 to 2025,483,72,0.14
+bull-terrier,Toronto,2026,68,76,0.14
+bull-terrier,Edmonton,2026,87,72,0.16
+bull-terrier,Seattle,current,23,103,0.09
+bulldog,New York City,2014 to 2025,2490,29,0.7
+bulldog,Toronto,2026,332,32,0.69
+bulldog,Edmonton,2026,384,32,0.69
+bulldog,Calgary,2026-10,444,38,0.54
+bulldog,Seattle,current,97,44,0.38
+bulldog,"Cambridge, Massachusetts",active,16,36,0.37
+bullmastiff,New York City,2014 to 2025,168,110,0.05
+bullmastiff,Toronto,2026,60,84,0.13
+bullmastiff,Edmonton,2026,129,59,0.23
+bullmastiff,Calgary,2026-10,128,78,0.16
+bullmastiff,Seattle,current,11,128,0.04
+cairn-terrier,New York City,2014 to 2025,874,51,0.24
+cairn-terrier,Toronto,2026,117,57,0.24
+cairn-terrier,Edmonton,2026,117,63,0.21
+cairn-terrier,Calgary,2026-10,224,56,0.27
+cairn-terrier,Seattle,current,64,58,0.25
+cairn-terrier,"Cambridge, Massachusetts",active,11,48,0.26
+canaan-dog,New York City,2014 to 2025,257,100,0.07
+canaan-dog,Toronto,2026,11,138,0.02
+canaan-dog,Seattle,current,5,145,0.02
+cane-corso,New York City,2014 to 2025,677,58,0.19
+cane-corso,Toronto,2026,246,39,0.51
+cane-corso,Edmonton,2026,211,45,0.38
+cane-corso,Calgary,2026-10,311,46,0.38
+cane-corso,Seattle,current,30,94,0.12
+cardigan-welsh-corgi,New York City,2014 to 2025,407,81,0.11
+cardigan-welsh-corgi,Toronto,2026,159,48,0.33
+cardigan-welsh-corgi,Edmonton,2026,150,53,0.27
+cardigan-welsh-corgi,Calgary,2026-10,218,57,0.27
+cardigan-welsh-corgi,Seattle,current,85,48,0.33
+cardigan-welsh-corgi,"Cambridge, Massachusetts",active,5,75,0.12
+carolina-dog,New York City,2014 to 2025,43,155,0.01
+carolina-dog,Toronto,2026,13,132,0.03
+carolina-dog,Seattle,current,31,92,0.12
+carolina-dog,"Cambridge, Massachusetts",active,5,78,0.12
+catahoula-leopard-dog,New York City,2014 to 2025,527,70,0.15
+catahoula-leopard-dog,Toronto,2026,54,85,0.11
+catahoula-leopard-dog,Edmonton,2026,133,57,0.24
+catahoula-leopard-dog,Calgary,2026-10,130,77,0.16
+catahoula-leopard-dog,Seattle,current,89,46,0.35
+catahoula-leopard-dog,"Cambridge, Massachusetts",active,5,77,0.12
+cavalier-king-charles-spaniel,New York City,2014 to 2025,3957,16,1.11
+cavalier-king-charles-spaniel,Toronto,2026,438,27,0.91
+cavalier-king-charles-spaniel,Edmonton,2026,479,29,0.86
+cavalier-king-charles-spaniel,Calgary,2026-10,1392,21,1.71
+cavalier-king-charles-spaniel,Seattle,current,263,22,1.03
+cavalier-king-charles-spaniel,"Cambridge, Massachusetts",active,39,16,0.91
+cavapoo,New York City,2014 to 2025,8,193,0
+cavapoo,"Cambridge, Massachusetts",active,48,10,1.12
+chesapeake-bay-retriever,New York City,2014 to 2025,60,143,0.02
+chesapeake-bay-retriever,Toronto,2026,19,117,0.04
+chesapeake-bay-retriever,Edmonton,2026,55,83,0.1
+chesapeake-bay-retriever,Seattle,current,25,100,0.1
+chihuahua,New York City,2014 to 2025,13130,3,3.67
+chihuahua,Toronto,2026,1593,8,3.32
+chihuahua,Edmonton,2026,2114,5,3.78
+chihuahua,Calgary,2026-10,3042,5,3.73
+chihuahua,Seattle,current,1570,2,6.13
+chihuahua,"Cambridge, Massachusetts",active,48,11,1.12
+chinese-crested,New York City,2014 to 2025,137,118,0.04
+chinese-crested,Toronto,2026,30,102,0.06
+chinese-crested,Edmonton,2026,114,64,0.2
+chinese-crested,Calgary,2026-10,152,73,0.19
+chinese-crested,Seattle,current,14,120,0.05
+chiweenie,"Cambridge, Massachusetts",active,26,23,0.61
+chow-chow,New York City,2014 to 2025,548,69,0.15
+chow-chow,Toronto,2026,118,56,0.25
+chow-chow,Edmonton,2026,72,76,0.13
+chow-chow,Calgary,2026-10,156,71,0.19
+chow-chow,Seattle,current,53,68,0.21
+chow-chow,"Cambridge, Massachusetts",active,6,68,0.14
+clumber-spaniel,New York City,2014 to 2025,28,168,0.01
+cockapoo,New York City,2014 to 2025,2008,36,0.56
+cockapoo,"Cambridge, Massachusetts",active,47,12,1.1
+collie,New York City,2014 to 2025,378,84,0.11
+collie,Toronto,2026,179,44,0.37
+collie,Edmonton,2026,175,49,0.31
+collie,Calgary,2026-10,622,34,0.76
+collie,Seattle,current,51,73,0.2
+coton-de-tulear,New York City,2014 to 2025,734,55,0.21
+coton-de-tulear,Toronto,2026,160,47,0.33
+coton-de-tulear,Edmonton,2026,71,78,0.13
+coton-de-tulear,Calgary,2026-10,126,79,0.15
+coton-de-tulear,Seattle,current,40,83,0.16
+coton-de-tulear,"Cambridge, Massachusetts",active,5,74,0.12
+curly-coated-retriever,New York City,2014 to 2025,13,186,0
+curly-coated-retriever,Edmonton,2026,13,118,0.02
+curly-coated-retriever,Seattle,current,16,114,0.06
+dachshund,New York City,2014 to 2025,4941,12,1.38
+dachshund,Toronto,2026,344,31,0.72
+dachshund,Edmonton,2026,239,39,0.43
+dachshund,Calgary,2026-10,1721,13,2.11
+dachshund,Seattle,current,180,31,0.7
+dachshund,"Cambridge, Massachusetts",active,85,6,1.99
+dalmatian,New York City,2014 to 2025,296,92,0.08
+dalmatian,Toronto,2026,40,95,0.08
+dalmatian,Edmonton,2026,53,88,0.09
+dalmatian,Calgary,2026-10,95,87,0.12
+dalmatian,Seattle,current,43,81,0.17
+dalmatian,"Cambridge, Massachusetts",active,5,71,0.12
+dandie-dinmont-terrier,New York City,2014 to 2025,11,188,0
+dandie-dinmont-terrier,Toronto,2026,6,154,0.01
+dandie-dinmont-terrier,Edmonton,2026,7,138,0.01
+doberman-pinscher,New York City,2014 to 2025,731,56,0.2
+doberman-pinscher,Toronto,2026,288,37,0.6
+doberman-pinscher,Edmonton,2026,209,46,0.37
+doberman-pinscher,Calgary,2026-10,319,44,0.39
+doberman-pinscher,Seattle,current,103,41,0.4
+dogo-argentino,New York City,2014 to 2025,83,132,0.02
+dogo-argentino,Toronto,2026,54,86,0.11
+dogo-argentino,Edmonton,2026,31,101,0.06
+dogue-de-bordeaux,New York City,2014 to 2025,66,138,0.02
+dogue-de-bordeaux,Toronto,2026,10,142,0.02
+dogue-de-bordeaux,Edmonton,2026,5,144,0.01
+dutch-shepherd,New York City,2014 to 2025,124,122,0.03
+dutch-shepherd,Toronto,2026,27,108,0.06
+dutch-shepherd,Seattle,current,22,105,0.09
+english-cocker-spaniel,New York City,2014 to 2025,315,90,0.09
+english-cocker-spaniel,Toronto,2026,64,78,0.13
+english-cocker-spaniel,Edmonton,2026,53,89,0.09
+english-cocker-spaniel,Calgary,2026-10,106,85,0.13
+english-cocker-spaniel,Seattle,current,50,74,0.2
+english-cocker-spaniel,"Cambridge, Massachusetts",active,16,38,0.37
+english-setter,New York City,2014 to 2025,75,134,0.02
+english-setter,Toronto,2026,35,97,0.07
+english-setter,Edmonton,2026,29,105,0.05
+english-setter,Seattle,current,20,108,0.08
+english-springer-spaniel,New York City,2014 to 2025,273,95,0.08
+english-springer-spaniel,Toronto,2026,194,42,0.4
+english-springer-spaniel,Edmonton,2026,127,61,0.23
+english-springer-spaniel,Calgary,2026-10,307,47,0.38
+english-springer-spaniel,Seattle,current,118,38,0.46
+english-springer-spaniel,"Cambridge, Massachusetts",active,17,32,0.4
+eurasier,New York City,2014 to 2025,20,180,0.01
+eurasier,Toronto,2026,15,128,0.03
+eurasier,Edmonton,2026,8,132,0.01
+eurasier,Seattle,current,6,143,0.02
+field-spaniel,New York City,2014 to 2025,25,172,0.01
+field-spaniel,Toronto,2026,6,155,0.01
+finnish-lapphund,New York City,2014 to 2025,12,187,0
+finnish-lapphund,Edmonton,2026,13,119,0.02
+finnish-spitz,New York City,2014 to 2025,31,164,0.01
+finnish-spitz,Toronto,2026,19,116,0.04
+finnish-spitz,Edmonton,2026,11,126,0.02
+flat-coated-retriever,New York City,2014 to 2025,117,123,0.03
+flat-coated-retriever,Toronto,2026,37,96,0.08
+flat-coated-retriever,Edmonton,2026,31,102,0.06
+flat-coated-retriever,Seattle,current,39,85,0.15
+foxhound,New York City,2014 to 2025,248,102,0.07
+foxhound,Toronto,2026,18,120,0.04
+foxhound,Edmonton,2026,6,141,0.01
+foxhound,Seattle,current,14,119,0.05
+french-bulldog,New York City,2014 to 2025,7397,6,2.07
+french-bulldog,Toronto,2026,556,23,1.16
+french-bulldog,Edmonton,2026,738,20,1.32
+french-bulldog,Calgary,2026-10,1419,20,1.74
+french-bulldog,Seattle,current,330,13,1.29
+french-bulldog,"Cambridge, Massachusetts",active,60,8,1.4
+german-pinscher,New York City,2014 to 2025,60,142,0.02
+german-pinscher,Toronto,2026,10,141,0.02
+german-pinscher,Edmonton,2026,36,98,0.06
+german-pinscher,Seattle,current,5,149,0.02
+german-shepherd,New York City,2014 to 2025,4501,14,1.26
+german-shepherd,Toronto,2026,2180,4,4.55
+german-shepherd,Edmonton,2026,3399,2,6.09
+german-shepherd,Calgary,2026-10,6120,2,7.5
+german-shepherd,Seattle,current,894,4,3.49
+german-shepherd,"Cambridge, Massachusetts",active,49,9,1.14
+german-shorthaired-pointer,New York City,2014 to 2025,409,80,0.11
+german-shorthaired-pointer,Toronto,2026,144,52,0.3
+german-shorthaired-pointer,Edmonton,2026,137,56,0.25
+german-shorthaired-pointer,Calgary,2026-10,294,49,0.36
+german-shorthaired-pointer,Seattle,current,105,40,0.41
+german-shorthaired-pointer,"Cambridge, Massachusetts",active,12,45,0.28
+german-spitz,New York City,2014 to 2025,52,150,0.01
+german-wirehaired-pointer,New York City,2014 to 2025,53,147,0.01
+german-wirehaired-pointer,Toronto,2026,8,146,0.02
+german-wirehaired-pointer,Edmonton,2026,36,99,0.06
+german-wirehaired-pointer,Seattle,current,17,110,0.07
+giant-schnauzer,New York City,2014 to 2025,104,128,0.03
+giant-schnauzer,Toronto,2026,18,121,0.04
+giant-schnauzer,Edmonton,2026,19,114,0.03
+glen-of-imaal-terrier,New York City,2014 to 2025,30,165,0.01
+glen-of-imaal-terrier,Toronto,2026,5,161,0.01
+golden-retriever,New York City,2014 to 2025,5294,10,1.48
+golden-retriever,Toronto,2026,3685,2,7.69
+golden-retriever,Edmonton,2026,2416,4,4.33
+golden-retriever,Calgary,2026-10,5006,3,6.14
+golden-retriever,Seattle,current,1276,3,4.98
+golden-retriever,"Cambridge, Massachusetts",active,192,2,4.48
+goldendoodle,New York City,2014 to 2025,5969,9,1.67
+goldendoodle,"Cambridge, Massachusetts",active,162,3,3.78
+gordon-setter,New York City,2014 to 2025,21,179,0.01
+gordon-setter,Toronto,2026,6,153,0.01
+gordon-setter,Edmonton,2026,8,133,0.01
+gordon-setter,Seattle,current,8,139,0.03
+great-dane,New York City,2014 to 2025,454,74,0.13
+great-dane,Toronto,2026,106,61,0.22
+great-dane,Edmonton,2026,261,38,0.47
+great-dane,Calgary,2026-10,321,43,0.39
+great-dane,Seattle,current,81,50,0.32
+great-dane,"Cambridge, Massachusetts",active,5,73,0.12
+great-pyrenees,New York City,2014 to 2025,673,59,0.19
+great-pyrenees,Toronto,2026,106,60,0.22
+great-pyrenees,Edmonton,2026,578,25,1.03
+great-pyrenees,Calgary,2026-10,795,28,0.97
+great-pyrenees,Seattle,current,158,34,0.62
+great-pyrenees,"Cambridge, Massachusetts",active,7,59,0.16
+greater-swiss-mountain-dog,New York City,2014 to 2025,32,163,0.01
+greater-swiss-mountain-dog,Toronto,2026,17,126,0.04
+greater-swiss-mountain-dog,Edmonton,2026,18,115,0.03
+greater-swiss-mountain-dog,Seattle,current,12,126,0.05
+greyhound,New York City,2014 to 2025,557,68,0.16
+greyhound,Toronto,2026,83,69,0.17
+greyhound,Edmonton,2026,114,65,0.2
+greyhound,Calgary,2026-10,199,60,0.24
+greyhound,Seattle,current,98,43,0.38
+greyhound,"Cambridge, Massachusetts",active,10,49,0.23
+havanese,New York City,2014 to 2025,4987,11,1.39
+havanese,Toronto,2026,586,22,1.22
+havanese,Edmonton,2026,1208,12,2.16
+havanese,Calgary,2026-10,1593,16,1.95
+havanese,Seattle,current,324,15,1.26
+havanese,"Cambridge, Massachusetts",active,46,13,1.07
+irish-setter,New York City,2014 to 2025,103,129,0.03
+irish-setter,Toronto,2026,46,90,0.1
+irish-setter,Edmonton,2026,31,103,0.06
+irish-setter,Seattle,current,23,102,0.09
+irish-terrier,New York City,2014 to 2025,113,126,0.03
+irish-terrier,Toronto,2026,23,111,0.05
+irish-terrier,Edmonton,2026,12,122,0.02
+irish-terrier,Seattle,current,14,117,0.05
+irish-wolfhound,New York City,2014 to 2025,56,146,0.02
+irish-wolfhound,Toronto,2026,13,133,0.03
+irish-wolfhound,Edmonton,2026,54,86,0.1
+irish-wolfhound,Seattle,current,12,127,0.05
+italian-greyhound,New York City,2014 to 2025,748,54,0.21
+italian-greyhound,Toronto,2026,43,92,0.09
+italian-greyhound,Edmonton,2026,41,95,0.07
+italian-greyhound,Seattle,current,39,84,0.15
+italian-greyhound,"Cambridge, Massachusetts",active,6,65,0.14
+jack-russell-terrier,New York City,2014 to 2025,3577,21,1
+jack-russell-terrier,Edmonton,2026,360,33,0.64
+jack-russell-terrier,Calgary,2026-10,149,74,0.18
+jack-russell-terrier,Seattle,current,188,29,0.73
+jack-russell-terrier,"Cambridge, Massachusetts",active,20,28,0.47
+japanese-chin,New York City,2014 to 2025,239,103,0.07
+japanese-chin,Toronto,2026,9,143,0.02
+japanese-chin,Seattle,current,12,124,0.05
+japanese-spitz,New York City,2014 to 2025,132,119,0.04
+japanese-spitz,Edmonton,2026,13,120,0.02
+japanese-spitz,Seattle,current,11,131,0.04
+keeshond,New York City,2014 to 2025,74,135,0.02
+keeshond,Toronto,2026,20,114,0.04
+keeshond,Edmonton,2026,129,60,0.23
+keeshond,Calgary,2026-10,107,84,0.13
+keeshond,Seattle,current,16,113,0.06
+kerry-blue-terrier,New York City,2014 to 2025,38,160,0.01
+kerry-blue-terrier,Toronto,2026,8,145,0.02
+kerry-blue-terrier,Edmonton,2026,7,139,0.01
+komondor,Edmonton,2026,9,131,0.02
+korean-jindo,New York City,2014 to 2025,2018,35,0.56
+korean-jindo,Toronto,2026,195,41,0.41
+korean-jindo,Seattle,current,70,56,0.27
+kuvasz,New York City,2014 to 2025,9,192,0
+kuvasz,Toronto,2026,5,160,0.01
+labradoodle,New York City,2014 to 2025,2807,28,0.78
+labradoodle,"Cambridge, Massachusetts",active,153,4,3.57
+labrador-retriever,New York City,2014 to 2025,9877,4,2.76
+labrador-retriever,Toronto,2026,4294,1,8.96
+labrador-retriever,Edmonton,2026,4936,1,8.84
+labrador-retriever,Calgary,2026-10,9122,1,11.19
+labrador-retriever,Seattle,current,2273,1,8.87
+labrador-retriever,"Cambridge, Massachusetts",active,276,1,6.45
+lagotto-romagnolo,New York City,2014 to 2025,207,106,0.06
+lagotto-romagnolo,Toronto,2026,34,98,0.07
+lagotto-romagnolo,Edmonton,2026,55,84,0.1
+lagotto-romagnolo,Seattle,current,72,54,0.28
+lagotto-romagnolo,"Cambridge, Massachusetts",active,18,31,0.42
+lakeland-terrier,New York City,2014 to 2025,41,157,0.01
+lakeland-terrier,Toronto,2026,10,140,0.02
+lakeland-terrier,Edmonton,2026,8,134,0.01
+lakeland-terrier,Seattle,current,5,148,0.02
+lancashire-heeler,New York City,2014 to 2025,9,191,0
+leonberger,New York City,2014 to 2025,19,182,0.01
+leonberger,Toronto,2026,24,110,0.05
+leonberger,Edmonton,2026,22,111,0.04
+leonberger,Seattle,current,11,130,0.04
+leonberger,"Cambridge, Massachusetts",active,5,69,0.12
+lhasa-apso,New York City,2014 to 2025,1180,46,0.33
+lhasa-apso,Toronto,2026,71,74,0.15
+lhasa-apso,Edmonton,2026,130,58,0.23
+lhasa-apso,Seattle,current,48,77,0.19
+lowchen,New York City,2014 to 2025,16,184,0
+maltese,New York City,2014 to 2025,9259,5,2.59
+maltese,Toronto,2026,1325,9,2.76
+maltese,Edmonton,2026,986,15,1.77
+maltese,Calgary,2026-10,1600,15,1.96
+maltese,Seattle,current,279,20,1.09
+maltese,"Cambridge, Massachusetts",active,17,34,0.4
+maltipoo,New York City,2014 to 2025,3078,24,0.86
+maltipoo,"Cambridge, Massachusetts",active,30,22,0.7
+manchester-terrier,New York City,2014 to 2025,116,124,0.03
+manchester-terrier,Toronto,2026,12,135,0.03
+manchester-terrier,Edmonton,2026,16,117,0.03
+manchester-terrier,Seattle,current,9,137,0.04
+maremma-sheepdog,Toronto,2026,28,107,0.06
+maremma-sheepdog,Edmonton,2026,59,82,0.11
+maremma-sheepdog,Calgary,2026-10,110,83,0.13
+mastiff,New York City,2014 to 2025,272,96,0.08
+mastiff,Toronto,2026,144,53,0.3
+mastiff,Edmonton,2026,315,35,0.56
+mastiff,Calgary,2026-10,335,41,0.41
+mastiff,Seattle,current,48,76,0.19
+miniature-american-shepherd,New York City,2014 to 2025,1961,38,0.55
+miniature-american-shepherd,Seattle,current,306,17,1.19
+miniature-bull-terrier,New York City,2014 to 2025,50,153,0.01
+miniature-bull-terrier,Toronto,2026,12,134,0.03
+miniature-bull-terrier,Edmonton,2026,17,116,0.03
+miniature-bull-terrier,Seattle,current,5,147,0.02
+miniature-dachshund,New York City,2014 to 2025,2468,31,0.69
+miniature-dachshund,Toronto,2026,328,33,0.68
+miniature-dachshund,Edmonton,2026,787,18,1.41
+miniature-dachshund,Seattle,current,311,16,1.21
+miniature-pinscher,New York City,2014 to 2025,1773,39,0.5
+miniature-pinscher,Toronto,2026,148,51,0.31
+miniature-pinscher,Edmonton,2026,230,42,0.41
+miniature-pinscher,Calgary,2026-10,252,51,0.31
+miniature-pinscher,Seattle,current,100,42,0.39
+miniature-poodle,New York City,2014 to 2025,3397,22,0.95
+miniature-poodle,Toronto,2026,1701,6,3.55
+miniature-poodle,Edmonton,2026,1340,10,2.4
+miniature-poodle,Calgary,2026-10,2745,6,3.37
+miniature-poodle,Seattle,current,848,6,3.31
+miniature-schnauzer,New York City,2014 to 2025,3753,18,1.05
+miniature-schnauzer,Toronto,2026,536,24,1.12
+miniature-schnauzer,Edmonton,2026,901,16,1.61
+miniature-schnauzer,Calgary,2026-10,1496,18,1.83
+miniature-schnauzer,Seattle,current,247,26,0.96
+morkie,New York City,2014 to 2025,3107,23,0.87
+morkie,"Cambridge, Massachusetts",active,7,60,0.16
+mountain-cur,Seattle,current,9,135,0.04
+neapolitan-mastiff,New York City,2014 to 2025,33,161,0.01
+newfoundland,New York City,2014 to 2025,163,112,0.05
+newfoundland,Toronto,2026,63,82,0.13
+newfoundland,Edmonton,2026,125,62,0.22
+newfoundland,Calgary,2026-10,186,63,0.23
+newfoundland,Seattle,current,45,79,0.18
+newfoundland,"Cambridge, Massachusetts",active,9,52,0.21
+norfolk-terrier,New York City,2014 to 2025,183,109,0.05
+norfolk-terrier,Toronto,2026,26,109,0.05
+norfolk-terrier,Edmonton,2026,9,129,0.02
+norfolk-terrier,Seattle,current,10,132,0.04
+norwegian-elkhound,New York City,2014 to 2025,66,139,0.02
+norwegian-elkhound,Toronto,2026,17,125,0.04
+norwegian-elkhound,Edmonton,2026,72,77,0.13
+norwegian-elkhound,Calgary,2026-10,117,80,0.14
+norwegian-elkhound,Seattle,current,15,116,0.06
+norwich-terrier,New York City,2014 to 2025,222,104,0.06
+norwich-terrier,Toronto,2026,21,113,0.04
+norwich-terrier,Edmonton,2026,8,135,0.01
+norwich-terrier,Seattle,current,16,112,0.06
+norwich-terrier,"Cambridge, Massachusetts",active,5,76,0.12
+nova-scotia-duck-tolling-retriever,New York City,2014 to 2025,129,120,0.04
+nova-scotia-duck-tolling-retriever,Toronto,2026,70,75,0.15
+nova-scotia-duck-tolling-retriever,Edmonton,2026,69,79,0.12
+nova-scotia-duck-tolling-retriever,Calgary,2026-10,227,54,0.28
+nova-scotia-duck-tolling-retriever,Seattle,current,29,96,0.11
+nova-scotia-duck-tolling-retriever,"Cambridge, Massachusetts",active,14,42,0.33
+old-english-sheepdog,New York City,2014 to 2025,272,97,0.08
+old-english-sheepdog,Toronto,2026,143,54,0.3
+old-english-sheepdog,Edmonton,2026,167,50,0.3
+old-english-sheepdog,Calgary,2026-10,317,45,0.39
+old-english-sheepdog,Seattle,current,65,57,0.25
+papillon,New York City,2014 to 2025,791,53,0.22
+papillon,Toronto,2026,77,71,0.16
+papillon,Edmonton,2026,219,44,0.39
+papillon,Calgary,2026-10,226,55,0.28
+papillon,Seattle,current,51,72,0.2
+papillon,"Cambridge, Massachusetts",active,6,61,0.14
+parson-russell-terrier,New York City,2014 to 2025,138,116,0.04
+parson-russell-terrier,Toronto,2026,653,19,1.36
+parson-russell-terrier,Edmonton,2026,11,127,0.02
+parson-russell-terrier,Calgary,2026-10,486,37,0.6
+parson-russell-terrier,Seattle,current,16,111,0.06
+pekingese,New York City,2014 to 2025,1079,47,0.3
+pekingese,Toronto,2026,50,87,0.1
+pekingese,Edmonton,2026,79,73,0.14
+pekingese,Seattle,current,30,95,0.12
+pembroke-welsh-corgi,New York City,2014 to 2025,2311,32,0.65
+pembroke-welsh-corgi,Toronto,2026,320,34,0.67
+pembroke-welsh-corgi,Edmonton,2026,449,30,0.8
+pembroke-welsh-corgi,Calgary,2026-10,821,26,1.01
+pembroke-welsh-corgi,Seattle,current,379,12,1.48
+pembroke-welsh-corgi,"Cambridge, Massachusetts",active,62,7,1.45
+petit-basset-griffon-vendeen,New York City,2014 to 2025,53,148,0.01
+petit-basset-griffon-vendeen,Edmonton,2026,5,143,0.01
+pharaoh-hound,New York City,2014 to 2025,78,133,0.02
+pit-bull,New York City,2014 to 2025,6788,8,1.9
+pit-bull,Toronto,2026,79,70,0.16
+pit-bull,Calgary,2026-10,1376,22,1.69
+pit-bull,Seattle,current,851,5,3.32
+pit-bull,"Cambridge, Massachusetts",active,31,20,0.72
+plott-hound,New York City,2014 to 2025,396,82,0.11
+plott-hound,Toronto,2026,28,106,0.06
+plott-hound,Seattle,current,22,104,0.09
+plott-hound,"Cambridge, Massachusetts",active,7,55,0.16
+pointer,New York City,2014 to 2025,557,67,0.16
+pointer,Toronto,2026,94,64,0.2
+pointer,Edmonton,2026,29,104,0.05
+pointer,Seattle,current,54,66,0.21
+pointer,"Cambridge, Massachusetts",active,8,53,0.19
+polish-lowland-sheepdog,New York City,2014 to 2025,20,181,0.01
+polish-lowland-sheepdog,Edmonton,2026,12,123,0.02
+pomeranian,New York City,2014 to 2025,7013,7,1.96
+pomeranian,Toronto,2026,753,17,1.57
+pomeranian,Edmonton,2026,1132,13,2.03
+pomeranian,Calgary,2026-10,1543,17,1.89
+pomeranian,Seattle,current,248,25,0.97
+pomeranian,"Cambridge, Massachusetts",active,25,25,0.58
+pomsky,New York City,2014 to 2025,646,60,0.18
+pomsky,"Cambridge, Massachusetts",active,14,41,0.33
+portuguese-water-dog,New York City,2014 to 2025,348,86,0.1
+portuguese-water-dog,Toronto,2026,385,30,0.8
+portuguese-water-dog,Edmonton,2026,98,69,0.18
+portuguese-water-dog,Calgary,2026-10,324,42,0.4
+portuguese-water-dog,Seattle,current,82,49,0.32
+portuguese-water-dog,"Cambridge, Massachusetts",active,25,24,0.58
+presa-canario,New York City,2014 to 2025,23,175,0.01
+presa-canario,Toronto,2026,48,89,0.1
+pug,New York City,2014 to 2025,2921,26,0.82
+pug,Toronto,2026,448,26,0.93
+pug,Edmonton,2026,638,23,1.14
+pug,Calgary,2026-10,795,29,0.97
+pug,Seattle,current,282,19,1.1
+pug,"Cambridge, Massachusetts",active,32,19,0.75
+puggle,New York City,2014 to 2025,1328,43,0.37
+puli,New York City,2014 to 2025,27,169,0.01
+puli,Toronto,2026,11,139,0.02
+puli,Edmonton,2026,8,136,0.01
+puli,Seattle,current,5,146,0.02
+rat-terrier,New York City,2014 to 2025,809,52,0.23
+rat-terrier,Toronto,2026,87,67,0.18
+rat-terrier,Edmonton,2026,39,97,0.07
+rat-terrier,Calgary,2026-10,143,76,0.18
+rat-terrier,Seattle,current,127,36,0.5
+redbone-coonhound,New York City,2014 to 2025,191,108,0.05
+redbone-coonhound,Toronto,2026,11,137,0.02
+redbone-coonhound,Seattle,current,9,138,0.04
+rhodesian-ridgeback,New York City,2014 to 2025,588,65,0.16
+rhodesian-ridgeback,Toronto,2026,91,65,0.19
+rhodesian-ridgeback,Edmonton,2026,54,87,0.1
+rhodesian-ridgeback,Calgary,2026-10,159,69,0.19
+rhodesian-ridgeback,Seattle,current,77,51,0.3
+rhodesian-ridgeback,"Cambridge, Massachusetts",active,5,79,0.12
+rottweiler,New York City,2014 to 2025,1296,44,0.36
+rottweiler,Toronto,2026,395,29,0.82
+rottweiler,Edmonton,2026,504,28,0.9
+rottweiler,Calgary,2026-10,734,31,0.9
+rottweiler,Seattle,current,92,45,0.36
+rottweiler,"Cambridge, Massachusetts",active,7,56,0.16
+saluki,New York City,2014 to 2025,29,167,0.01
+saluki,Toronto,2026,29,103,0.06
+saluki,Edmonton,2026,9,130,0.02
+saluki,Seattle,current,6,142,0.02
+samoyed,New York City,2014 to 2025,477,73,0.13
+samoyed,Toronto,2026,170,46,0.35
+samoyed,Edmonton,2026,106,68,0.19
+samoyed,Calgary,2026-10,177,65,0.22
+samoyed,Seattle,current,59,63,0.23
+samoyed,"Cambridge, Massachusetts",active,13,43,0.3
+schipperke,New York City,2014 to 2025,126,121,0.04
+schipperke,Toronto,2026,5,159,0.01
+schipperke,Edmonton,2026,26,108,0.05
+schipperke,Seattle,current,20,107,0.08
+scottish-deerhound,New York City,2014 to 2025,6,194,0
+scottish-terrier,New York City,2014 to 2025,313,91,0.09
+scottish-terrier,Toronto,2026,62,83,0.13
+scottish-terrier,Edmonton,2026,72,75,0.13
+scottish-terrier,Calgary,2026-10,114,82,0.14
+scottish-terrier,Seattle,current,38,86,0.15
+sealyham-terrier,New York City,2014 to 2025,21,178,0.01
+sealyham-terrier,Edmonton,2026,5,145,0.01
+shar-pei,New York City,2014 to 2025,606,61,0.17
+shar-pei,Toronto,2026,64,81,0.13
+shar-pei,Edmonton,2026,61,80,0.11
+shar-pei,Calgary,2026-10,89,88,0.11
+shar-pei,Seattle,current,32,91,0.12
+shetland-sheepdog,New York City,2014 to 2025,603,63,0.17
+shetland-sheepdog,Toronto,2026,171,45,0.36
+shetland-sheepdog,Edmonton,2026,308,36,0.55
+shetland-sheepdog,Calgary,2026-10,510,35,0.63
+shetland-sheepdog,Seattle,current,63,59,0.25
+shiba-inu,New York City,2014 to 2025,4353,15,1.22
+shiba-inu,Toronto,2026,294,36,0.61
+shiba-inu,Edmonton,2026,325,34,0.58
+shiba-inu,Calgary,2026-10,638,33,0.78
+shiba-inu,Seattle,current,180,30,0.7
+shiba-inu,"Cambridge, Massachusetts",active,23,26,0.54
+shih-poo,New York City,2014 to 2025,65,140,0.02
+shih-poo,Toronto,2026,6,151,0.01
+shih-poo,"Cambridge, Massachusetts",active,10,51,0.23
+shih-tzu,New York City,2014 to 2025,16433,2,4.59
+shih-tzu,Toronto,2026,1863,5,3.89
+shih-tzu,Edmonton,2026,2603,3,4.66
+shih-tzu,Calgary,2026-10,2589,8,3.17
+shih-tzu,Seattle,current,326,14,1.27
+shih-tzu,"Cambridge, Massachusetts",active,37,17,0.86
+siberian-husky,New York City,2014 to 2025,3897,17,1.09
+siberian-husky,Toronto,2026,1287,10,2.68
+siberian-husky,Edmonton,2026,1320,11,2.36
+siberian-husky,Calgary,2026-10,1676,14,2.06
+siberian-husky,Seattle,current,486,11,1.9
+siberian-husky,"Cambridge, Massachusetts",active,33,18,0.77
+silky-terrier,New York City,2014 to 2025,509,71,0.14
+silky-terrier,Toronto,2026,8,144,0.02
+silky-terrier,Edmonton,2026,24,110,0.04
+silky-terrier,Seattle,current,18,109,0.07
+skye-terrier,New York City,2014 to 2025,22,177,0.01
+smooth-fox-terrier,New York City,2014 to 2025,41,156,0.01
+smooth-fox-terrier,Toronto,2026,31,101,0.06
+smooth-fox-terrier,Edmonton,2026,28,106,0.05
+smooth-fox-terrier,Seattle,current,8,140,0.03
+soft-coated-wheaten-terrier,New York City,2014 to 2025,1073,48,0.3
+soft-coated-wheaten-terrier,Toronto,2026,265,38,0.55
+soft-coated-wheaten-terrier,Edmonton,2026,223,43,0.4
+soft-coated-wheaten-terrier,Calgary,2026-10,343,40,0.42
+soft-coated-wheaten-terrier,Seattle,current,72,55,0.28
+soft-coated-wheaten-terrier,"Cambridge, Massachusetts",active,7,57,0.16
+spanish-water-dog,New York City,2014 to 2025,26,170,0.01
+spinone-italiano,New York City,2014 to 2025,50,152,0.01
+spinone-italiano,Seattle,current,5,152,0.02
+st-bernard,New York City,2014 to 2025,166,111,0.05
+st-bernard,Toronto,2026,98,62,0.2
+st-bernard,Edmonton,2026,234,41,0.42
+st-bernard,Calgary,2026-10,346,39,0.42
+st-bernard,Seattle,current,27,99,0.11
+staffordshire-bull-terrier,New York City,2014 to 2025,881,50,0.25
+staffordshire-bull-terrier,Edmonton,2026,237,40,0.42
+staffordshire-bull-terrier,Seattle,current,74,52,0.29
+staffordshire-bull-terrier,"Cambridge, Massachusetts",active,6,64,0.14
+standard-poodle,New York City,2014 to 2025,1532,41,0.43
+standard-poodle,Toronto,2026,1052,12,2.19
+standard-poodle,Edmonton,2026,1502,9,2.69
+standard-poodle,Calgary,2026-10,2394,10,2.94
+standard-poodle,Seattle,current,819,7,3.2
+standard-schnauzer,New York City,2014 to 2025,426,77,0.12
+standard-schnauzer,Toronto,2026,116,58,0.24
+standard-schnauzer,Edmonton,2026,111,67,0.2
+standard-schnauzer,Calgary,2026-10,159,70,0.19
+standard-schnauzer,Seattle,current,54,67,0.21
+sussex-spaniel,New York City,2014 to 2025,11,189,0
+swedish-vallhund,New York City,2014 to 2025,11,190,0
+tibetan-mastiff,New York City,2014 to 2025,29,166,0.01
+tibetan-mastiff,Toronto,2026,7,149,0.01
+tibetan-mastiff,Edmonton,2026,5,146,0.01
+tibetan-spaniel,New York City,2014 to 2025,140,115,0.04
+tibetan-spaniel,Toronto,2026,18,118,0.04
+tibetan-spaniel,Edmonton,2026,12,124,0.02
+tibetan-spaniel,Seattle,current,10,134,0.04
+tibetan-terrier,New York City,2014 to 2025,353,85,0.1
+tibetan-terrier,Toronto,2026,19,115,0.04
+tibetan-terrier,Edmonton,2026,21,112,0.04
+tibetan-terrier,Seattle,current,28,98,0.11
+tibetan-terrier,"Cambridge, Massachusetts",active,16,35,0.37
+toy-fox-terrier,New York City,2014 to 2025,152,113,0.04
+toy-fox-terrier,Toronto,2026,11,136,0.02
+toy-fox-terrier,Seattle,current,12,123,0.05
+toy-poodle,New York City,2014 to 2025,3650,19,1.02
+toy-poodle,Toronto,2026,606,20,1.26
+toy-poodle,Edmonton,2026,548,27,0.98
+toy-poodle,Calgary,2026-10,916,24,1.12
+toy-poodle,Seattle,current,161,33,0.63
+treeing-walker-coonhound,New York City,2014 to 2025,428,75,0.12
+treeing-walker-coonhound,Toronto,2026,15,130,0.03
+treeing-walker-coonhound,Seattle,current,21,106,0.08
+vizsla,New York City,2014 to 2025,591,64,0.17
+vizsla,Toronto,2026,159,49,0.33
+vizsla,Edmonton,2026,45,94,0.08
+vizsla,Calgary,2026-10,149,75,0.18
+vizsla,Seattle,current,106,39,0.41
+vizsla,"Cambridge, Massachusetts",active,17,33,0.4
+weimaraner,New York City,2014 to 2025,344,87,0.1
+weimaraner,Toronto,2026,64,79,0.13
+weimaraner,Edmonton,2026,88,71,0.16
+weimaraner,Calgary,2026-10,180,64,0.22
+weimaraner,Seattle,current,51,71,0.2
+weimaraner,"Cambridge, Massachusetts",active,7,54,0.16
+welsh-springer-spaniel,New York City,2014 to 2025,52,151,0.01
+welsh-springer-spaniel,Toronto,2026,34,99,0.07
+welsh-springer-spaniel,Edmonton,2026,13,121,0.02
+welsh-springer-spaniel,Calgary,2026-10,165,68,0.2
+welsh-springer-spaniel,Seattle,current,9,136,0.04
+welsh-terrier,New York City,2014 to 2025,92,130,0.03
+welsh-terrier,Toronto,2026,23,112,0.05
+welsh-terrier,Edmonton,2026,10,128,0.02
+welsh-terrier,Seattle,current,12,125,0.05
+welsh-terrier,"Cambridge, Massachusetts",active,6,67,0.14
+west-highland-white-terrier,New York City,2014 to 2025,1227,45,0.34
+west-highland-white-terrier,Toronto,2026,318,35,0.66
+west-highland-white-terrier,Edmonton,2026,306,37,0.55
+west-highland-white-terrier,Calgary,2026-10,498,36,0.61
+west-highland-white-terrier,Seattle,current,87,47,0.34
+west-highland-white-terrier,"Cambridge, Massachusetts",active,16,37,0.37
+whippet,New York City,2014 to 2025,413,78,0.12
+whippet,Toronto,2026,192,43,0.4
+whippet,Edmonton,2026,111,66,0.2
+whippet,Calgary,2026-10,266,50,0.33
+whippet,Seattle,current,59,62,0.23
+whippet,"Cambridge, Massachusetts",active,12,46,0.28
+wire-fox-terrier,New York City,2014 to 2025,291,93,0.08
+wire-fox-terrier,Toronto,2026,50,88,0.1
+wire-fox-terrier,Edmonton,2026,20,113,0.04
+wire-fox-terrier,Seattle,current,24,101,0.09
+wirehaired-pointing-griffon,New York City,2014 to 2025,71,137,0.02
+wirehaired-pointing-griffon,Toronto,2026,17,122,0.04
+wirehaired-pointing-griffon,Edmonton,2026,26,109,0.05
+wirehaired-pointing-griffon,Seattle,current,35,88,0.14
+xoloitzcuintli,New York City,2014 to 2025,58,144,0.02
+xoloitzcuintli,Seattle,current,41,82,0.16
+yorkipoo,New York City,2014 to 2025,26,171,0.01
+yorkipoo,"Cambridge, Massachusetts",active,13,44,0.3
+yorkshire-terrier,New York City,2014 to 2025,18872,1,5.28
+yorkshire-terrier,Toronto,2026,1037,13,2.16
+yorkshire-terrier,Edmonton,2026,1712,7,3.07
+yorkshire-terrier,Calgary,2026-10,2546,9,3.12
+yorkshire-terrier,Seattle,current,269,21,1.05
+yorkshire-terrier,"Cambridge, Massachusetts",active,43,15,1
+abyssinian,Toronto,2026,1059,4,4.83
+abyssinian,Edmonton,2026,13,32,0.04
+abyssinian,Seattle,current,22,19,0.17
+american-bobtail,Edmonton,2026,7,36,0.02
+american-bobtail,Seattle,current,6,39,0.05
+american-curl,Toronto,2026,6,32,0.03
+american-curl,Edmonton,2026,18,26,0.06
+american-curl,Seattle,current,15,23,0.12
+american-shorthair,Toronto,2026,180,11,0.82
+american-shorthair,Edmonton,2026,180,8,0.62
+american-shorthair,Seattle,current,1498,2,11.72
+american-wirehair,Seattle,current,13,25,0.1
+balinese,Toronto,2026,11,27,0.05
+balinese,Edmonton,2026,62,18,0.21
+balinese,Seattle,current,18,22,0.14
+bengal,Toronto,2026,189,9,0.86
+bengal,Edmonton,2026,181,7,0.62
+bengal,Seattle,current,48,12,0.38
+birman,Toronto,2026,5,33,0.02
+birman,Edmonton,2026,38,22,0.13
+birman,Seattle,current,8,34,0.06
+bombay,Toronto,2026,46,15,0.21
+bombay,Edmonton,2026,68,17,0.23
+bombay,Seattle,current,72,10,0.56
+british-shorthair,Toronto,2026,186,10,0.85
+british-shorthair,Edmonton,2026,135,11,0.46
+british-shorthair,Seattle,current,67,11,0.52
+burmese,Toronto,2026,23,18,0.1
+burmese,Edmonton,2026,8,34,0.03
+burmese,Seattle,current,14,24,0.11
+chartreux,Edmonton,2026,10,33,0.03
+chartreux,Seattle,current,7,36,0.05
+colourpoint-shorthair,Edmonton,2026,15,28,0.05
+colourpoint-shorthair,Seattle,current,11,30,0.09
+cornish-rex,Toronto,2026,12,25,0.05
+cornish-rex,Edmonton,2026,17,27,0.06
+devon-rex,Toronto,2026,34,16,0.16
+devon-rex,Edmonton,2026,51,20,0.18
+devon-rex,Seattle,current,12,29,0.09
+domestic-longhair,Toronto,2026,1376,3,6.28
+domestic-longhair,Edmonton,2026,2325,3,7.98
+domestic-longhair,Seattle,current,809,4,6.33
+domestic-mediumhair,Toronto,2026,1460,2,6.66
+domestic-mediumhair,Edmonton,2026,4539,2,15.58
+domestic-mediumhair,Seattle,current,1440,3,11.27
+domestic-shorthair,Toronto,2026,15683,1,71.59
+domestic-shorthair,Edmonton,2026,18648,1,64.01
+domestic-shorthair,Seattle,current,6972,1,54.55
+egyptian-mau,Toronto,2026,9,29,0.04
+egyptian-mau,Edmonton,2026,14,30,0.05
+egyptian-mau,Seattle,current,12,28,0.09
+european-shorthair,Toronto,2026,12,26,0.05
+european-shorthair,Edmonton,2026,26,24,0.09
+european-shorthair,Seattle,current,12,26,0.09
+exotic-shorthair,Toronto,2026,15,21,0.07
+exotic-shorthair,Edmonton,2026,41,21,0.14
+exotic-shorthair,Seattle,current,12,27,0.09
+himalayan,Toronto,2026,84,14,0.38
+himalayan,Edmonton,2026,95,13,0.33
+himalayan,Seattle,current,8,35,0.06
+japanese-bobtail,Edmonton,2026,5,40,0.02
+japanese-bobtail,Seattle,current,9,33,0.07
+laperm,Edmonton,2026,7,37,0.02
+laperm,Seattle,current,41,14,0.32
+maine-coon,Toronto,2026,228,6,1.04
+maine-coon,Edmonton,2026,256,6,0.88
+maine-coon,Seattle,current,180,6,1.41
+manx,Toronto,2026,9,30,0.04
+manx,Edmonton,2026,89,16,0.31
+manx,Seattle,current,39,15,0.31
+munchkin,Toronto,2026,13,24,0.06
+munchkin,Edmonton,2026,35,23,0.12
+munchkin,Seattle,current,7,37,0.05
+norwegian-forest-cat,Toronto,2026,18,19,0.08
+norwegian-forest-cat,Edmonton,2026,56,19,0.19
+norwegian-forest-cat,Seattle,current,36,17,0.28
+ocicat,Edmonton,2026,6,39,0.02
+oriental-shorthair,Toronto,2026,13,23,0.06
+oriental-shorthair,Edmonton,2026,7,38,0.02
+oriental-shorthair,Seattle,current,6,38,0.05
+persian,Toronto,2026,209,8,0.95
+persian,Edmonton,2026,120,12,0.41
+persian,Seattle,current,44,13,0.34
+ragamuffin,Edmonton,2026,14,31,0.05
+ragamuffin,Seattle,current,9,31,0.07
+ragdoll,Toronto,2026,224,7,1.02
+ragdoll,Edmonton,2026,566,5,1.94
+ragdoll,Seattle,current,146,7,1.14
+russian-blue,Toronto,2026,124,12,0.57
+russian-blue,Edmonton,2026,166,9,0.57
+russian-blue,Seattle,current,108,9,0.84
+savannah,Toronto,2026,13,22,0.06
+savannah,Edmonton,2026,25,25,0.09
+scottish-fold,Toronto,2026,116,13,0.53
+scottish-fold,Edmonton,2026,93,15,0.32
+scottish-fold,Seattle,current,37,16,0.29
+siamese,Toronto,2026,401,5,1.83
+siamese,Edmonton,2026,801,4,2.75
+siamese,Seattle,current,412,5,3.22
+siberian,Edmonton,2026,155,10,0.53
+siberian,Seattle,current,110,8,0.86
+snowshoe,Toronto,2026,7,31,0.03
+snowshoe,Seattle,current,34,18,0.27
+sphynx,Toronto,2026,29,17,0.13
+sphynx,Edmonton,2026,94,14,0.32
+sphynx,Seattle,current,22,20,0.17
+tonkinese,Seattle,current,5,40,0.04
+turkish-angora,Toronto,2026,18,20,0.08
+turkish-angora,Edmonton,2026,15,29,0.05
+turkish-angora,Seattle,current,20,21,0.16
+turkish-van,Toronto,2026,10,28,0.05
+turkish-van,Edmonton,2026,8,35,0.03
+turkish-van,Seattle,current,9,32,0.07
