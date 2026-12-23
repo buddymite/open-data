@@ -1,17 +1,19 @@
 # Pet food and pet product recalls in the US, Canada and UK, 2002 to 2026
 
-Open data from [BuddyMite](https://buddymite.in/recalls/), the pet money and safety data site. Mirror of the Zenodo record [10.5281/zenodo.25355271](https://doi.org/10.5281/zenodo.25355271); the Zenodo record is the citable original.
+Open data from [BuddyMite](https://buddymite.in/recalls/), the pet money and safety data site.
 
-Version 2026.12. Published by BuddyMite, https://buddymite.in/recalls/
+**Correction, 23 December 2026 (version 2026.12.1).** Version 2026.12 left out 156 notices (134 US FDA, 20 Health Canada, 2 UK FSA), because our filter only kept notices that name an animal. They are in this version: 617 notices instead of 461. The Zenodo record [10.5281/zenodo.25355271](https://doi.org/10.5281/zenodo.25355271) still holds version 2026.12, so use the files here. Product names were also tidied.
 
-461 official recall notices for pet food, treats, medicines and other pet products from the US FDA, Health Canada and the UK Food Standards Agency, matched to 510 brands. Read on 2026-12-17.
+Version 2026.12.1. Published by BuddyMite, https://buddymite.in/recalls/
+
+617 official recall notices for pet food, treats, medicines and other pet products from the US FDA, Health Canada and the UK Food Standards Agency, matched to 615 brands. Read on 2026-12-23.
 
 ## Files
 
-- `notices.csv`: 461 rows
-- `brand_rows.csv`: 854 rows
-- `products.csv`: 2,641 rows
-- `brands.csv`: 510 rows
+- `notices.csv`: 617 rows
+- `brand_rows.csv`: 1,046 rows
+- `products.csv`: 3,378 rows
+- `brands.csv`: 615 rows
 
 CSV, UTF-8, comma separated. An empty cell means we have no figure.
 
@@ -64,7 +66,7 @@ Notices come from each regulator's own data. We removed food for people and farm
 - The regulators cover different years: health-canada from 2009; uk-fsa from 2018; us-fda from 2002. Don't compare countries by their counts.
 - Count notices with notices.csv. brand_rows.csv counts a notice once per brand.
 - A recall says nothing about how safe a brand is today. Big brands sell more products, so they appear more often.
-- 77 of 854 reasons are cut short (see reason_is_cut), and 17 rows list only some of their products.
+- 80 of 1046 reasons are cut short (see reason_is_cut), and 20 rows list only some of their products.
 
 ## Sources and licence
 
@@ -76,31 +78,15 @@ Contains public sector information licensed under the Open Government Licence v3
 
 This dataset is under CC BY 4.0: reuse it, also commercially, with credit to BuddyMite and a link to https://buddymite.in/recalls/. Keep the credits of the original sources above.
 
-Cite as: Saha, Nakshatra Ranjan (2026). Pet food and pet product recalls in the US, Canada and UK, 2002 to 2026 (version 2026.12) [Data set]. BuddyMite. https://doi.org/10.5281/zenodo.25355272
+Cite as: Saha, Nakshatra Ranjan (2026). Pet food and pet product recalls in the US, Canada and UK, 2002 to 2026 (version 2026.12.1) [Data set]. BuddyMite. https://github.com/buddymite/open-data/tree/main/pet-recalls
 
 Found an error? contact@buddymite.in. Corrections are listed at https://buddymite.in/corrections/.
-
-## Cite
-
-Saha, Nakshatra Ranjan (ORCID [0009-0005-1033-3823](https://orcid.org/0009-0005-1033-3823)). 2026. *Pet food and pet product recalls in the US, Canada and UK, 2002 to 2026* (version 2026.12) [Data set]. BuddyMite. https://doi.org/10.5281/zenodo.25355272
-
-```bibtex
-@dataset{saha_2026_pet_recalls,
-  author    = {Saha, Nakshatra Ranjan},
-  title     = {Pet food and pet product recalls in the US, Canada and UK, 2002 to 2026},
-  year      = {2026},
-  version   = {2026.12},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25355272},
-  url       = {https://doi.org/10.5281/zenodo.25355271}
-}
-```
 
 ## Links
 
 - Interactive version: https://buddymite.in/recalls/
 - DOI (all versions): https://doi.org/10.5281/zenodo.25355271
-- DOI (this version, 2026.12): https://doi.org/10.5281/zenodo.25355272
-- GitHub mirror: https://github.com/buddymite/open-data/tree/main/pet-recalls
+- DOI (version 2026.12, before the correction): https://doi.org/10.5281/zenodo.25355272
+- GitHub (this version): https://github.com/buddymite/open-data/tree/main/pet-recalls
 - Hugging Face: https://huggingface.co/datasets/buddymite/pet-recalls
 - All BuddyMite data and API: https://buddymite.in/data/ and https://buddymite.in/api/
