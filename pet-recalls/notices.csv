@@ -1,13 +1,27 @@
 ﻿notice_url,date,country,regulator,brands,companies,species,hazard,recall_class,status,closed
+https://rappel.conso.gouv.fr/fiche-rappel/24453/Interne,2026-12-24,EU,fr-rappelconso,MultiFit,,,other,,,
+https://webgate.ec.europa.eu/rasff-window/screen/notification/894321,2026-12-18,EU,eu-rasff,Puzzo,,dog,salmonella,,,
+https://cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard,2026-12-03,US,us-cpsc,LeMieux,,horse,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100369,2026-11-30,US,us-fda,Tzed,"Dechra Veterinary Products, LLC",cat; dog,foreign-material,,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100470,2026-11-23,US,us-fda,OC Raw,OCPP LLC,cat; dog,salmonella,,Ongoing,
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-lemieux-ltd-junior-vector-balance-stirrup-2611-0124,2026-11-20,UK,uk-opss,LeMieux,,horse,other,,,
+https://webgate.ec.europa.eu/rasff-window/screen/notification/886636,2026-11-13,EU,eu-rasff,Doctor Totolici,,,,,,
+https://recalls-rappels.canada.ca/en/alert-recall/uniprim-oral-powder-packaging-defect-affected-lots,2026-11-04,CA,health-canada,Uniprim,Neogen Corporation,horse,spoilage,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119441,2026-11-03,EU,eu-safety-gate,Bactador,,cat,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100228,2026-10-27,US,us-fda,Raaw Energy,"Raaw Energy, LLC",dog,listeria,1,Ongoing,
+https://webgate.ec.europa.eu/rasff-window/screen/notification/882406,2026-10-27,EU,eu-rasff,Virtus,,dog,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100231,2026-10-23,US,us-fda,Darwin's,Arrow Reliance Inc,cat,salmonella,,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100160,2026-10-23,US,us-fda,Uniprim,Neogen Corporation,horse,spoilage,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100166,2026-10-21,US,us-fda,Wedgewood Pharmacy,"Wedgewood Village Pharmacy, LLC",,drug-quality,1,Ongoing,
+https://rappel.conso.gouv.fr/fiche-rappel/23800/Interne,2026-10-21,EU,fr-rappelconso,Pawell.co,,cat,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/23821/Interne,2026-10-16,EU,fr-rappelconso,Les Artisans du Chanvre,,cat; dog,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/23802/Interne,2026-10-16,EU,fr-rappelconso,Pawell.co,,,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/23801/Interne,2026-10-16,EU,fr-rappelconso,Pawell.co,,,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100094,2026-10-12,US,us-fda,BetaVet,American Regent Inc.,horse,spoilage,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100460,2026-09-25,US,us-fda,Holistic Vet Blend,"Holistic Vet Blend, LLC",cat; dog,spoilage,3,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99950,2026-09-22,US,us-fda,AnaSed,Cronus Pharma,horse,drug-quality,2,Ongoing,
+https://rappel.conso.gouv.fr/fiche-rappel/23580/Interne,2026-09-22,EU,fr-rappelconso,Bell Horse,,horse,drug-residue,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10118819,2026-09-10,EU,eu-safety-gate,Yommy,,,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99969,2026-09-09,US,us-fda,PHP Animal Health,"K.C. Pharmaceuticals, Inc.",,bacteria,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99786,2026-08-28,US,us-fda,Northwest Naturals,Morasch Meats Inc,cat; dog,salmonella,1,Terminated,2026-12-17
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99632,2026-08-25,US,us-fda,Fi,Barking Labs Corp,dog,salmonella,1,Ongoing,
@@ -15,42 +29,82 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99743,2026-08-21,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99719,2026-08-21,US,us-fda,Fromm,"Fromm Family Foods, LLC",dog,foreign-material,1,Terminated,2026-12-10
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99753,2026-08-20,US,us-fda,Puralube,Sterling Pharmaceutical Services LLC,,drug-quality,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99714,2026-08-20,US,us-fda,A Place for Paws,A Place for Paws LLC,dog,salmonella,1,Terminated,2026-10-06
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10118654,2026-08-20,EU,eu-safety-gate,XiLONG,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10118637,2026-08-20,EU,eu-safety-gate,Happet,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99910,2026-08-19,US,us-fda,GreenTripe.com,"GreenTripe.com,Inc.",dog,salmonella,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99623,2026-08-12,US,us-fda,Oma's Pride,"Miller Foods, Inc.",dog,salmonella,1,Terminated,2026-12-08
+https://recalls-rappels.canada.ca/en/alert-recall/adequan-im-presence-particulate-matter,2026-08-12,CA,health-canada,Adequan,"American Regent, Inc.",horse,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99620,2026-08-10,US,us-fda,Raw Bistro,"Raw Bistro, Inc.",dog,salmonella,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99567,2026-08-05,US,us-fda,Remedy Recovery,"Westwood Laboratories, LLC.",cat; dog,,2,Ongoing,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10118395,2026-08-04,EU,eu-safety-gate,BPS Buena Pet Shop,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99522,2026-07-31,US,us-fda,Adequan,"American Regent, Inc.",dog; horse,foreign-material,2,Ongoing,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10113481,2026-07-24,EU,eu-safety-gate,Deebow,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99455,2026-07-20,US,us-fda,Proin,"Pegasus Laboratories, Inc.",dog,drug-quality,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99477,2026-07-17,US,us-fda,Parnell,"Parnell Technologies Pty, LTD.",dog,,,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99468,2026-07-17,US,us-fda,Fundamental Feed,,horse,aflatoxin,1,Terminated,2026-10-06
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10099488,2026-07-08,EU,eu-safety-gate,Anione,,dog,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10099470,2026-07-07,EU,eu-safety-gate,Pacific,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10099466,2026-07-07,EU,eu-safety-gate,Deebow,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10099486,2026-07-03,EU,eu-safety-gate,Dog's Choice EU,,dog,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99362,2026-07-02,US,us-fda,Pedigree,MARS PETCARE U.S. INC,dog,foreign-material,2,Ongoing,
+https://rappel.conso.gouv.fr/fiche-rappel/22576/Interne,2026-06-19,EU,fr-rappelconso,MultiFit,,,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99287,2026-06-18,US,us-fda,Doggone Raw,"Doggone Raw, LLC",dog,salmonella,1,Terminated,2026-07-10
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99212,2026-06-16,US,us-fda,Midwest Legacy,"Midwest Legacy Beef, L.L.C.",dog,salmonella,1,Terminated,2026-09-04
+https://rappel.conso.gouv.fr/fiche-rappel/22558/Interne,2026-06-15,EU,fr-rappelconso,Anima Plus,,,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99258,2026-06-11,US,us-fda,Breeder's Edge,Revival Animal Health LLC,cat; dog,vitamin-d,1,Terminated,2026-10-06
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99206,2026-06-08,US,us-fda,Steve's Real Food,"Go Raw, LLC",cat,nutrient,1,Terminated,2026-08-14
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99033,2026-05-19,US,us-fda,Raaw Energy,"Raaw Energy, LLC",dog,listeria,1,Completed,
+https://rappel.conso.gouv.fr/fiche-rappel/22290/Interne,2026-05-18,EU,fr-rappelconso,AniForte,,cat; dog,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98996,2026-05-15,US,us-fda,ToxiBan,Lloyd Inc. of Iowa,,bacteria,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98983,2026-05-13,US,us-fda,My Pet Carnivore,Montgomery Meats,,listeria,1,Terminated,2026-07-20
+https://webgate.ec.europa.eu/rasff-window/screen/notification/843498,2026-05-12,EU,eu-rasff,Naturis,,dog,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98950,2026-05-11,US,us-fda,AllProvide,Allprovide Pet Foods LLC,dog,foreign-material,2,Terminated,2026-09-04
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098780,2026-05-07,EU,eu-safety-gate,Dynmeow,,dog,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98912,2026-05-01,US,us-fda,Albright's,Hoosier Processing LLC,dog,salmonella,1,Terminated,2026-09-04
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98896,2026-04-30,US,us-fda,Ophthavet,Dechra Veterinary Products Inc,cat; dog,bacteria,2,Ongoing,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098709,2026-04-28,EU,eu-safety-gate,Szer-Ber,,fish,electrical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/22132/Interne,2026-04-27,EU,fr-rappelconso,GOOD (Serdelco),,,bacteria,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98847,2026-04-25,US,us-fda,VetOne; Covetrus,Cronus Pharma,cat; dog,drug-quality,2,Ongoing,
+https://www.cpsc.gov/Recalls/2026/JC-Sales-Recalls-Lil-Buddies-Pet-Laser-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Hazard-Violates-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries,2026-04-16,US,us-cpsc,Lil' Buddies,"Shims Bargain, Inc.",,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98774,2026-04-15,US,us-fda,Shelter's Choice; Breeder's Edge,Revival Animal Health LLC,dog,vitamin-d,1,Terminated,2026-10-28
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098273,2026-04-15,EU,eu-safety-gate,BPS Buena Pet Shop,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098253,2026-03-31,EU,eu-safety-gate,Deebow,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098255,2026-03-30,EU,eu-safety-gate,Nobleza,,dog,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098243,2026-03-26,EU,eu-safety-gate,Codos,,,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98645,2026-03-25,US,us-fda,Farmina,Farmina Pet Food USA LLC,dog,mislabelling,3,Terminated,2026-08-28
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098241,2026-03-24,EU,eu-safety-gate,X3 Aquarium light,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098245,2026-03-24,EU,eu-safety-gate,X3 Aquarium light,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098220,2026-03-23,EU,eu-safety-gate,BPS Buena Pet Shop,,dog,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098232,2026-03-23,EU,eu-safety-gate,Happet,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098233,2026-03-19,EU,eu-safety-gate,Yummie,,dog,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098218,2026-03-19,EU,eu-safety-gate,Le Royal,,dog,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098225,2026-03-19,EU,eu-safety-gate,Roxin,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098214,2026-03-17,EU,eu-safety-gate,Cili Cili,Cili Cili-Professional Pet Products,,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098217,2026-03-12,EU,eu-safety-gate,BPS Buena Pet Shop,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98474,2026-02-19,US,us-fda,Elite Treats,elite treats LLC,dog,salmonella,1,Terminated,2026-04-15
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98465,2026-02-18,US,us-fda,Young Again,"Pretty Bird International, Inc",dog,salmonella,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98446,2026-02-13,US,us-fda,Steve's Real Food,"Go Raw, LLC",cat,nutrient,1,Terminated,2026-06-11
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10097900,2026-02-12,EU,eu-safety-gate,Quanlong,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98527,2026-02-09,US,us-fda,SmartPak,Smartpak Equine Co.,horse,aflatoxin,2,Ongoing,
+https://rappel.conso.gouv.fr/fiche-rappel/21046/Interne,2026-02-02,EU,fr-rappelconso,DOG (Norma),,dog,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98352,2026-01-28,US,us-fda,Hycoat,Neogen Corporation,,bacteria,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98309,2026-01-27,US,us-fda,VetOne; SensoVet; PetScy; DermatoVet; Curaseb; ChloraSeb,"Stratford Care USA, Inc.",cat; dog; horse,mislabelling,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98343,2026-01-26,US,us-fda,Raaw Energy,"Raaw Energy, LLC",dog,salmonella,1,Completed,
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-xapigo-pet-hair-dryer-sold-via-amazon-2512-0257,2026-01-07,UK,uk-opss,Xapigo,,,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98221,2025-12-24,US,us-fda,Country Vet,"Consumers Supply Distributing, LLC",dog,salmonella,1,Terminated,2026-02-24
+https://rappel.conso.gouv.fr/fiche-rappel/20802/Interne,2025-12-18,EU,fr-rappelconso,Happy Dog,,dog,salmonella,,,
+https://recalls-rappels.canada.ca/en/alert-recall/sure-hoof-affected-lot-missing-some-ingredients-label,2025-12-05,CA,health-canada,Sure Hoof,Pharm Vet Ltd.,horse,drug-quality,,,
+https://rappel.conso.gouv.fr/fiche-rappel/20685/Interne,2025-12-03,EU,fr-rappelconso,DOG (Norma),,dog,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98006,2025-11-14,US,us-fda,Ollie,Ollie Pets Inc,dog,foreign-material,2,Terminated,2025-12-13
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97980,2025-11-14,US,us-fda,Onsior; Nocita,ELANCO US INC,cat; dog,drug-quality,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97983,2025-11-11,US,us-fda,Sunseed,Vitakraft Sun Seed Inc,,mould,2,Terminated,2025-12-18
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97903,2025-11-04,US,us-fda,BetaVet,American Regent Inc.,horse,bacteria,2,Ongoing,
 https://recalls-rappels.canada.ca/en/alert-recall/expanded-recall-certain-puppy-love-and-puppy-world-brand-raw-pet-treats-recalled-due,2025-11-04,CA,health-canada,Puppy World; Puppy Love,,dog,salmonella,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10096597,2025-11-04,EU,eu-safety-gate,Dogman,,dog,,,,
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-foshan-yuexingwang-technology-co-dot-ltd-aquarium-pump-sm-028-sold-via-ebay-2509-0127,2025-10-31,UK,uk-opss,Foshan Yuexingwang,"Foshan Yuexingwang Technology Co., Ltd",fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97867,2025-10-24,US,us-fda,AnaSed,Cronus Pharma,horse,drug-quality,3,Ongoing,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10096064,2025-10-21,EU,eu-safety-gate,Companino,Carrefour,dog,,,,
+https://webgate.ec.europa.eu/rasff-window/screen/notification/795871,2025-10-20,EU,eu-rasff,Fine Dog,,dog,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97982,2025-10-10,US,us-fda,Bonnihill Farms,"Fromm Family Foods, LLC",dog,foreign-material,1,Terminated,2026-03-13
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97769,2025-10-10,US,us-fda,Raw Bistro,"Raw Bistro, Inc.",dog,salmonella,1,Terminated,2025-12-15
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97762,2025-10-03,US,us-fda,Raw Dog Barkery,"Glacial Freeze Dry, LLC",cat; dog,salmonella,1,Terminated,2025-12-15
@@ -60,44 +114,122 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97658,2025-09-19,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97578,2025-09-12,US,us-fda,Proin,"Pegasus Laboratories, Inc.",dog,drug-quality,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97494,2025-08-25,US,us-fda,Viva Raw,,cat; dog,salmonella,1,Terminated,2025-11-13
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97393,2025-08-11,US,us-fda,Nocita,ELANCO US INC,cat; dog,drug-quality,2,Ongoing,
+https://rappel.conso.gouv.fr/fiche-rappel/19301/Interne,2025-08-08,EU,fr-rappelconso,Fouganza,,horse,foreign-material,,,
+https://rappel.conso.gouv.fr/fiche-rappel/19300/Interne,2025-08-08,EU,fr-rappelconso,Fouganza,,horse,foreign-material,,,
+https://www.cpsc.gov/Recalls/2025/Petmate-Recalls-Pet-Zone-Pet-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Ingestion-Hazard-Violation-of-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries-Sold-Exclusively-at-Menards,2025-08-07,US,us-cpsc,Pet Zone,Doskocil Manufacturing Company Inc.,,other,,,
+https://recalls-rappels.canada.ca/en/alert-recall/anesketin-presence-particulate-matter-affected-lots,2025-07-07,CA,health-canada,Anesketin,Dechra Veterinary Products Inc.,cat,drug-quality,,,
+https://www.cpsc.gov/Recalls/2025/Professionals-Choice-Sports-Medicine-Products-Recalls-Equine-Bits-Due-to-Fall-Hazard,2025-06-26,US,us-cpsc,Professional's Choice,Professional's Choice Sports Medicine Products Inc.,horse,other,,,
+https://www.cpsc.gov/Recalls/2025/Total-Saddle-Fit-Recalls-Western-Saddle-Cinches-Due-to-Fall-and-Injury-Hazards,2025-06-26,US,us-cpsc,Total Saddle Fit,"Total Saddle Fit, LLC",horse,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97098,2025-06-24,US,us-fda,Pegasus Laboratories,"Pegasus Laboratories, Inc.",horse,drug-quality,2,Ongoing,
+https://rappel.conso.gouv.fr/fiche-rappel/18480/Interne,2025-06-11,EU,fr-rappelconso,Premiere,,dog,foreign-material,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10094554,2025-05-27,EU,eu-safety-gate,Trixie,,dog,,,,
+https://rappel.conso.gouv.fr/fiche-rappel/18293/Interne,2025-05-22,EU,fr-rappelconso,Kerbl Pet,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/18291/Interne,2025-05-22,EU,fr-rappelconso,Kerbl Pet,,dog,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96929,2025-05-21,US,us-fda,Tetra,Spectrum Brands Pet LLC,,salmonella,1,Terminated,2025-11-03
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=97148,2025-05-01,US,us-fda,King Farm,King Farm,horse,mould,1,Terminated,2025-11-17
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96687,2025-04-11,US,us-fda,Blue Ridge Beef,Lea-Way Farms Inc.,cat; dog,salmonella,1,Terminated,2025-05-13
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96673,2025-04-10,US,us-fda,DexmedVet; Dexased,Cronus Pharma,cat; dog,drug-quality,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96640,2025-04-03,US,us-fda,Durvet,Virbac Corporation,dog,drug-quality,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96610,2025-03-28,US,us-fda,Supercan,Supercan Bully Sticks LLC,,salmonella,1,Terminated,2025-08-27
+https://rappel.conso.gouv.fr/fiche-rappel/17730/Interne,2025-03-24,EU,fr-rappelconso,Le Petit Botaniste,,,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96509,2025-03-14,US,us-fda,Savage Cat,Predator Pet Inc,cat,bird-flu,1,Terminated,2025-05-12
+https://rappel.conso.gouv.fr/fiche-rappel/17684/Interne,2025-03-13,EU,fr-rappelconso,Dogteur,,,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96498,2025-03-07,US,us-fda,Douxo,"Ceva Animal Health, LLC",cat; dog,drug-quality,3,Terminated,2025-11-17
+https://www.cpsc.gov/Recalls/2025/Taylor-Water-Technologies-Recalls-Phosphate-Reagent-Bottles-Sold-with-Test-Kits-Due-to-Risk-of-Severe-Chemical-Burns-Violation-of-Federal-Regulation-for-Child-Resistant-Packaging,2025-03-06,US,us-cpsc,Taylor Water Technologies,Taylor Water Technologies LLC,fish,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96410,2025-03-01,US,us-fda,Wild Coast,Wild Coast LLC,cat,bird-flu,1,Terminated,2025-04-29
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96442,2025-02-17,US,us-fda,Petdine,"Petdine, LLC.",,salmonella,1,Terminated,2025-04-07
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96213,2025-01-31,US,us-fda,Blue Ridge Beef,Lea-Way Farms Inc.,dog,salmonella,1,Terminated,2025-03-26
+https://rappel.conso.gouv.fr/fiche-rappel/17283/Interne,2025-01-30,EU,fr-rappelconso,Barkoo,,dog,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17132/Interne,2025-01-27,EU,fr-rappelconso,PW,,dog,salmonella,,,
+https://webgate.ec.europa.eu/rasff-window/screen/notification/738654,2025-01-27,EU,eu-rasff,Real Nature,,,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96131,2025-01-20,US,us-fda,ReBalance,"Pegasus Laboratories, Inc.",,drug-quality,2,Ongoing,
+https://rappel.conso.gouv.fr/fiche-rappel/17162/Interne,2025-01-20,EU,fr-rappelconso,Premiere,,dog,mould,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17131/Interne,2025-01-14,EU,fr-rappelconso,Premiere,,,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17130/Interne,2025-01-13,EU,fr-rappelconso,Premiere,,,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17118/Interne,2025-01-09,EU,fr-rappelconso,Elwin,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17117/Interne,2025-01-09,EU,fr-rappelconso,Mac Brothers,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17116/Interne,2025-01-09,EU,fr-rappelconso,Crockies,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17113/Interne,2025-01-08,EU,fr-rappelconso,Elwin,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17112/Interne,2025-01-08,EU,fr-rappelconso,Mag Life,,cat,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16991/Interne,2025-01-08,EU,fr-rappelconso,Netto,,cat,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16985/Interne,2025-01-08,EU,fr-rappelconso,Canaillou,,cat,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16981/Interne,2025-01-08,EU,fr-rappelconso,Netto,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16979/Interne,2025-01-08,EU,fr-rappelconso,Canaillou,,cat,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16977/Interne,2025-01-08,EU,fr-rappelconso,Netto,,dog,salmonella,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10092652,2025-01-08,EU,eu-safety-gate,Telebrands,,,,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17039/Interne,2025-01-07,EU,fr-rappelconso,Energie 30/16,,dog,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96096,2025-01-03,US,us-fda,Blue Ridge Beef,Lea-Way Farms Inc.,cat,salmonella,1,Terminated,2025-03-21
+https://rappel.conso.gouv.fr/fiche-rappel/17020/Interne,2024-12-27,EU,fr-rappelconso,Orlando,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17013/Interne,2024-12-27,EU,fr-rappelconso,Canaillou,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16999/Interne,2024-12-27,EU,fr-rappelconso,Canaillou,,cat,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16997/Interne,2024-12-27,EU,fr-rappelconso,Canaillou,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16995/Interne,2024-12-27,EU,fr-rappelconso,Canaillou,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16993/Interne,2024-12-27,EU,fr-rappelconso,Top Budget,,cat,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16989/Interne,2024-12-27,EU,fr-rappelconso,Canaillou,,cat,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16987/Interne,2024-12-27,EU,fr-rappelconso,Canaillou,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16983/Interne,2024-12-27,EU,fr-rappelconso,Canaillou,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/17002/Interne,2024-12-26,EU,fr-rappelconso,Ultra Premium Direct,,,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16962/Interne,2024-12-26,EU,fr-rappelconso,Cora,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16961/Interne,2024-12-26,EU,fr-rappelconso,Cora,,cat,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16974/Interne,2024-12-24,EU,fr-rappelconso,Plenima,,cat,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16973/Interne,2024-12-24,EU,fr-rappelconso,Tous Mes Amis,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16967/Interne,2024-12-24,EU,fr-rappelconso,Companino,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16966/Interne,2024-12-24,EU,fr-rappelconso,Companino,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16965/Interne,2024-12-24,EU,fr-rappelconso,Companino,,cat,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16964/Interne,2024-12-24,EU,fr-rappelconso,Companino,,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16963/Interne,2024-12-24,EU,fr-rappelconso,Carrefour,,cat; dog,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=96016,2024-12-16,US,us-fda,Smallbatch,Smallbatch Pets LLC,dog,salmonella,1,Terminated,2025-02-14
+https://recalls-rappels.canada.ca/en/alert-recall/antihistamine-oral-affected-lot-may-contain-concentrations-ephedrine-hydrochloride-and,2024-12-16,CA,health-canada,Vetoquinol,Vetoquinol N.-A. Inc.,horse,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=95964,2024-12-11,US,us-fda,Open Farm,"SFD Opco, LLC",cat; dog,foreign-material,3,Terminated,2026-04-28
 https://recalls-rappels.canada.ca/en/alert-recall/oridermyl-dosage-triamcinolone-acetonide-may-be-out-specification-affected-lots,2024-11-28,CA,health-canada,Oridermyl,Vetoquinol,cat; dog,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=95879,2024-11-27,US,us-fda,Blue Ridge Beef,Lea-Way Farms Inc.,dog,salmonella,1,Terminated,2025-03-28
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=95835,2024-11-22,US,us-fda,Gaines Family Farmstead,Gaines Pet Treats LLC,dog,salmonella,1,Terminated,2025-03-07
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=95833,2024-11-15,US,us-fda,Hollywood Feed,"Carolina Prime Pet, Inc.",dog,salmonella,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=95771,2024-11-14,US,us-fda,Douxo,"Ceva Animal Health, LLC",cat; dog,drug-quality,3,Terminated,2025-10-31
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10092070,2024-11-12,EU,eu-safety-gate,Ledson,,dog,,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16402/Interne,2024-10-30,EU,fr-rappelconso,Vital Scar,,,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/16258/Interne,2024-10-18,EU,fr-rappelconso,Biofish Food,,fish,chemical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=95555,2024-10-07,US,us-fda,Hollywood Feed,"Carolina Prime Pet, Inc.",dog,salmonella,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=95340,2024-09-22,US,us-fda,Answers,Lystn LLC,dog,salmonella,1,Terminated,2025-02-06
 https://recalls-rappels.canada.ca/en/alert-recall/nicrew-brand-15-inch-submersible-rgb-aquarium-light-remote-recalled-due-ingestion,2024-09-11,CA,health-canada,NICREW,,fish,mislabelling,,,
+https://rappel.conso.gouv.fr/fiche-rappel/15509/Interne,2024-08-23,EU,fr-rappelconso,Pepette,,dog,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=95328,2024-08-21,US,us-fda,Claro,Elanco US Inc,dog,spoilage,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=94920,2024-08-15,US,us-fda,Polyglycan,"Bell-More Labs, Inc.",,drug-quality,1,Ongoing,
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-greensun-led-lighting-aquarium-light-hcx-081-sold-via-amazon-2408-0070,2024-08-13,UK,uk-opss,GreenSun,,fish,electrical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/15331/Interne,2024-08-08,EU,fr-rappelconso,Elmut Pet Food,,,spoilage,,,
+https://webgate.ec.europa.eu/rasff-window/screen/notification/700743,2024-07-24,EU,eu-rasff,Mjamjam,,cat,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=94904,2024-06-27,US,us-fda,Vitakraft,Vitakraft Sun Seed Inc,,salmonella,1,Terminated,2024-10-03
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=94849,2024-06-19,US,us-fda,Vitakraft; Sunseed,Vitakraft Sun Seed Inc,,salmonella,1,Terminated,2024-08-07
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=94362,2024-06-12,US,us-fda,Viva Raw,,cat; dog,listeria,2,Ongoing,
+https://www.cpsc.gov/Recalls/2024/Spectrum-Brands-Pet-Care-Recalls-Pet-Fur-deShedding-Conditioner-Due-to-Risk-of-Exposure-to-Bacteria,2024-06-06,US,us-cpsc,FURminator,Spectrum Brands Pet LLC,dog,bacteria,,,
 https://recalls-rappels.canada.ca/en/alert-recall/furminator-deshedding-ultra-premium-dog-conditioner-1-gallon-recalled-due-microbial,2024-06-06,CA,health-canada,FURminator,,dog,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/14700/Interne,2024-06-03,EU,fr-rappelconso,Carrefour,,cat,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=94732,2024-05-30,US,us-fda,TDBBS; Barkworthies,"TDBBS, LLC.",dog,foreign-material,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=94657,2024-05-17,US,us-fda,Pedigree,Mars Petcare US,dog,foreign-material,2,Terminated,2025-01-30
+https://rappel.conso.gouv.fr/fiche-rappel/14563/Interne,2024-05-16,EU,fr-rappelconso,Paex,,,salmonella,,,
+https://www.cpsc.gov/Recalls/2024/Bausch-Lomb-Recalls-Project-Watson-Eyelid-Wipes-for-Dogs-Due-to-Risk-of-Exposure-to-Bacteria-and-Fungi,2024-05-02,US,us-cpsc,Project Watson,Bausch & Lomb Americas Inc.,dog,bacteria,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10012742,2024-04-17,EU,eu-safety-gate,Spralla,,cat,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=94404,2024-04-12,US,us-fda,Cronus Pharma,,cat; dog,drug-quality,2,Terminated,2025-09-02
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=94343,2024-03-21,US,us-fda,ADM Animal Nutrition,"ADM Alliance Nutrition, Inc.",horse,nutrient,1,Terminated,2024-09-03
+https://rappel.conso.gouv.fr/fiche-rappel/13867/Interne,2024-02-22,EU,fr-rappelconso,Canaillou,,,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/13707/Interne,2024-02-08,EU,fr-rappelconso,Grizo,,,other,,,
+https://webgate.ec.europa.eu/rasff-window/screen/notification/661140,2024-02-02,EU,eu-rasff,Dr. Jutta Ziegler,,dog,foreign-material,,,
+https://rappel.conso.gouv.fr/fiche-rappel/13635/Interne,2024-01-29,EU,fr-rappelconso,Cernunos,,dog,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93862,2024-01-23,US,us-fda,Viva Raw,,cat; dog,salmonella,1,Ongoing,
+https://rappel.conso.gouv.fr/fiche-rappel/13517/Interne,2024-01-11,EU,fr-rappelconso,Deli Hemp,,,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/13511/Interne,2024-01-11,EU,fr-rappelconso,Deli Hemp,,,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/13510/Interne,2024-01-11,EU,fr-rappelconso,Deli Hemp,,,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/13509/Interne,2024-01-11,EU,fr-rappelconso,Deli Hemp,,horse,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/13492/Interne,2024-01-09,EU,fr-rappelconso,Laboratoire Floralpina,,cat; dog,chemical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93699,2023-12-29,US,us-fda,3-D Pet Products,D & D Commodities Limited,,salmonella,1,Terminated,2024-07-17
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93694,2023-12-29,US,us-fda,Proin,"Pegasus Laboratories, Inc.",dog,drug-quality,3,Terminated,2025-03-20
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-lusta-led-reptile-heat-lamp-sold-via-amazon-2305-0096,2023-12-29,UK,uk-opss,Lusta,,,electrical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/13344/Interne,2023-12-27,EU,fr-rappelconso,Bubimex,,,other,,,
+https://webgate.ec.europa.eu/rasff-window/screen/notification/652624,2023-12-19,EU,eu-rasff,Feringa,,cat,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93641,2023-12-15,US,us-fda,Blue Ridge Beef,Lea-Way Farms Inc.,cat; dog,salmonella,1,Ongoing,
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-reports-led-aquarium-lights-sold-via-amazon-2308-0105-2308-0107-2308-0109-2308-0116,2023-12-15,UK,uk-opss,Lominie,,fish,electrical,,,
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-nomoy-pet-reptile-heat-lamp-2305-0095,2023-12-15,UK,uk-opss,Nomoy Pet,,,electrical,,,
+https://www.cpsc.gov/Recalls/2024/Weatherbeeta-USA-Recalls-Collegiate-Horse-Riding-Saddles-Due-to-Injury-Hazard-Recall-Alert,2023-12-14,US,us-cpsc,Collegiate,WeatherBeeta USA Inc.,horse,other,,,
 https://recalls-rappels.canada.ca/en/alert-recall/pancreakare-powder-unauthorized-product-undeclared-ingredient-pancreatin,2023-11-29,CA,health-canada,PancreaKare,,,mislabelling,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93445,2023-11-13,US,us-fda,Red Flannel; Country Acres,Texas Farm Products Company,cat; dog,salmonella,1,Terminated,2025-03-03
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93333,2023-10-30,US,us-fda,Victor,Mid America Pet Food LLC,dog,salmonella,1,Completed,
@@ -105,13 +237,16 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93324,2023-10-27,US,
 https://recalls-rappels.canada.ca/en/alert-recall/semintra-ph-appearance-and-assay-out-specification-affected-lot,2023-10-25,CA,health-canada,Semintra,,cat,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93285,2023-10-20,US,us-fda,Purina Animal Nutrition,Purina Animal Nutrition,,aflatoxin,2,Terminated,2024-04-30
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93284,2023-10-20,US,us-fda,Retriever,Texas Farm Products Company,dog,salmonella,1,Completed,
+https://www.cpsc.gov/Recalls/2024/CURiO-Recalls-Capri-Blue-Pet-Products-Due-to-Risk-of-Exposure-to-Bacteria-Recall-Alert,2023-10-05,US,us-cpsc,Capri Blue,CURiO Brands LLC,,bacteria,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93133,2023-09-29,US,us-fda,Banamine,"Intervet, Inc",,foreign-material,1,Completed,
+https://recalls-rappels.canada.ca/en/alert-recall/banamine-presence-particles-affected-lot-0,2023-09-29,CA,health-canada,Banamine,Intervet Canada Corp.,horse,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93131,2023-09-27,US,us-fda,Hollywood Feed; Carolina Prime,"Carolina Prime Pet, Inc.",dog,salmonella,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93081,2023-09-18,US,us-fda,Fluroxin; Enrosite; Covetrus,Felix Generics Private Limited,cat; dog,drug-quality,3,Terminated,2024-08-15
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93175,2023-09-13,US,us-fda,Purina Animal Nutrition,Purina Animal Nutrition,horse,nutrient,3,Terminated,2024-04-25
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93008,2023-09-05,US,us-fda,Thyro-L,Lloyd Inc. of Iowa,horse,drug-quality,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92990,2023-09-02,US,us-fda,Victor,Mid America Pet Food LLC,dog,salmonella,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92925,2023-08-31,US,us-fda,Banamine,"Intervet, Inc",,foreign-material,1,Completed,
+https://recalls-rappels.canada.ca/en/alert-recall/banamine-presence-particles-affected-lot,2023-08-24,CA,health-canada,Banamine,Intervet Canada Corp.,horse,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92939,2023-08-07,US,us-fda,Phycox,Dechra Veterinary Products Inc,dog,foreign-material,3,Terminated,2024-09-30
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=93400,2023-07-20,US,us-fda,ThyroKare; Thyrocryn,Neogen Corporation,dog,drug-quality,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92718,2023-07-14,US,us-fda,What The Raw,,,bacteria,1,Terminated,2023-11-27
@@ -120,61 +255,100 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92686,2023-07-11,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92631,2023-06-30,US,us-fda,Semintra,Boehringer Ingelheim Animal Health,cat,drug-quality,2,Terminated,2024-08-23
 https://recalls-rappels.canada.ca/en/alert-recall/heartgard-30-plus-tablet-packaging-issue,2023-06-28,CA,health-canada,Heartgard,,dog,mislabelling,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92522,2023-06-09,US,us-fda,Proin,"Pegasus Laboratories, Inc.",dog,spoilage,2,Terminated,2024-07-05
+https://webgate.ec.europa.eu/rasff-window/screen/notification/611353,2023-06-01,EU,eu-rasff,Samylin,,cat; dog,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92422,2023-05-30,US,us-fda,Best Choice,Cargill,dog,aflatoxin,2,Terminated,2023-08-03
+https://rappel.conso.gouv.fr/fiche-rappel/11255/Interne,2023-05-30,EU,fr-rappelconso,Royal Canin,,dog,foreign-material,,,
+https://rappel.conso.gouv.fr/fiche-rappel/11254/Interne,2023-05-26,EU,fr-rappelconso,Royal Canin,,dog,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92398,2023-05-25,US,us-fda,Thyro-L,Lloyd Inc. of Iowa,horse,drug-quality,2,Ongoing,
+https://webgate.ec.europa.eu/rasff-window/screen/notification/611998,2023-05-19,EU,eu-rasff,PetEXX,,cat; dog,,,,
+https://recalls-rappels.canada.ca/en/alert-recall/nerfasin-20-injection-presence-particles,2023-05-15,CA,health-canada,Nerfasin,Dechra Veterinary Products Inc.,cat; dog,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92330,2023-05-11,US,us-fda,Ark Naturals,Ark Naturals Company,dog,mould,2,Ongoing,
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-13-2023,2023-05-11,UK,uk-fsa,Lily's Kitchen,Lily’s Kitchen,dog,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92296,2023-05-10,US,us-fda,Iverhart Max,Virbac Corporation,,drug-quality,3,Terminated,2025-05-21
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92478,2023-04-26,US,us-fda,Akorn,"Akorn, Inc.",,drug-quality,2,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92197,2023-04-26,US,us-fda,Clavacillin,Dechra Veterinary Products Inc,dog,drug-quality,2,Terminated,2024-07-14
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92201,2023-04-25,US,us-fda,Feed Blenders,"Feed Blenders, Inc.",horse,mould,1,Terminated,2023-08-07
+https://rappel.conso.gouv.fr/fiche-rappel/11021/Interne,2023-04-25,EU,fr-rappelconso,Versele-Laga,,,other,,,
 https://recalls-rappels.canada.ca/en/alert-recall/salix-product-quality,2023-04-14,CA,health-canada,Salix,,,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=92126,2023-04-12,US,us-fda,ThyroKare; Thyrocryn,Neogen Corporation,dog,drug-quality,2,Ongoing,
+https://rappel.conso.gouv.fr/fiche-rappel/9865/Interne,2023-04-04,EU,fr-rappelconso,Phyto Master,,horse,chemical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/9864/Interne,2023-04-04,EU,fr-rappelconso,Phyto Master,,horse,chemical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/9863/Interne,2023-04-04,EU,fr-rappelconso,Phyto Master,,horse,chemical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/9862/Interne,2023-04-04,EU,fr-rappelconso,Phyto Master,,horse,chemical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/9861/Interne,2023-04-04,EU,fr-rappelconso,Phyto Master,,horse,chemical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91965,2023-03-24,US,us-fda,Good 'n' Fun,Spectrum Brands Pet Group Inc,dog,foreign-material,2,Terminated,2023-08-08
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91914,2023-03-17,US,us-fda,Kaytee,"Kaytee Products, Inc.",,aflatoxin,2,Terminated,2025-03-03
+https://rappel.conso.gouv.fr/fiche-rappel/9581/Interne,2023-03-14,EU,fr-rappelconso,ESC Laboratoire,,horse,chemical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91881,2023-03-10,US,us-fda,Purina,Nestle Purina PetCare,dog,vitamin-d,1,Terminated,2023-04-24
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91877,2023-03-09,US,us-fda,Omega-V3,"Stratford Care USA, Inc.",cat; dog,nutrient,1,Terminated,2023-08-03
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91662,2023-02-08,US,us-fda,Purina,Nestle Purina PetCare,dog,vitamin-d,1,Terminated,2023-04-18
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91551,2023-01-23,US,us-fda,Royal Canin,Royal Canin USA Inc,cat,mislabelling,2,Terminated,2023-05-05
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10007398,2023-01-11,EU,eu-safety-gate,Diwuji,,cat,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91393,2022-12-22,US,us-fda,Wegmans,"Wegmans Food Markets, Inc.",cat,salmonella,2,Terminated,2023-03-28
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91342,2022-12-15,US,us-fda,H-E-B Texas Pets,Texas Farm Products Company,cat,salmonella,1,Terminated,2023-01-23
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91340,2022-12-12,US,us-fda,Top of the Rockies,Manzanola Feeds,horse,bacteria,1,Terminated,2023-10-11
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91233,2022-11-30,US,us-fda,Purina,Nestle Purina PetCare,dog,mislabelling,2,Terminated,2023-01-30
+https://www.cpsc.gov/Recalls/2023/Backyard-Nature-Products-Recalls-Birds-Choice-Acrylic-Bird-Baths-Due-to-Fire-Hazard,2022-10-20,US,us-cpsc,Birds Choice,Backyard Nature Products LLC,,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91094,2022-10-13,US,us-fda,Akorn,"Akorn, Inc.",,drug-quality,2,Ongoing,
+https://recalls-rappels.canada.ca/en/alert-recall/canadian-medicated-shampoo-defective-cap,2022-10-04,CA,health-canada,Vetoquinol,Vetoquinol N.-A. Inc.,cat; dog,drug-quality,,,
+https://rappel.conso.gouv.fr/fiche-rappel/8271/Interne,2022-09-27,EU,fr-rappelconso,Belcando,,dog,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=90843,2022-09-09,US,us-fda,ThyroKare; Thyrocryn,Neogen Corporation,dog,drug-quality,2,Terminated,2024-05-13
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=90832,2022-09-06,US,us-fda,Spot & Tango,Breuer Premium Pet Food Co,dog,salmonella,1,Terminated,2023-02-03
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=90821,2022-08-31,US,us-fda,Akorn,"Akorn, Inc.",,drug-quality,2,Terminated,2023-09-28
+https://recalls-rappels.canada.ca/en/alert-recall/nerfasin-20-affected-lot-may-contain-presence-particles,2022-08-29,CA,health-canada,Nerfasin,Dechra Veterinary Products Inc.,cat; dog,drug-quality,,,
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-luxvista-reptile-heat-lamp-max-100w-2207-0066,2022-08-26,UK,uk-opss,Luxvista,,,electrical,,,
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-claydon-horse-exercisers-limited-derby-and-stoneleigh-model-horse-exercisers-2205-0140,2022-08-11,UK,uk-opss,Claydon,Claydon Horse Exercisers Limited,horse,other,,,
 https://recalls-rappels.canada.ca/en/alert-recall/primal-patties-dogs-beef-formula-recalled-due-listeria-monocytogenes,2022-08-05,CA,health-canada,Primal,,dog,listeria,,,
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-44-2022,2022-07-19,UK,uk-fsa,Encore,,dog,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=90584,2022-07-08,US,us-fda,Stormberg Foods,Stormberg Foods LLC,dog,salmonella,1,Ongoing,
+https://rappel.conso.gouv.fr/fiche-rappel/7602/Interne,2022-07-08,EU,fr-rappelconso,Purina,,cat,chemical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/7601/Interne,2022-07-08,EU,fr-rappelconso,Purina,,cat,chemical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/7599/Interne,2022-07-08,EU,fr-rappelconso,Purina ONE,,cat,chemical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=90570,2022-07-06,US,us-fda,Primal,Primal Pet Foods Inc.,dog,listeria,1,Terminated,2023-01-27
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-nathe-bits-for-horses-2205-0250,2022-06-24,UK,uk-opss,Nathe,,horse,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=90470,2022-06-15,US,us-fda,Freshpet,Freshpet Inc.,dog,salmonella,1,Terminated,2022-11-07
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=90360,2022-06-01,US,us-fda,MFA,MFA Inc,horse,drug-residue,,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=95076,2022-05-27,US,us-fda,Savage Cat,"Predator Pet, Inc.",cat,listeria,2,Terminated,2024-08-15
+https://webgate.ec.europa.eu/rasff-window/screen/notification/552125,2022-05-27,EU,eu-rasff,Cannabis Spot,,,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=90316,2022-05-26,US,us-fda,Ideal Animal Health,Vi-Jon LLC,,bacteria,2,Terminated,2023-02-19
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=90024,2022-04-21,US,us-fda,Orbax,"Intervet, Inc",cat; dog,mislabelling,2,Terminated,2022-11-16
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=89979,2022-04-11,US,us-fda,Loxicom,Norbrook Inc,dog,mislabelling,2,Terminated,2023-05-22
 https://recalls-rappels.canada.ca/en/alert-recall/orbax-labelling-issue,2022-04-06,CA,health-canada,Orbax,,cat; dog,mislabelling,,,
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-17-2022,2022-03-15,UK,uk-fsa,Wilsons,Republic of Munchery Ltd,,salmonella,,,
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-15-2022,2022-03-09,UK,uk-fsa,Sneyd's Wonderdog,Sneyd's Wonderfeeds Ltd,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/5927/Interne,2022-02-23,EU,fr-rappelconso,Tyrol,,,other,,,
+https://rappel.conso.gouv.fr/fiche-rappel/5928/Interne,2022-02-22,EU,fr-rappelconso,Aimé,,,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=89804,2022-02-21,US,us-fda,Wedgewood Pharmacy,"Wedgewood Village Pharmacy, Inc.",,mould,2,Terminated,2024-04-02
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-09-2022,2022-02-18,UK,uk-fsa,Dogs Choice,Dogs Choice UK,dog,salmonella,,,
+https://rappel.conso.gouv.fr/fiche-rappel/5756/Interne,2022-02-04,EU,fr-rappelconso,Fumachol,,,chemical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/5177/Interne,2022-01-06,EU,fr-rappelconso,Cartimax,,cat; dog,chemical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=89302,2021-12-23,US,us-fda,Woody's Pet Food Deli,Agila Corporation,,salmonella,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=89217,2021-12-10,US,us-fda,Pure Being,Pet Brands Products LLC,cat; dog,foreign-material,1,Terminated,2022-01-13
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=89105,2021-12-01,US,us-fda,BioLifePet,Livia Global,cat; dog,bacteria,2,Terminated,2022-04-29
+https://recalls-rappels.canada.ca/en/alert-recall/nerfasin-20-quality-issue-presence-particles,2021-11-30,CA,health-canada,Nerfasin,Dechra Veterinary Products Inc.,cat; dog,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=89067,2021-11-12,US,us-fda,Member's Mark,"Wal-Mart Stores, Inc",,foreign-material,2,Terminated,2022-06-22
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88977,2021-11-03,US,us-fda,Akorn,"Akorn, Inc.",,foreign-material,3,Terminated,2022-08-22
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88842,2021-10-08,US,us-fda,NutriSource,"Tuffy's Pet Foods, Inc.",dog,vitamin-d,2,Terminated,2022-02-03
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88786,2021-09-29,US,us-fda,Fromm,"Fromm Family Foods, LLC",dog,vitamin-d,1,Terminated,2022-03-29
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88774,2021-09-27,US,us-fda,Wet Noses,WET NOSES NATURAL DOG TREATS,dog,spoilage,3,Terminated,2021-11-12
+https://rappel.conso.gouv.fr/fiche-rappel/3603/Interne,2021-09-23,EU,fr-rappelconso,Fouganza,,horse,chemical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/3588/Interne,2021-09-23,EU,fr-rappelconso,Fouganza,,horse,chemical,,,
+https://rappel.conso.gouv.fr/fiche-rappel/3587/Interne,2021-09-23,EU,fr-rappelconso,Fouganza,,horse,chemical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10004467,2021-09-23,EU,eu-safety-gate,More For by Hunter,,dog,,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10004469,2021-09-23,EU,eu-safety-gate,More For by Hunter,,dog,,,,
+https://rappel.conso.gouv.fr/fiche-rappel/3514/Interne,2021-09-17,EU,fr-rappelconso,Fouganza,,horse,chemical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88747,2021-09-15,US,us-fda,Pivetal,Medline Industries Inc,,bacteria,2,Terminated,2023-03-23
+https://rappel.conso.gouv.fr/fiche-rappel/3481/Interne,2021-09-14,EU,fr-rappelconso,Hami Form,,,other,,,
+https://www.cpsc.gov/Recalls/2021/PetSmart-Recalls-Top-Paw-Double-Diner-Dog-Bowls-Due-to-Laceration-Hazard,2021-09-01,US,us-cpsc,Top Paw,PetSmart Home Office Inc.,dog,other,,,
 https://recalls-rappels.canada.ca/en/alert-recall/top-paw-double-diner-dog-bowl-recalled-due-laceration-hazard,2021-09-01,CA,health-canada,Top Paw,,dog,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88537,2021-08-20,US,us-fda,Dr. Good Pet,"Washington Homeopathic Products, Inc.",,drug-quality,2,Terminated,2024-01-19
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88544,2021-08-19,US,us-fda,Top Quality Dog Food; Keystone Katie,"Top Quality Dog Food, LLC",dog,salmonella,1,Terminated,2024-08-07
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88479,2021-08-10,US,us-fda,Simply Nourish,Wet Noses Natural Dog Treats,dog,vitamin-d,1,Terminated,2022-01-03
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10004257,2021-08-03,EU,eu-safety-gate,Sugar Dog,,dog,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88480,2021-07-28,US,us-fda,Pup-Peroni,"The J.M. Smucker Company, Inc.",dog,mould,3,Terminated,2022-01-26
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88355,2021-07-26,US,us-fda,Wild Harvest; Triumph; Pure Being; Evolve; Elm,"Sunshine Mills, Inc.",dog,aflatoxin,2,Terminated,2021-11-08
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88269,2021-07-14,US,us-fda,Purina,Nestle Purina PetCare,cat,foreign-material,2,Terminated,2021-11-29
+https://webgate.ec.europa.eu/rasff-window/screen/notification/487803,2021-07-14,EU,eu-rasff,Wolf Pack,,dog,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88248,2021-07-08,US,us-fda,Nom Nom,NomNomNow Inc.,cat,listeria,1,Terminated,2022-02-11
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-39-2021,2021-07-02,UK,uk-fsa,Natural Instinct,,dog,salmonella,,,
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-37-2021,2021-06-25,UK,uk-fsa,Happy Hounds,Happy Hounds Wales Ltd,dog,salmonella,,,
@@ -187,6 +361,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=87979,2021-05-19,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=88049,2021-05-06,US,us-fda,VEDCO; Covetrus,"First Priority, Inc.",horse,drug-quality,3,Terminated,2023-09-28
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=87892,2021-04-30,US,us-fda,Zuke's,Tejas Industries - Amarillo Distribution,dog,mould,2,Terminated,2021-10-03
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=87708,2021-04-09,US,us-fda,MiconaHex+Triz,Dechra Veterinary Products Inc,cat; dog; horse,bacteria,2,Terminated,2022-02-22
+https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-ansol-heated-pet-blanket-2101-0115,2021-04-09,UK,uk-opss,Ansol,,,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=87691,2021-04-08,US,us-fda,Meow Mix,The J.M. Smucker Company,cat,salmonella,1,Terminated,2021-06-01
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=87625,2021-03-26,US,us-fda,Venture; Unrefined; Sportstrail; Sportmix; Pro Pac; Meridian; Earthborn Holistic; CanineX,Midwestern Pet Foods Inc.,cat; dog,salmonella,1,Terminated,2022-01-26
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=87553,2021-03-17,US,us-fda,Ranch Hound,Cargill,dog,salmonella,1,Terminated,2021-06-16
@@ -198,30 +373,36 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=87415,2021-02-19,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=87355,2021-02-17,US,us-fda,Durvet,Virbac Corporation,dog,drug-quality,2,Terminated,2023-06-21
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-04-2021,2021-01-15,UK,uk-fsa,Pedigree; Chappie,Mars Petcare UK,dog,vitamin-d,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=87068,2020-12-30,US,us-fda,Sportstrail; Sportmix; Splash Fat Cat; Pro Pac; Nunn Better,Midwestern Pet Foods Inc.,cat; dog; fish,aflatoxin,1,Terminated,2021-10-25
+https://webgate.ec.europa.eu/rasff-window/screen/notification/457636,2020-12-22,EU,eu-rasff,Pedigree,,,vitamin-d,,,
 https://recalls-rappels.canada.ca/en/alert-recall/various-shapley-s-equine-grooming-products-recalled-due-lack-bilingual-labelling-and,2020-12-15,CA,health-canada,Shapley's,,horse,mislabelling,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=87241,2020-12-02,US,us-fda,Nutrena,"Cargill, Inc Corporate Headquarters",,vitamin-d,2,Terminated,2021-09-01
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-57-2020,2020-11-27,UK,uk-fsa,Happy Hounds,Happy Hounds Wales Ltd,dog,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86851,2020-11-24,US,us-fda,Producer's Pride,"Cargill, Inc Corporate Headquarters",horse,aflatoxin,2,Terminated,2025-02-28
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10002426,2020-11-24,EU,eu-safety-gate,Docean,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86854,2020-11-20,US,us-fda,TDBBS,"TDBBS, LLC.",,salmonella,1,Terminated,2021-10-06
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86747,2020-11-13,US,us-fda,Albright's,ALBRIGHTS RAW DOG FOOD,dog,salmonella,1,Terminated,2020-12-15
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86870,2020-11-11,US,us-fda,Authority,PetSmart,cat,mould,2,Terminated,2022-04-01
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86635,2020-10-21,US,us-fda,Proin,"Pegasus Laboratories, Inc.",dog,bacteria,2,Terminated,2022-02-22
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86625,2020-10-20,US,us-fda,Dr. Siegel's,Grassland Beef,,bacteria,1,Terminated,2020-12-11
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86616,2020-10-14,US,us-fda,Stella & Chewy's,"Stella & Chewy's, LLC",dog,salmonella,1,Terminated,2021-01-20
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10002142,2020-10-13,EU,eu-safety-gate,Laorentou,,,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86569,2020-10-07,US,us-fda,Whiskers & Tails; Top Runner; Thrifty; Sprout; Sportsman's Pride; River Bend; Retriever; Principle; Pet Expert; Paws Happy Life; Old Glory; Hunter's Special; Good Dog; Field Trial; Champ,"Sunshine Mills, Inc.",dog,aflatoxin,1,Terminated,2021-04-12
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86515,2020-09-30,US,us-fda,Vetmedin,Boehringer Ingelheim Animal Health USA Inc,dog,drug-quality,3,Terminated,2020-12-16
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86475,2020-09-22,US,us-fda,Billy + Margot,"REAL PET FOOD COMPANY, LLC",dog,salmonella,1,Terminated,2020-12-07
+https://webgate.ec.europa.eu/rasff-window/screen/notification/441563,2020-09-15,EU,eu-rasff,Canina,,cat; dog,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=91313,2020-09-03,US,us-fda,CarePoint Vet,"Allison Medical, Inc.",,other,2,Completed,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86357,2020-08-31,US,us-fda,Paws Happy Life; Heartland Farms; Family Pet,"Sunshine Mills, Inc.",dog,aflatoxin,1,Terminated,2021-04-12
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86321,2020-08-24,US,us-fda,Nature's Menu,"Sunshine Mills, Inc.",dog,salmonella,1,Terminated,2021-04-12
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=86229,2020-08-13,US,us-fda,Heartgard,Boehringer Ingelheim Animal Health,dog,drug-quality,3,Terminated,2021-06-08
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2020,2020-07-13,UK,uk-fsa,Unique Raw; Neew Dog; Embark on Raw; Benyfit Natural,Benyfit Natural Pet Food,dog,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=85961,2020-07-02,US,us-fda,Natural Balance,"The J.M. Smucker Company, Inc.",cat,nutrient,1,Terminated,2020-09-14
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10001557,2020-07-01,EU,eu-safety-gate,More for Cats and Dogs,,dog,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=85945,2020-06-18,US,us-fda,Tasty Hemp Oil; Purfurred; Made by Hemp; Herbal Renewals; CBD Boost Shop; BC Hemp Co.; Barkley's Bistro; Acadia Farms; A Clean Choice,Michigan Herbal Remedies,cat; dog,lead,1,Terminated,2021-08-31
 https://recalls-rappels.canada.ca/en/alert-recall/carnivora-fresh-frozen-patties-dogs-and-cats-recalled-due-ecoli-contamination,2020-06-12,CA,health-canada,Carnivora,,cat; dog,bacteria,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=85567,2020-04-29,US,us-fda,OstiLox; Loxicom,NORBROOK INC,dog,drug-quality,3,Terminated,2022-10-02
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=85381,2020-03-31,US,us-fda,Wrangler; Southeast,Cargill Incorporated,horse,aflatoxin,2,Terminated,2020-08-14
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=85245,2020-03-13,US,us-fda,IcelandicPlus,IcelandicPlus LLC,cat; dog,bacteria,1,Terminated,2021-02-04
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10000723,2020-03-12,EU,eu-safety-gate,XiLONG,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=85109,2020-02-28,US,us-fda,Purina Animal Nutrition,"Land O'Lakes, Inc.",,nutrient,1,Terminated,2020-05-04
 https://recalls-rappels.canada.ca/en/alert-recall/zoetis-canada-clavamox-product-recall-2020-02-21,2020-02-21,CA,health-canada,Clavamox,Zoetis Canada Inc.,cat; dog,mislabelling,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=85059,2020-02-13,US,us-fda,Covetrus,Covetrus North America,,other,2,Terminated,2024-10-10
@@ -229,10 +410,13 @@ https://www.food.gov.uk/news-alerts/alert/fsa-prin-06-2020,2020-02-07,UK,uk-fsa,
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-01-2020,2020-01-15,UK,uk-fsa,Happy Hounds,,dog,salmonella,,,
 https://recalls-rappels.canada.ca/en/alert-recall/revolution-2019-12-12,2019-12-12,CA,health-canada,Revolution,Zoetis Canada Inc.,dog,mislabelling,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=84423,2019-12-04,US,us-fda,Special Kitty,"The J.M. Smucker Company, Inc.",cat,nutrient,1,Terminated,2020-06-10
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/394507,2019-11-22,EU,eu-safety-gate,Nobby Design,,dog,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=84267,2019-11-08,US,us-fda,Steve's Real Food,"Go Raw, LLC",cat,salmonella,1,Terminated,2022-04-24
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=84266,2019-11-08,US,us-fda,Payback,"CHS Nutrition, Inc.",,nutrient,1,Terminated,2020-05-13
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=84354,2019-11-07,US,us-fda,HomeoPet,"Washington Homeopathic Products, Inc.",cat,drug-quality,2,Terminated,2023-01-04
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=83998,2019-10-11,US,us-fda,Hollywood Feed,"Hollywood Feed, LLC",,salmonella,1,Terminated,2020-04-17
+https://recalls-rappels.canada.ca/en/alert-recall/phenylbutazone-powder-2019-10-09,2019-10-09,CA,health-canada,Vetoquinol,Vetoquinol N.-A. Inc.,horse,drug-quality,,,
+https://recalls-rappels.canada.ca/en/alert-recall/phenylbutazone-powder-2019-09-23,2019-09-23,CA,health-canada,Vetoquinol,Vetoquinol N.-A. Inc.,horse,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=83755,2019-09-09,US,us-fda,Big Dan's,Big Dan's Trucking Inc.,,salmonella,1,Terminated,2020-02-25
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=83713,2019-08-30,US,us-fda,Woody's Pet Food Deli,,cat; dog,salmonella,1,Terminated,2020-01-24
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-39-2019,2019-08-30,UK,uk-fsa,Raw Treat,Raw Treat Pet Food Ltd,,salmonella,,,
@@ -241,6 +425,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=83632,2019-08-22,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=83630,2019-08-22,US,us-fda,Brutus & Barnaby,"Brutus and Barnaby, LLC",dog,salmonella,1,Terminated,2020-04-03
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=83589,2019-08-17,US,us-fda,TDBBS,"TDBBS, LLC.",,salmonella,1,Completed,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=83570,2019-08-16,US,us-fda,Chef Toby; Berkley & Jensen,Dog Goods USA,dog,salmonella,1,Ongoing,
+https://recalls-rappels.canada.ca/en/alert-recall/mustad-thrush-buster-2019-08-14,2019-08-14,CA,health-canada,Mustad,Western Rawhide & Harness,horse,other,,,
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-38-2019,2019-08-13,UK,uk-fsa,Raw Treat,Raw Treat Pet Food Ltd,,salmonella,,,
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-36-2019,2019-07-30,UK,uk-fsa,Raw Treat,Raw Treat Pet Food Ltd,,listeria,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=83458,2019-07-29,US,us-fda,Raw Advantage,,dog,salmonella,1,Terminated,2020-01-23
@@ -251,12 +436,15 @@ https://www.food.gov.uk/news-alerts/alert/fsa-prin-29-2019,2019-06-27,UK,uk-fsa,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=83261,2019-06-25,US,us-fda,Pet Supplies Plus,,,salmonella,1,Terminated,2020-05-11
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=83221,2019-06-19,US,us-fda,Aqueon,"Farnam Companies Inc., dba Central Life Sciences",fish,salmonella,1,Terminated,2020-01-23
 https://recalls-rappels.canada.ca/en/alert-recall/thrive-gentian-ear-wash-2019-06-12,2019-06-12,CA,health-canada,Thrive,Big Country Raw Ltd.,,other,,,
+https://recalls-rappels.canada.ca/en/alert-recall/blu-kote-dr-naylors-2019-06-04,2019-06-04,CA,health-canada,Dr. Naylor,Kane Veterinary Supplies Ltd.,cat; dog; horse,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=82895,2019-05-20,US,us-fda,G & C Raw,"G & C Raw, LLC",dog,listeria,1,Terminated,2021-01-15
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-21-2019,2019-05-17,UK,uk-fsa,Birmingham Halal Abattoir,Birmingham Halal Abattoir (UK 4496),,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=82869,2019-05-16,US,us-fda,Enroflox,Norbrook Inc,dog,bacteria,1,Terminated,2022-08-11
 https://recalls-rappels.canada.ca/en/alert-recall/clavamox-drops-2019-05-16,2019-05-16,CA,health-canada,Clavamox,Zoetis Canada Inc.,cat; dog,spoilage,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/363149,2019-04-05,EU,eu-safety-gate,XiLONG,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=82527,2019-03-30,US,us-fda,Smalls,"True Pet Food Project, Inc dba Smalls",cat,mislabelling,2,Terminated,2019-10-17
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=82482,2019-03-29,US,us-fda,Purina,Nestle Purina PetCare,cat,foreign-material,2,Terminated,2019-07-25
+https://www.cpsc.gov/Recalls/2019/Weatherbeeta-USA-Recalls-Riding-Saddles-Due-to-Fall-Hazard,2019-03-19,US,us-cpsc,Collegiate,Weatherbeeta USA Inc.,horse,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=82202,2019-02-21,US,us-fda,Akorn,"Akorn, Inc.",,drug-quality,2,Terminated,2022-08-01
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=82279,2019-02-20,US,us-fda,Zilla,Central Garden & Pet (Central Aquatics),,bacteria,3,Terminated,2019-06-21
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=82268,2019-02-07,US,us-fda,Darwin's,Arrow Reliance Inc,dog,salmonella,1,Terminated,2019-09-30
@@ -265,6 +453,7 @@ https://www.food.gov.uk/news-alerts/alert/fsa-prin-03-2019,2019-02-01,UK,uk-fsa,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=82018,2019-01-30,US,us-fda,Hill's,Hill's Pet Nutrition Inc,dog,vitamin-d,1,Terminated,2021-12-21
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=81791,2019-01-14,US,us-fda,VetraSeb; Suffusion; PhytoVet; Oxiderm; Ketoseb; Dermachlor,"Ceva Animal Health, LLC",,drug-quality,3,Terminated,2021-01-22
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=82190,2019-01-08,US,us-fda,Alfaxan,Jurox Pty Ltd,cat; dog,drug-quality,1,Terminated,2022-09-12
+https://recalls-rappels.canada.ca/en/alert-recall/briodine-solution-2018-12-27,2018-12-27,CA,health-canada,Briodine,Central Sales Limited,horse,drug-quality,,,
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-71-2018,2018-12-21,UK,uk-fsa,Just Natural,Avondale Pet Foods Ltd,,salmonella,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=81822,2018-12-18,US,us-fda,Old Glory,"Sunshine Mills, Inc.",dog,vitamin-d,2,Terminated,2020-07-17
 https://www.food.gov.uk/news-alerts/alert/fsa-prin-65-2018,2018-12-11,UK,uk-fsa,Natural Instinct,,cat,other,,,
@@ -285,11 +474,14 @@ https://recalls-rappels.canada.ca/en/alert-recall/radagast-pet-food-inc-recalls-
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=80983,2018-09-07,US,us-fda,Steve's Real Food,STEVE'S REAL FOOD FOR PETS,cat; dog,salmonella,1,Terminated,2020-08-26
 https://recalls-rappels.canada.ca/en/alert-recall/multiple-dr-king-s-homeopathic-and-natural-pet-veterinary-products-recalled-due,2018-09-01,CA,health-canada,Dr. King's,,,bacteria,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=80942,2018-08-31,US,us-fda,Performance Dog,"Bravo Packing, Inc.",dog,salmonella,1,Terminated,2019-02-11
+https://www.cpsc.gov/Recalls/2018/PetSmart-Recalls-Strip-Lights-for-Reptile-Cages-Due-to-Fire-Hazard,2018-08-30,US,us-cpsc,All Living Things,"PetSmart, Inc.",,electrical,,,
 https://recalls-rappels.canada.ca/en/alert-recall/petsmart-canada-recalls-all-living-things-reptile-strip-light-fixture,2018-08-30,CA,health-canada,All Living Things,Pacific Coast Distributing,,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=80962,2018-08-27,US,us-fda,Dr. King's,King Bio Inc.,cat; dog,bacteria,2,Terminated,2022-01-19
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=80929,2018-08-24,US,us-fda,Bimeda,"Bimeda, Inc.",horse,drug-quality,2,Terminated,2020-06-26
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=80859,2018-08-21,US,us-fda,Rad Cat,Radagast Pet Food Inc,cat,listeria,1,Terminated,2018-11-20
+https://recalls-rappels.canada.ca/en/alert-recall/kaolin-pectin-suspension-2018-08-11,2018-08-11,CA,health-canada,Partnar,Partnar Animal Health,horse,mould,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=80817,2018-08-09,US,us-fda,Mometavet,"Med-Pharmex, Inc.",dog,spoilage,2,Terminated,2019-12-18
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/323786,2018-08-01,EU,eu-safety-gate,Aquavie,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=80683,2018-07-30,US,us-fda,G & C Raw,"G & C Raw, LLC",cat; dog,listeria,1,Terminated,2019-12-20
 https://recalls-rappels.canada.ca/en/alert-recall/radagast-pet-food-inc-recalls-rad-cat-raw-diet-free-range-pet-food,2018-07-19,CA,health-canada,Rad Cat,"Radagast Pet Food, Inc.",cat,listeria,,,
 https://recalls-rappels.canada.ca/en/alert-recall/k9-natural-ltd-recalls-k9-natural-frozen-chicken-feast-raw-pet-food-11lb-bags,2018-07-19,CA,health-canada,K9 Natural,K9 Natural Ltd,,bacteria,,,
@@ -310,6 +502,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=79596,2018-03-22,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=79586,2018-03-20,US,us-fda,Rad Cat,Radagast Pet Food Inc,cat,listeria,1,Terminated,2018-06-20
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=79434,2018-03-06,US,us-fda,Tucker's,"Raw Basics, LLC",dog,salmonella,1,Terminated,2019-07-01
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=79414,2018-03-02,US,us-fda,Steve's Real Food,STEVE'S REAL FOOD FOR PETS,dog,salmonella,1,Terminated,2018-10-25
+https://recalls-rappels.canada.ca/en/alert-recall/phenylbutazone-powder-2018-03-02,2018-03-02,CA,health-canada,Vetoquinol,Vetoquinol N.-A. Inc.,horse,drug-quality,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=79388,2018-02-28,US,us-fda,Blue Ridge Beef,Environmental Trade Inc,cat,salmonella,1,Terminated,2025-12-18
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=80013,2018-02-23,US,us-fda,TruDog,"TruPet, LLC",dog,salmonella,1,Terminated,2020-04-24
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=79330,2018-02-23,US,us-fda,Vital Essentials,"Carnivore Meat Company, LLC",,salmonella,1,Terminated,2018-12-17
@@ -344,6 +537,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=76466,2017-02-09,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=76385,2017-02-03,US,us-fda,Evanger's,Evanger's Dog & Cat Food Co,cat; dog,pentobarbital,1,Terminated,2023-12-07
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=76403,2017-02-01,US,us-fda,Wellness; Triumph; Sprout; Home 360; Grreat Choice; Doctors Foster & Smith; Companion; Cat Cuisine; Blue Buffalo; Always Save; 4Health,Simmons Foods Inc,cat; dog,foreign-material,2,Terminated,2018-02-14
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=76261,2017-01-13,US,us-fda,Rogue,Grange Coop Supply Assn,,vitamin-d,1,Terminated,2017-08-16
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/243544,2017-01-11,EU,eu-safety-gate,Chang Sheng,,,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=76151,2017-01-03,US,us-fda,Special Kitty; EverPet; 9Lives,The J.M. Smucker Company,cat,nutrient,1,Terminated,2017-05-31
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=75919,2016-12-09,US,us-fda,Blue Ridge Beef,blue ridge beef,cat; dog,salmonella,1,Terminated,2017-07-26
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=75859,2016-11-28,US,us-fda,IFA,"Intermountain Farmers Association, Draper Mill",,vitamin-d,1,Terminated,2017-08-02
@@ -358,6 +552,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=75035,2016-08-29,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=74947,2016-08-14,US,us-fda,Felimazole,Dechra Veterinary Products Inc,cat,drug-quality,3,Terminated,2017-04-21
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=74810,2016-07-23,US,us-fda,MFA,MFA Inc,horse,drug-residue,2,Terminated,2018-01-24
 https://recalls-rappels.canada.ca/en/alert-recall/radagast-pet-food-inc-recalls-rad-cat-raw-dietr,2016-07-11,CA,health-canada,Rad Cat,"Radagast Pet Food, Inc.",cat,listeria,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/214365,2016-07-01,EU,eu-safety-gate,Ledgle,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=74518,2016-06-22,US,us-fda,Rad Cat,Radagast Pet Food Inc,cat,salmonella,1,Terminated,2016-12-01
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=74256,2016-05-26,US,us-fda,Blue Buffalo,Blue Buffalo Company,dog,mould,2,Terminated,2017-02-13
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=74155,2016-05-12,US,us-fda,easOtic,"Virbac AH, Inc",dog,drug-quality,2,Terminated,2017-12-04
@@ -371,6 +566,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=73463,2016-03-09,US,
 https://recalls-rappels.canada.ca/en/alert-recall/allerderm-efa-z-plus-2016-02-02,2016-03-04,CA,health-canada,Allerderm,Virbac Canada Inc.,,drug-quality,,,
 https://recalls-rappels.canada.ca/en/alert-recall/pyoben-shampoo-2016-02-02,2016-03-04,CA,health-canada,Pyoben,Virbac Canada Inc.,,drug-quality,,,
 https://recalls-rappels.canada.ca/en/alert-recall/cortisoothe-shampoo-2016-02-02,2016-03-04,CA,health-canada,Cortisoothe,Virbac Canada Inc.,,drug-quality,,,
+https://www.cpsc.gov/Recalls/2016/United-Pet-Group-Recalls-Top-Fin-Power-Filters-for-Aquariums,2016-03-01,US,us-cpsc,Top Fin,United Pet Group,fish,electrical,,,
 https://recalls-rappels.canada.ca/en/alert-recall/united-pet-group-inc-recalls-top-fintm-power-filters-aquariums,2016-03-01,CA,health-canada,Top Fin,United Pet Group Inc.,fish,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=73834,2016-02-10,US,us-fda,Spotchem,"Arkray Factory USA, Inc.",,other,2,Terminated,2017-01-20
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=73162,2016-01-26,US,us-fda,Western Gold,Kassik Milling Co Inc,horse,drug-residue,3,Terminated,2017-04-21
@@ -385,6 +581,8 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=72744,2015-11-25,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=72743,2015-11-25,US,us-fda,Blue Buffalo,Blue Buffalo Company,,salmonella,1,Terminated,2016-06-13
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=72781,2015-11-23,US,us-fda,VetOne; Dexium,"Bimeda, Inc.",horse,drug-quality,2,Terminated,2017-11-09
 https://recalls-rappels.canada.ca/en/alert-recall/oculex-soin-yeux-2015-11-19,2015-11-19,CA,health-canada,Oculex,Zanimo Inc.,,other,,,
+https://www.cpsc.gov/Recalls/2016/PetSmart-Expands-Recall-of-Fish-Bowls,2015-11-17,US,us-cpsc,Top Fin; Great Choice,PetSmart Inc.,fish,other,,,
+https://www.cpsc.gov/Recalls/2016/PetSmart-Recalls-Top-Fin-Betta-Bowl-Kits,2015-11-17,US,us-cpsc,Top Fin,PetSmart Inc.,fish,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=72593,2015-11-07,US,us-fda,Payback,CHS Inc,horse,nutrient,1,Terminated,2016-10-07
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=72627,2015-11-06,US,us-fda,Blue Buffalo,Blue Buffalo Company,cat,chemical,2,Terminated,2016-04-14
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=72613,2015-10-26,US,us-fda,Halo,"Halo, Purely for Pets, Inc.",cat,mould,2,Terminated,2019-01-29
@@ -405,6 +603,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=71506,2015-06-26,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=72076,2015-06-24,US,us-fda,VetBioTek,Vetbiotek Inc,,bacteria,2,Terminated,2017-07-26
 https://recalls-rappels.canada.ca/en/alert-recall/petsmart-recalls-top-fin-plastic-aquarium-heaters,2015-06-22,CA,health-canada,Top Fin,PetSmart,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=71607,2015-06-19,US,us-fda,Vital Essentials,"Carnivore Meat Company, LLC",dog,listeria,1,Terminated,2016-12-19
+https://www.cpsc.gov/Recalls/2015/PetSmart-Recalls-Top-Fin-Plastic-Aquarium-Heaters,2015-06-19,US,us-cpsc,Top Fin,PetSmart Inc.,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=71478,2015-06-05,US,us-fda,Virbantel; Uroeze; KetoChlor,"Virbac AH, Inc",cat; dog; horse,mislabelling,2,Terminated,2017-03-10
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=71520,2015-06-04,US,us-fda,Boulder Dog Food Company,"Boulder Dog Food Company, L.L.C.",dog,salmonella,1,Terminated,2016-07-12
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=69853,2015-06-03,US,us-fda,Rachael Ray Nutrish,Ainsworth Pet Nutrition,cat,vitamin-d,1,Terminated,2016-04-27
@@ -443,6 +642,8 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=69174,2014-09-18,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=69161,2014-09-08,US,us-fda,Vetix,Vetix Inc.,,other,2,Terminated,2015-06-18
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=69171,2014-09-02,US,us-fda,Suprelorin F,"Virbac AH, Inc",,drug-quality,2,Terminated,2015-05-15
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=69103,2014-08-21,US,us-fda,Pedigree,Mars Petcare US,dog,foreign-material,2,Terminated,2016-03-08
+https://www.cpsc.gov/Recalls/2014/JPC-Equestrian-Recalls-Stirrup-Leathers,2014-08-12,US,us-cpsc,HDR,JPC Equestrian Inc.,horse,other,,,
+https://www.cpsc.gov/Recalls/2014/PetSmart-Recalls-Top-Fin-Plastic-Aquarium-Heaters,2014-08-01,US,us-cpsc,Top Fin,PetSmart Inc.,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=68998,2014-07-10,US,us-fda,ReBalance,"Pegasus Laboratories, Inc.",horse,drug-quality,2,Terminated,2015-03-11
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=69811,2014-07-01,US,us-fda,Pet Shoppe,Westminster Pet Products,,drug-residue,3,Terminated,2016-06-21
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=68545,2014-06-19,US,us-fda,Surpass,Boehringer Ingelheim Vetmedica Inc,,drug-quality,3,Terminated,2015-02-24
@@ -453,6 +654,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=68403,2014-05-28,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=70219,2014-05-16,US,us-fda,VHS; VetOne; Vet Selection; TalGal Pro; Sogeval; Dr. Skin; Doc Watson's Remedies,Sogeval Laboratories Inc,cat; dog; horse,mislabelling,3,Terminated,2015-08-06
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=68297,2014-05-14,US,us-fda,Bravo,BRAVO! LLC,cat; dog,listeria,1,Terminated,2016-06-15
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=68300,2014-05-05,US,us-fda,Oxbow,Oxbow Enterprises,,mould,3,Terminated,2014-07-01
+https://www.cpsc.gov/Recalls/2014/PetSmart-Recalls-Fish-Bowls,2014-04-24,US,us-cpsc,Top Fin; Great Choice,PetSmart Inc.,fish,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=68280,2014-04-18,US,us-fda,Dogswell,Dogswell Llc,dog,mislabelling,3,Terminated,2014-06-17
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=71547,2014-04-17,US,us-fda,Syfrett,"Syfrett Feed Company, Inc.",horse,other,1,Terminated,2017-01-04
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=67969,2014-04-08,US,us-fda,Abady,The Robert Abady Dog Food Co.,cat,salmonella,1,Terminated,2016-02-05
@@ -461,8 +663,11 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=67522,2014-02-19,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=67583,2014-02-04,US,us-fda,Quality Care Plus; Joy; Hubbard Life,Pro Pet LLC,cat; dog,salmonella,1,Terminated,2016-08-25
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=67417,2014-01-29,US,us-fda,Synovial-Flex,Sogeval Laboratories Inc,dog,mislabelling,3,Terminated,2014-08-04
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=67366,2014-01-26,US,us-fda,Red Flannel,"PMI Nutrition, LLC",cat,salmonella,1,Terminated,2015-10-19
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/98913,2014-01-15,EU,eu-safety-gate,Trainer,,dog,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/98873,2014-01-13,EU,eu-safety-gate,Trainer,,dog,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=67113,2013-12-11,US,us-fda,OroCAM,Abbott Laboratories,dog,foreign-material,2,Terminated,2018-02-09
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=67091,2013-12-11,US,us-fda,OroCAM,Abbott Laboratories,dog,,2,Terminated,2018-02-09
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/90916,2013-11-27,EU,eu-safety-gate,Savic,,dog,,,,
 https://recalls-rappels.canada.ca/en/alert-recall/your-true-companion-pet-products-recalls-true-raw-choice-bulk-dehydrated-natural-pet,2013-11-20,CA,health-canada,True Raw Choice,Your True Companion Pet Products,,salmonella,,,
 https://recalls-rappels.canada.ca/en/alert-recall/big-al-s-recalls-zoo-med-bettatherm-mini-size-betta-bowl-heater,2013-11-07,CA,health-canada,Zoo Med,Zoo Med Laboratories Inc.,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=66776,2013-10-28,US,us-fda,Bailey's Choice,,dog,salmonella,1,Terminated,2017-02-27
@@ -521,6 +726,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=63468,2012-09-24,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=63240,2012-09-17,US,us-fda,Nature's Deli; Boots & Barkley,Kasel Industries,dog,salmonella,1,Terminated,2014-07-22
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=63137,2012-09-07,US,us-fda,AvoDerm,Breeder's Choice Pet Foods,dog,salmonella,1,Terminated,2014-09-18
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=63185,2012-08-23,US,us-fda,Bil-Jac,Kelly Foods Corporation,dog,mould,2,Terminated,2012-11-19
+https://www.cpsc.gov/Recalls/2012/Heated-Mats-for-Pets-Recalled-by-World-Class-Due-to-Fire-and-Electrical-Shock-Hazards-to-Consumers-Sold-Exclusively-at-Amazoncom,2012-08-16,US,us-cpsc,GSI,World Class Inc.,,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=62944,2012-08-15,US,us-fda,Greer,Greer Laboratories Inc,,mislabelling,3,Terminated,2012-09-11
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=62914,2012-08-15,US,us-fda,Steve Pritchett Farms,Steve Pritchett Farms LLC,,other,2,Terminated,2013-02-19
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=62677,2012-07-27,US,us-fda,Catswell,Dogswell Llc,cat,chemical,2,Terminated,2013-07-29
@@ -530,6 +736,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=62479,2012-07-03,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=62469,2012-06-29,US,us-fda,Pedigree,Mars Petcare US,dog,foreign-material,1,Terminated,2013-06-10
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=62922,2012-06-26,US,us-fda,Sirius Dog Treats,Breadfarm,dog,foreign-material,2,Terminated,2012-09-07
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=62133,2012-06-13,US,us-fda,PrednisTab,Lloyd Inc,dog,drug-quality,2,Terminated,2014-03-26
+https://www.cpsc.gov/Recalls/2012/English-Riding-Supply-Recalls-Wire-Mouth-Bits-for-Horses-Due-to-Risk-of-Injury,2012-05-31,US,us-cpsc,Happy Mouth,English Riding Supply Inc.,horse,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=61940,2012-05-24,US,us-fda,Proin,"Pegasus Laboratories, Inc.",dog,mislabelling,2,Terminated,2012-12-11
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=61897,2012-05-18,US,us-fda,Diamond,Diamond Pet Foods,dog,salmonella,1,Terminated,2013-06-19
 https://recalls-rappels.canada.ca/en/alert-recall/various-diamond-pet-food-products,2012-05-18,CA,health-canada,Diamond,Diamond Pet Foods,,salmonella,,,
@@ -570,6 +777,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=58699,2011-05-05,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=58797,2011-05-04,US,us-fda,Prime Time; KC Beefhide,Blackman Industries Inc,dog,salmonella,1,Terminated,2013-07-29
 https://recalls-rappels.canada.ca/en/alert-recall/marineland-stealth-and-stealth-pro-aquarium-heaters,2011-05-02,CA,health-canada,Marineland,,fish,foreign-material,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=58692,2011-04-29,US,us-fda,Keys Manufacturing,"Keys Manufacturing Company, Inc.",,salmonella,1,Terminated,2011-11-29
+https://www.cpsc.gov/Recalls/2011/Aquarium-Heaters-Recalled-by-United-Pet-Group-Due-to-Fire-and-Laceration-Hazards,2011-04-21,US,us-cpsc,Marineland,United Pet Group,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=64500,2011-03-18,US,us-fda,Oxiderm,"Sogeval Laboratories, Inc.",cat; dog; horse,,3,Terminated,2013-05-24
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=58279,2011-03-14,US,us-fda,Pork Chomps,Scott Pet Products,dog,,2,Terminated,2011-09-16
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=58151,2011-03-09,US,us-fda,Veterinary Concepts; Creative Pet Products,MAI / Genesis,dog; horse,,2,Terminated,2012-04-19
@@ -594,6 +802,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=56666,2010-08-29,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=56770,2010-08-04,US,us-fda,Merrick,Tejas Industries Inc.,dog,salmonella,1,Terminated,2011-03-22
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=56348,2010-07-27,US,us-fda,Biggers & Callaham,"Biggers & Callaham, Inc",,salmonella,1,Terminated,2011-12-02
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=56140,2010-07-02,US,us-fda,Merrick,Tejas Industries Inc.,dog,salmonella,1,Terminated,2012-09-27
+https://www.cpsc.gov/Recalls/2010/Radio-Systems-Corporation-Recalls-Power-Adapters-Sold-with-PetSafe-Heated-Wellness-Sleepers-Due-to-Fire-Hazard,2010-06-29,US,us-cpsc,PetSafe,Radio Systems Corporation,,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=56042,2010-06-22,US,us-fda,Pro-Pet; Petco; Nature's Miracle; Excel; Doctors Foster & Smith; DDS,Spectrum Jungle Labs Corporation,cat; dog,salmonella,1,Terminated,2011-05-02
 https://recalls-rappels.canada.ca/en/alert-recall/vetoquinol-n-expands-veterinary-drug-longisil-recall-include-one-new-lot,2010-06-21,CA,health-canada,Longisil,Vétoquinol,cat; dog,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=56015,2010-06-17,US,us-fda,Natural Balance,Natural Balance Pet Food Inc.,dog,salmonella,1,Terminated,2011-01-05
@@ -601,6 +810,7 @@ https://recalls-rappels.canada.ca/en/alert-recall/power-adaptors-sold-petsafer-h
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=56020,2010-06-14,US,us-fda,Atopica,Novartis Animal Health US Inc,dog,mislabelling,3,Terminated,2011-07-18
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=55938,2010-06-09,US,us-fda,Iams,Procter & Gamble (The Iams Company),cat,nutrient,1,Terminated,2012-09-19
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=55932,2010-06-08,US,us-fda,VEDCO; Phoenix Pharmaceutical; Butler,Sparhawk Laboratories Inc,,drug-quality,2,Terminated,2012-04-13
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-16993,2010-04-30,EU,eu-safety-gate,Aquadistri,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=55356,2010-04-16,US,us-fda,Purina Animal Nutrition,Land O Lakes Purina LLC,horse,foreign-material,2,Terminated,2010-08-27
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=55331,2010-04-07,US,us-fda,Harmonease; Advanced Cetyl M,Tabs Limited,dog,salmonella,1,Terminated,2012-04-17
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=54717,2010-02-23,US,us-fda,Convenia,"Pharmacia and Upjohn Company, Div. of Pfizer, Inc.",,mislabelling,2,Terminated,2011-09-16
@@ -614,6 +824,8 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=53085,2009-09-04,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=52894,2009-08-13,US,us-fda,Worm Shield; Iverhart Plus,Virbac Inc,dog,drug-quality,2,Terminated,2010-05-19
 https://recalls-rappels.canada.ca/en/alert-recall/sunsun-aquarium-power-heads,2009-07-01,CA,health-canada,SunSun,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=52123,2009-05-22,US,us-fda,Nipro,Nipro Medical Corporation,,mislabelling,2,Terminated,2010-05-12
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-15271,2009-05-22,EU,eu-safety-gate,Flamingo,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-15263,2009-05-22,EU,eu-safety-gate,Flamingo,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=52104,2009-05-21,US,us-fda,Nutro,Mars Petcare US,cat,nutrient,2,Terminated,2010-08-04
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=52096,2009-05-20,US,us-fda,D-Worm,Teva Animal Health,dog,drug-quality,3,Terminated,2011-07-15
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=52058,2009-05-15,US,us-fda,VEDCO; Phoenix Pharmaceutical; Butler,TEVA Animal Health Inc,,drug-quality,3,Terminated,2011-07-15
@@ -625,6 +837,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=51435,2009-03-09,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=51299,2009-03-09,US,us-fda,VEDCO; Phoenix Pharmaceutical; Butler; AmTech,TEVA Animal Health Inc,,foreign-material,2,Terminated,2011-07-15
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=51337,2009-03-03,US,us-fda,Alaska Canine Cookies,Alaska Wild Berry Products Inc,dog,salmonella,2,Terminated,2009-05-22
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=51783,2009-02-27,US,us-fda,Bark Bars,R & R Distributors,dog,salmonella,2,Terminated,2011-05-24
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-14808,2009-02-20,EU,eu-safety-gate,Elite Aquatics,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=51500,2009-02-13,US,us-fda,Bark Bars,American Health Kennels Inc,dog,salmonella,2,Terminated,2012-01-06
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=51686,2009-02-11,US,us-fda,Royal Wing; Morning Song,Scotts Miracle Gro Co,,salmonella,2,Terminated,2012-03-01
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=51381,2009-02-10,US,us-fda,Yeaster; Western Family; Vita Snacks; Vita Bone; Springfield Prize; Premium Smarty; Northwest Royal; Next Gen Pet Products; Mill Creek; Integrity; Hill Country Fare; Farm Style,American Nutrition Inc,dog,salmonella,2,Terminated,2012-04-06
@@ -637,6 +850,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=51010,2009-01-20,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=50106,2008-10-24,US,us-fda,Special Kitty; ShopRite; Ol' Roy; Berkley & Jensen,Mars Petcare US,cat; dog,salmonella,1,Terminated,2012-10-18
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=50069,2008-10-17,US,us-fda,Hartz,Hartz Mountain Corporation,,salmonella,1,Terminated,2010-03-01
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=49447,2008-09-12,US,us-fda,Wegmans; Special Kitty; Sam's Club; Retriever; Red Flannel; PMI Nutrition; Pet Pride; Pedigree; Paws & Claws; Ol' Roy; Member's Mark; Doggy Bag; Country Acres,Mars Petcare US,cat; dog,salmonella,1,Terminated,2012-10-18
+https://www.cpsc.gov/Recalls/2008/Worldwise-Inc-Recalls-Retractable-Dog-Leashes-Metal-Clasp-Can-Break-and-Cause-Facial-and-Body-Injuries-to-Dog-Owners,2008-09-03,US,us-cpsc,SlyDog,Worldwise Inc.,dog,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=49133,2008-08-15,US,us-fda,Butler,Sparhawk Laboratories Inc,horse,mislabelling,2,Terminated,2010-01-15
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=49103,2008-08-08,US,us-fda,Pedigree,"MARS Petcare US, Inc.",dog,salmonella,1,Terminated,2011-03-23
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=48690,2008-05-16,US,us-fda,Dr. Turtle,Aquatrol Inc,,mislabelling,2,Terminated,2011-11-22
@@ -652,10 +866,14 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=46218,2007-12-20,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=45872,2007-11-14,US,us-fda,Lick Your Chops,Menu Foods,cat,,3,Terminated,2008-06-06
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=45804,2007-11-08,US,us-fda,Wild Harvest; eCotrition,United Pet Group,,melamine,3,Terminated,2012-05-08
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=45521,2007-11-02,US,us-fda,Hartz,Hartz Mountain Corporation,cat,salmonella,1,Terminated,2009-06-10
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-12679,2007-10-05,EU,eu-safety-gate,BOYU,,fish,electrical,,,
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-12640,2007-09-21,EU,eu-safety-gate,BOYU,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=44900,2007-09-19,US,us-fda,Bravo,BRAVO! LLC,cat; dog,listeria,1,Terminated,2008-03-20
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=38895,2007-08-14,US,us-fda,Red Flannel; Krasdale,Mars Petcare US,dog,salmonella,1,Terminated,2008-03-19
+https://www.cpsc.gov/Recalls/2007/Stubben-Steeltec-Horseback-Riding-Stirrups-Recalled-Due-to-Fall-Hazard,2007-08-08,US,us-cpsc,Stübben,"Stübben North America, Inc.",horse,other,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=38338,2007-07-27,US,us-fda,ResiPROX,"Virbac AH, Inc",cat; dog,bacteria,3,Terminated,2007-10-04
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=38438,2007-07-21,US,us-fda,Natural Balance,Castleberry's Food Company,dog,bacteria,1,Terminated,2008-07-16
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-12304,2007-06-29,EU,eu-safety-gate,Aquael,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=38110,2007-06-08,US,us-fda,Top Fin; HBH,HBH Enterprises,fish,melamine,3,Terminated,2008-02-20
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=38278,2007-06-06,US,us-fda,Ol' Roy,Mars Petcare US,dog,salmonella,1,Terminated,2007-12-03
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=38053,2007-06-04,US,us-fda,Ginger; Earl May; Discovery Pet Brands,Ginger Inc,,melamine,3,Terminated,2012-05-03
@@ -672,6 +890,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37930,2007-04-19,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37812,2007-04-19,US,us-fda,Blue Buffalo,C J Foods Inc,cat,melamine,1,Terminated,2008-02-15
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37840,2007-04-13,US,us-fda,Natural Balance,Natural Balance Pet Food Inc.,cat; dog,melamine,2,Terminated,2011-11-04
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37791,2007-04-13,US,us-fda,Natural Balance,Natural Balance Pet Food Inc.,cat; dog,melamine,1,Terminated,2011-11-07
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-12022,2007-04-13,EU,eu-safety-gate,EuroZoo,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37938,2007-04-10,US,us-fda,Your Pet; Winn Dixie; Publix; Price Chopper; Pet Pride; Nutro; Nutriplan; Laura Lynn; Companion; America's Choice,Menu Foods,cat,melamine,1,Terminated,2012-04-11
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37652,2007-04-02,US,us-fda,American Bullie,"T.W. Enterprises, Inc.",dog,salmonella,1,Terminated,2008-07-21
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37736,2007-03-31,US,us-fda,Ol' Roy; Happy Tails,Del Monte Foods,dog,melamine,1,Terminated,2014-09-25
@@ -684,6 +903,7 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37937,2007-03-16,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37664,2007-03-16,US,us-fda,Phenylzone,Schering Plough Animal Health Corporation,horse,other,2,Terminated,2008-01-18
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37611,2007-03-16,US,us-fda,Your Pet; Winn Dixie; White Rose; Western Family; Weis Total Pet; Wegmans; Stater Brothers; Sprout; Springfield Prize; Shep Dog; Schnucks; Save-A-Lot; Roche Brothers; Publix; Priority; Price Chopper; President's Choice; Pet Pride; Pet Essentials; Paws; Ol' Roy; Nutro; Nutriplan; Natural Life; Mixables; Mighty Dog; Meijer Main Choice; Market Basket; Loving Meals; Laura Lynn; Iams; Hy-Vee; Hill Country Fare; Hannaford; Grreat Choice; Giant Companion; Food Lion; Eukanuba; Companion; Cadillac; Bloom; Big Red; Big Bet; Best Choice; Award; Authority; America's Choice,Menu Foods,cat; dog,melamine,1,Terminated,2012-04-17
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37304,2007-02-17,US,us-fda,Wild Kitty,"Wild Kitty Cat Food, Inc.",cat,salmonella,1,Terminated,2008-02-08
+https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-11811,2007-02-02,EU,eu-safety-gate,Ribecan,,dog,,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37140,2007-01-15,US,us-fda,Safe-Guard,"Intervet, Inc.",dog,,3,Terminated,2007-06-14
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=37114,2007-01-04,US,us-fda,CopperSafe,"Virbac AH, Inc",fish,other,2,Terminated,2007-09-20
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=36761,2006-11-07,US,us-fda,State Line Track; Nutri-Vet,Nutri Vet Nutritionals,horse,drug-residue,2,Terminated,2008-05-15
@@ -696,8 +916,10 @@ https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=35624,2006-05-23,US,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=35289,2006-05-04,US,us-fda,Mardel,"Virbac AH, Inc",fish,mislabelling,3,Terminated,2008-03-18
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=35210,2006-04-18,US,us-fda,Merrick,Merrick Pet Care Ltd,dog,foreign-material,2,Terminated,2007-10-02
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=35057,2006-03-21,US,us-fda,AmTech,IVX Animal Health Inc,,drug-quality,2,Terminated,2007-11-29
+https://www.cpsc.gov/Recalls/2006/AquaPod-12-Gallon-Aquariums-Recalled-Due-to-Shock-Hazard,2006-03-13,US,us-cpsc,AquaPod,Current USA Inc.,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=34599,2006-02-02,US,us-fda,Royal Canin,Royal Canin Usa Inc,cat; dog,vitamin-d,2,Terminated,2008-01-16
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=34437,2006-01-19,US,us-fda,Strongid,"Webster Veterinary Supply, Inc.",horse,other,3,Ongoing,
+https://www.cpsc.gov/Recalls/2006/Neptune-Systems-Recalls-Power-Strips-for-Shock-Hazard,2006-01-11,US,us-cpsc,Neptune Systems,,fish,electrical,,,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=34264,2005-12-27,US,us-fda,VEDCO; Phoenix Pharmaceutical; Butler,IVX Animal Health Inc,horse,bacteria,2,Terminated,2007-11-29
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=34262,2005-12-21,US,us-fda,Professional; Nutra Nuggets; Nutra Gold; Diamond; Country Value,Diamond Pet Foods,cat; dog,aflatoxin,1,Ongoing,
 https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=34565,2005-11-23,US,us-fda,Tennessee Farmers Co-op,Tennessee Farmers Cooperative,horse,drug-residue,3,Completed,

@@ -5,10 +5,10 @@ Open datasets behind [buddymite.in](https://buddymite.in), the pet money and saf
 | Dataset | Folder | DOI (all versions) | Hugging Face | On the site |
 |---|---|---|---|---|
 | UK vet prices 2026: published prices at 1,484 practices | [`uk-vet-prices/`](uk-vet-prices/) | [10.5281/zenodo.25353297](https://doi.org/10.5281/zenodo.25353297) | [buddymite/uk-vet-prices](https://huggingface.co/datasets/buddymite/uk-vet-prices) | https://buddymite.in/costs/vet-prices-uk/ |
-| Pet food and pet product recalls in the US, Canada and UK, 2002 to 2026 | [`pet-recalls/`](pet-recalls/) | [10.5281/zenodo.25355271](https://doi.org/10.5281/zenodo.25355271) | [buddymite/pet-recalls](https://huggingface.co/datasets/buddymite/pet-recalls) | https://buddymite.in/recalls/ |
+| Pet food and pet product recalls in the US, Canada, the UK, France and the EU, 2002 to 2026 | [`pet-recalls/`](pet-recalls/) | [10.5281/zenodo.25355271](https://doi.org/10.5281/zenodo.25355271) | [buddymite/pet-recalls](https://huggingface.co/datasets/buddymite/pet-recalls) | https://buddymite.in/recalls/ |
 | Dog and cat breeds and exotic pets: lifespan, weight, trade and study findings, 2026 | [`pet-breeds-and-species/`](pet-breeds-and-species/) | [10.5281/zenodo.25356781](https://doi.org/10.5281/zenodo.25356781) | [buddymite/pet-breeds-and-species](https://huggingface.co/datasets/buddymite/pet-breeds-and-species) | https://buddymite.in/data/ |
 
-Each folder has its own README with the columns, how the data was made, its limits and the credits of the original sources. CSV, UTF-8, comma separated; an empty cell means no figure. Version 2026.12, read on 2026-12-17. `uk-vet-prices/prices.csv` is the unpacked `prices.zip` of the Zenodo record.
+Each folder has its own README with the columns, how the data was made, its limits and the credits of the original sources. CSV, UTF-8, comma separated; an empty cell means no figure. Version 2026.12, read on 2026-12-17; `pet-recalls/` is newer (version 2026.12.3, read on 2026-12-25). `uk-vet-prices/prices.csv` is the unpacked `prices.zip` of the Zenodo record.
 
 Also: the BuddyMite JSON API at https://buddymite.in/api/ and the data page https://buddymite.in/data/.
 
